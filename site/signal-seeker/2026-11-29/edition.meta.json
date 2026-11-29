@@ -1,0 +1,30 @@
+{
+ "date": "2026-11-29",
+ "date_long": "Sunday, November 29, 2026",
+ "lead": "Memory costs are now squeezing Apple's supply chain",
+ "pages": {
+  "print": 8,
+  "digital": 36
+ },
+ "pdfs": {
+  "print": "signal-seeker-2026-11-29-print.pdf",
+  "digital": "signal-seeker-2026-11-29-digital.pdf"
+ },
+ "sections": [
+  "Front Page",
+  "Top of your feed",
+  "From Your X",
+  "The GOATs",
+  "Investments",
+  "Tech & AI",
+  "Evergreen",
+  "Funnies",
+  "The Passage",
+  "Games",
+  "Headlines"
+ ],
+ "recipe": null,
+ "words": 1178,
+ "read_min": 5,
+ "built_at": "2026-11-29T07:21:23-05:00"
+}
