@@ -1,0 +1,27 @@
+{
+ "date": "2026-11-29",
+ "date_long": "Sunday, November 29, 2026",
+ "lead": "Joe Hudson on X",
+ "pages": {
+  "print": 4,
+  "digital": 24
+ },
+ "pdfs": {
+  "print": "field-notes-2026-11-29-print.pdf",
+  "digital": "field-notes-2026-11-29-digital.pdf",
+  "email": "field-notes-2026-11-29-email.html"
+ },
+ "sections": [
+  "From Your Feed",
+  "Faith & Scripture",
+  "Nature & Science",
+  "Books & Ideas",
+  "People & Stories",
+  "Craft & Work",
+  "Something Light"
+ ],
+ "recipe": null,
+ "words": 1112,
+ "read_min": 5,
+ "built_at": "2026-11-29T07:21:13-05:00"
+}

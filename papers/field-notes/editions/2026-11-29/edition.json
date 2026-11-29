@@ -1,0 +1,374 @@
+{
+ "schema": 1,
+ "paper": "field-notes",
+ "date": "2026-11-29",
+ "sections": [
+  {
+   "id": "feed",
+   "items": [
+    {
+     "type": "post",
+     "id": "slow-2126757038613266910",
+     "author": "Joe Hudson",
+     "handle": "FU_joehudson",
+     "text": "It doesn't really matter to them if the criticism or compliment is \"true\" or not.\n\nThey’re more concerned about finding the wisdom in it. So they spend far less energy defending.\n\nAnd have way more time and freedom to just do things.",
+     "url": "https://x.com/FU_joehudson/status/2126757038613266910",
+     "date": "2026-11-28T19:16:05Z",
+     "group": "feed"
+    },
+    {
+     "type": "post",
+     "id": "slow-2126898879199092859",
+     "author": "Simon Sarris",
+     "handle": "simonsarris",
+     "text": "I love the nights and dark mornings of the Christmas tree lights and wood stove",
+     "url": "https://x.com/simonsarris/status/2126898879199092859",
+     "date": "2026-11-29T04:39:43Z",
+     "group": "feed"
+    },
+    {
+     "type": "post",
+     "id": "slow-2126677743832309859",
+     "author": "Ryan Holiday",
+     "handle": "RyanHoliday",
+     "text": "You have to get practice doing the thing. Not once but hundreds and hundreds of times. Get your hours. Get stronger, smarter, wiser with each turn.",
+     "url": "https://x.com/RyanHoliday/status/2126677743832309859",
+     "date": "2026-11-28T14:01:00Z",
+     "group": "feed"
+    },
+    {
+     "type": "post",
+     "id": "slow-2126847624343060642",
+     "author": "Paul Millerd",
+     "handle": "p_millerd",
+     "text": "I’m curious\n\nFor people that formally read a lot of newsletters\n\nWhat are your habits now?\n\nI would guess you’re reading a lot less online?\n\nI know I am.",
+     "url": "https://x.com/p_millerd/status/2126847624343060642",
+     "date": "2026-11-29T01:16:03Z",
+     "group": "feed"
+    },
+    {
+     "type": "post",
+     "id": "slow-2126719703439851618",
+     "author": "Dad Jokes",
+     "handle": "Dadsaysjokes",
+     "text": "Face Timing my mom just to hand the phone over to my toddlers so I can drink coffee in peace, while she stares at their foreheads and gets motion sickness.",
+     "url": "https://x.com/Dadsaysjokes/status/2126719703439851618",
+     "date": "2026-11-28T16:47:44Z",
+     "group": "feed"
+    },
+    {
+     "type": "post",
+     "id": "slow-2126895196705268034",
+     "author": "Paul Millerd",
+     "handle": "p_millerd",
+     "text": "I think maybe this is right.\n\nBut also, I think an important thing to do in today’s reality is also to put another thing on the list: “I don’t know”",
+     "url": "https://x.com/p_millerd/status/2126895196705268034",
+     "date": "2026-11-29T04:25:05Z",
+     "group": "feed"
+    }
+   ]
+  },
+  {
+   "id": "faith",
+   "items": [
+    {
+     "type": "passage",
+     "id": "fn-bible-ruth-1-16-17",
+     "text": "And Ruth said, Intreat me not to leave thee, or to return from following after thee: for whither thou goest, I will go; and where thou lodgest, I will lodge: thy people shall be my people, and thy God my God: Where thou diest, will I die, and there will I be buried: the LORD do so to me, and more also, if ought but death part thee and me.",
+     "author": "The Bible",
+     "work": "Ruth 1:16–17",
+     "translation": "KJV",
+     "kind": "scripture",
+     "group": "faith"
+    },
+    {
+     "type": "post",
+     "id": "slow-2126722854586593538",
+     "author": "Desiring God",
+     "handle": "desiringGod",
+     "text": "“The grace of God has appeared, bringing salvation for all people, training us to renounce ungodliness and worldly passions, and to live self-controlled, upright, and godly lives in the present age.” —Titus 2:11–12",
+     "url": "https://x.com/desiringGod/status/2126722854586593538",
+     "date": "2026-11-28T17:00:15Z",
+     "group": "faith"
+    },
+    {
+     "type": "post",
+     "id": "slow-2126693218674704506",
+     "author": "Bishop Robert Barron",
+     "handle": "BishopBarron",
+     "text": "Friends, freedom is not so much sovereignty of choice as a disciplining of the will, so as to make the achievement of the good first possible and then effortless. We find our freedom not in affirmation of choice but in surrender to the law of God.",
+     "url": "https://x.com/BishopBarron/status/2126693218674704506",
+     "date": "2026-11-28T15:02:30Z",
+     "group": "faith"
+    },
+    {
+     "type": "post",
+     "id": "slow-2126662434232336460",
+     "author": "Chuck Swindoll",
+     "handle": "chuckswindoll",
+     "text": "For some, the holidays arrive with an empty chair.\n\nJesus knew sorrow well. He was acquainted with grief, and yet His joy never left the Father. That joy wasn't built on easy circumstances, so it wasn't lost when they got hard. It's available to us, too: not a replacement for the ache, but a steady presence beside it. Hebrews 12:2 reminds us He endured the cross for the joy set before Him.",
+     "url": "https://x.com/chuckswindoll/status/2126662434232336460",
+     "date": "2026-11-28T13:00:10Z",
+     "group": "faith"
+    },
+    {
+     "type": "post",
+     "id": "slow-2126742800045641777",
+     "author": "Billy Graham",
+     "handle": "BillyGraham",
+     "text": "“It is a great mistake for people to think that prayer is only for the purpose of asking something of God. Prayer, first and foremost, is for the sinner to pray to God for forgiveness of sin.” —Billy Graham",
+     "url": "https://x.com/BillyGraham/status/2126742800045641777",
+     "date": "2026-11-28T18:19:31Z",
+     "group": "faith"
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "items": [
+    {
+     "type": "post",
+     "id": "slow-2125272921505423420",
+     "author": "Dr. Rhonda Patrick",
+     "handle": "foundmyfitness",
+     "text": "Repeated 5-minute walking breaks produced better glucose-tolerance than one continuous 45-minute walk, even when estimated daily calorie burn increased by about the same amount.\n\nDaylong glucose stability also improved. The walking-break group’s time between 70–140 mg/dL increased from 82% to 94%. This largely reflected fewer low-glucose readings (glucose peaks weren’t lower).\n\nI use bodyweight squats to break up sitting, and I’ve discussed short activity bouts around meals for glucose regulation. This small trial adds evidence that how often we move can matter alongside how much we move.",
+     "url": "https://x.com/foundmyfitness/status/2125272921505423420",
+     "date": "2026-11-24T16:58:44Z",
+     "group": "science"
+    },
+    {
+     "type": "post",
+     "id": "slow-2126920534923366576",
+     "author": "New Scientist",
+     "handle": "newscientist",
+     "text": "Most people seem to have cells that crossed the placenta from their mother into their developing brain in utero, even if they're now in their 80s.",
+     "url": "https://x.com/newscientist/status/2126920534923366576",
+     "date": "2026-11-29T06:05:46Z",
+     "group": "science",
+     "image": {
+      "file": "images/slow-2126920534923366576.jpg",
+      "credit": "Photo: @newscientist",
+      "alt": "Photo from @newscientist’s post",
+      "w": 960,
+      "h": 1200,
+      "kind": "photo",
+      "auto": true,
+      "print_file": "images/slow-2126920534923366576-print.jpg"
+     }
+    },
+    {
+     "type": "post",
+     "id": "slow-2126937707712495993",
+     "author": "Smithsonian Magazine",
+     "handle": "SmithsonianMag",
+     "text": "Tens of thousands of years ago, Homo sapiens interbred with Neanderthals, resulting in billions of humans alive today carrying traces of these extinct cousins in their DNA. Now, new research suggests one of those inherited genetic variants is associated with a slightly shrunken brain region and lower risk of schizophrenia.",
+     "url": "https://x.com/SmithsonianMag/status/2126937707712495993",
+     "date": "2026-11-29T07:14:00Z",
+     "group": "science"
+    },
+    {
+     "type": "post",
+     "id": "slow-2125343027950477804",
+     "author": "Dr. Rhonda Patrick",
+     "handle": "foundmyfitness",
+     "text": "Regular coffee consumption may be neuroprotective.\n\nDrinking 3 or more cups of unsweetened, caffeinated coffee daily is associated with a lower risk of Alzheimer’s and related dementias and Parkinson’s disease compared with no coffee consumption.\n\nOther studies suggest that 2 cups versus 1 daily correspond to slower decline in executive function. In a small study of people with mild cognitive impairment, higher blood caffeine levels were also associated with less progression to dementia.\n\nCaffeine may help explain these findings - it blocks adenosine receptors, and animal experiments show reduced brain inflammation and abnormal protein buildup.\n\nWhile caffeine may influence processes involved in neurodegeneration, whether drinking coffee actually prevents Parkinson’s or cognitive decline in humans remains unproven.",
+     "url": "https://x.com/foundmyfitness/status/2125343027950477804",
+     "date": "2026-11-24T21:37:19Z",
+     "group": "science"
+    }
+   ]
+  },
+  {
+   "id": "ideas",
+   "items": [
+    {
+     "type": "post",
+     "id": "slow-2126793815847821771",
+     "author": "Pico Iyer",
+     "handle": "PicoIyer",
+     "text": "To be completely free, Cicero told us, we must be governed by a set of laws. To be inwardly free, perhaps, we must liberate ourselves from simple either/ors. Restraint may not be the enemy of freedom any more than joy and sorrow are incompatible.",
+     "url": "https://x.com/PicoIyer/status/2126793815847821771",
+     "date": "2026-11-28T21:42:14Z",
+     "group": "ideas"
+    },
+    {
+     "type": "post",
+     "id": "slow-2126757050432840008",
+     "author": "Joe Hudson",
+     "handle": "FU_joehudson",
+     "text": "As a bonus, they also get to receive far more wisdom and data from the world, because people aren't afraid to bring them things.",
+     "url": "https://x.com/FU_joehudson/status/2126757050432840008",
+     "date": "2026-11-28T19:16:08Z",
+     "group": "ideas"
+    },
+    {
+     "type": "post",
+     "id": "slow-2126987845583958164",
+     "author": "Paul Millerd",
+     "handle": "p_millerd",
+     "text": "get good at short form\nget better at long form\nget in the loop and learn from iteration\ndo cooler long form\ndocumentaries, mixed media productions\nall the pieces are there now, now the fun starts",
+     "url": "https://x.com/p_millerd/status/2126987845583958164",
+     "date": "2026-11-29T10:33:14Z",
+     "group": "ideas"
+    },
+    {
+     "type": "post",
+     "id": "slow-2126899575684571540",
+     "author": "Paul Millerd",
+     "handle": "p_millerd",
+     "text": "I think for good or bad, housing, except for in very hot states, is just a financial asset not lodging anymore.\n\nIt is sad.",
+     "url": "https://x.com/p_millerd/status/2126899575684571540",
+     "date": "2026-11-29T04:42:29Z",
+     "group": "ideas"
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "items": [
+    {
+     "type": "post",
+     "id": "slow-2126974950896799896",
+     "author": "Massimo",
+     "handle": "Rainmaker1973",
+     "text": "Salina Slănic, Romania\n\nDeep beneath the surface, where time slows down and silence speaks: a hidden world carved in salt and shadows.\n\n[📹 free_domplch]",
+     "url": "https://x.com/Rainmaker1973/status/2126974950896799896",
+     "date": "2026-11-29T09:42:00Z",
+     "group": "people"
+    },
+    {
+     "type": "post",
+     "id": "slow-2125607084645376155",
+     "author": "Library of Congress",
+     "handle": "librarycongress",
+     "text": "Marie Rexford stands outside her home in Kaktovik, Alaska, surrounded by bowhead whale she's helping prepare for the village's Thanksgiving feast.\nOriginally from Iñupiaq photographer Brian Adams' \"I Am Inuit\" series, it's also in “The Joy of Looking: Great Photographs from the Library of Congress.\"",
+     "url": "https://x.com/librarycongress/status/2125607084645376155",
+     "date": "2026-11-25T15:06:35Z",
+     "group": "people",
+     "image": {
+      "file": "images/slow-2125607084645376155.jpg",
+      "credit": "Photo: @librarycongress",
+      "alt": "Marie Rexford stands in the snow outside of her home in Kaktovik, Alaska surrounded by chunks of bowhead whale that she is helping to prepare for the villages Thanksgiving Day feast, 2015.",
+      "w": 960,
+      "h": 952,
+      "kind": "photo",
+      "auto": true,
+      "print_file": "images/slow-2125607084645376155-print.jpg"
+     }
+    },
+    {
+     "type": "post",
+     "id": "slow-2126990805336289407",
+     "author": "Massimo",
+     "handle": "Rainmaker1973",
+     "text": "The Likoni Ferry in Mombasa, Kenya, is a vital link connecting the island to the mainland, serving about 300,000 passengers daily.",
+     "url": "https://x.com/Rainmaker1973/status/2126990805336289407",
+     "date": "2026-11-29T10:45:00Z",
+     "group": "people"
+    },
+    {
+     "type": "post",
+     "id": "slow-2126739171381231947",
+     "author": "StoryCorps",
+     "handle": "StoryCorps",
+     "text": "In 2015, Stewart Billie moved his family from the city back to their tribal land in the Navajo Nation. As city kids, Stewart’s teenage sons found the lack of noise unnerving, until their dad replaced the peace and quiet with heavy metal. They started a family band: Narbona. #NativeAmericanHeritageMonth",
+     "url": "https://x.com/StoryCorps/status/2126739171381231947",
+     "date": "2026-11-28T18:05:06Z",
+     "group": "people"
+    }
+   ]
+  },
+  {
+   "id": "craft",
+   "items": [
+    {
+     "type": "post",
+     "id": "slow-2126678141053919274",
+     "author": "smitten kitchen",
+     "handle": "smittenkitchen",
+     "text": "Golden and crisp on the outside, tender and fluffy within, with a gentle buttermilk tang and just enough richness from melted butter. Not too sweet, gloriously uncomplicated, and absolutely worth making your weekend waffle ritual.",
+     "url": "https://x.com/smittenkitchen/status/2126678141053919274",
+     "date": "2026-11-28T14:02:35Z",
+     "group": "craft",
+     "image": {
+      "file": "images/slow-2126678141053919274.jpg",
+      "credit": "Photo: @smittenkitchen",
+      "alt": "Photo from @smittenkitchen’s post",
+      "w": 960,
+      "h": 640,
+      "kind": "photo",
+      "auto": true
+     }
+    },
+    {
+     "type": "post",
+     "id": "slow-2126971933384401259",
+     "author": "Massimo",
+     "handle": "Rainmaker1973",
+     "text": "A traditional Uzbek wooden bookstand, often carved from a single piece of wood, with interlocking cuts that allow multiple positions.\n\n[📹 guide_yzayn]",
+     "url": "https://x.com/Rainmaker1973/status/2126971933384401259",
+     "date": "2026-11-29T09:30:00Z",
+     "group": "craft"
+    },
+    {
+     "type": "post",
+     "id": "slow-2126984514161475670",
+     "author": "Massimo",
+     "handle": "Rainmaker1973",
+     "text": "What are your thoughts on this English Victorian Davenport ship desk crafted in rich mahogany?\n\n[📹 woodworkingnetwork]",
+     "url": "https://x.com/Rainmaker1973/status/2126984514161475670",
+     "date": "2026-11-29T10:20:00Z",
+     "group": "craft"
+    }
+   ]
+  },
+  {
+   "id": "humor",
+   "items": [
+    {
+     "type": "post",
+     "id": "slow-2126738184968999238",
+     "author": "The Babylon Bee",
+     "handle": "TheBabylonBee",
+     "text": "Nation's Cats Rejoice At Promised Return Of Giant Indoor Tree Of Delights",
+     "url": "https://x.com/TheBabylonBee/status/2126738184968999238",
+     "date": "2026-11-28T18:01:10Z",
+     "group": "humor"
+    },
+    {
+     "type": "post",
+     "id": "slow-2126833849925513336",
+     "author": "Dad Jokes",
+     "handle": "Dadsaysjokes",
+     "text": "Smoking will kill you.\n\nBacon will kill you.\n\nBut smoking bacon will cure it.",
+     "url": "https://x.com/Dadsaysjokes/status/2126833849925513336",
+     "date": "2026-11-29T00:21:19Z",
+     "group": "humor"
+    },
+    {
+     "type": "post",
+     "id": "slow-2126828644387471596",
+     "author": "The Babylon Bee",
+     "handle": "TheBabylonBee",
+     "text": "Family Has Memorable Time Putting Up Tree Decorations For Mom To Move To Correct Spots As Soon As Everyone Leaves",
+     "url": "https://x.com/TheBabylonBee/status/2126828644387471596",
+     "date": "2026-11-29T00:00:38Z",
+     "group": "humor"
+    }
+   ]
+  }
+ ],
+ "joke": {
+  "type": "joke",
+  "id": "joke-post-2126834179946250547",
+  "text": "Whoever is putting stadium lights in these new cars, please stop.",
+  "author": "Dad Jokes",
+  "handle": "Dadsaysjokes",
+  "where": "on X, @Dadsaysjokes",
+  "source": "a post by @Dadsaysjokes",
+  "post_id": "2126834179946250547"
+ },
+ "coverage": "Gathered from X over roughly Nov 15–29, 2026. Compiled Sunday, ET.",
+ "words": 1112,
+ "description": "A calm 5-minute read: From Your Feed, Faith & Scripture, Nature & Science, Books & Ideas, People & Stories, Craft & Work, Something Light. Ends with a real, credited joke."
+}
