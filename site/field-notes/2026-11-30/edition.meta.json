@@ -1,0 +1,27 @@
+{
+ "date": "2026-11-30",
+ "date_long": "Monday, November 30, 2026",
+ "lead": "Massimo on X",
+ "pages": {
+  "print": 4,
+  "digital": 29
+ },
+ "pdfs": {
+  "print": "field-notes-2026-11-30-print.pdf",
+  "digital": "field-notes-2026-11-30-digital.pdf",
+  "email": "field-notes-2026-11-30-email.html"
+ },
+ "sections": [
+  "From Your Feed",
+  "Faith & Scripture",
+  "Nature & Science",
+  "Books & Ideas",
+  "People & Stories",
+  "Craft & Work",
+  "Something Light"
+ ],
+ "recipe": null,
+ "words": 1260,
+ "read_min": 5,
+ "built_at": "2026-11-30T07:23:31-05:00"
+}

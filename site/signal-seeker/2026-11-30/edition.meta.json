@@ -1,0 +1,28 @@
+{
+ "date": "2026-11-30",
+ "date_long": "Monday, November 30, 2026",
+ "lead": "WSJ: SpaceX and Tesla near an all-stock merger",
+ "pages": {
+  "print": 6,
+  "digital": 26
+ },
+ "pdfs": {
+  "print": "signal-seeker-2026-11-30-print.pdf",
+  "digital": "signal-seeker-2026-11-30-digital.pdf"
+ },
+ "sections": [
+  "Front Page",
+  "Top of your feed",
+  "The GOATs",
+  "Investments",
+  "Your Holdings",
+  "Tech & AI",
+  "Evergreen",
+  "The Passage",
+  "Games"
+ ],
+ "recipe": null,
+ "words": 1023,
+ "read_min": 4,
+ "built_at": "2026-11-30T07:25:06-05:00"
+}

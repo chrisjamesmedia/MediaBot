@@ -1,0 +1,1021 @@
+{
+ "schema": 1,
+ "paper": "signal-seeker",
+ "date": "2026-11-30",
+ "coverage": "Covering roughly Nov 29–30, 2026, from his X lists, home timeline and saved posts. Compiled Monday, ET.",
+ "requests": [],
+ "sections": [
+  {
+   "id": "front",
+   "items": [
+    {
+     "type": "story",
+     "id": "spacex-tesla-merger",
+     "headline": "WSJ: SpaceX and Tesla near an all-stock merger",
+     "summary": "SpaceX and Tesla are closing in on an all-stock merger that could be agreed before year-end, the Wall Street Journal reports, per @firesidealpha. It would be the largest corporate tie-up ever: SpaceX is valued around $1.8 trillion and Tesla around $1.6 trillion. Advisers expect Tesla holders would need a premium of roughly 20% or more; some involved had hoped for a deal by Thursday's Tesla annual meeting. Musk holds over 80% of SpaceX's vote versus about 20% at Tesla.",
+     "short": "WSJ says the two Musk companies are closing in on an all-stock deal, possibly before year-end.",
+     "sources": [
+      {
+       "name": "X @firesidealpha",
+       "url": "https://x.com/firesidealpha/status/2127170381543010717"
+      }
+     ],
+     "topic": [
+      "business"
+     ],
+     "image": {
+      "file": "images/spacex-tesla-merger.jpg",
+      "credit": "Photo: @firesidealpha",
+      "alt": "Photo from @firesidealpha’s post (first of 2)",
+      "w": 504,
+      "h": 560,
+      "kind": "photo",
+      "auto": true,
+      "print_file": "images/spacex-tesla-merger-print.jpg",
+      "lead": true
+     }
+    },
+    {
+     "type": "post",
+     "id": "f-2127182807231557943",
+     "author": "Fireside Alpha",
+     "handle": "firesidealpha",
+     "text": "Google's Logan Kilpatrick says Neon reception has been \"crazy\" and is the payoff of the whole Gemini 4 series, built on a new pretrained model focused on coding and agents\n\n\"I don't think actually the question is what did we do with Neon that's specifically different. I feel like it's this iteration cycle that we've been on. And so I think you see both with Argon and Carbon, Hydrogen, and then ultimately culminating with Neon.\"\n\n\"I feel like it's this whole Gemini 4 model series that has been fundamentally different. I think it started with a new pretrained model. I think it started with this deep focus on coding and agentic use cases.\"\n\n\"And so it's been amazing to see that manifest in a model that people are really enjoying using. And so the reception has been crazy. It's honestly been a ton of fun to see the hype. And it reminds you actually how early, and how willing people are to actually move between products and models if things turn the corner for them, which has been really cool to see.\"",
+     "url": "https://x.com/firesidealpha/status/2127182807231557943",
+     "date": "2026-11-29T23:27:57Z"
+    },
+    {
+     "type": "post",
+     "id": "f-2127256630815515060",
+     "author": "Fireside Alpha",
+     "handle": "firesidealpha",
+     "text": "SpaceX's Riley Trettel says its Memphis-area build has hotels always booked, local businesses booming, and 30 food trucks a day feeding its ArmyX workers\n\n\"We have also built what we call ArmyX at SpaceX, where we are building a massive construction workforce inside the company to be able to build these facilities as fast as we can. We want to add to that ArmyX as much as we can.\"\n\n\"That ArmyX has been built locally in Memphis. We call it the greater Mid-South region, Memphis, Tennessee, and Southaven, Mississippi, largely in a homegrown fashion.\"\n\n\"The local businesses have seen massive booms. There's stuff that you can see out there, whether it be the mayor of Memphis talking about this or business owners in the Memphis and Southaven area talking about this.\"\n\n\"I know from personal experience, I can't get a hotel. If I ever try to book a hotel out there, they're always all booked. So the hotels are booming.\"\n\n\"I know the gas stations are doing a lot of business, and there's food trucks at that facility, which is awesome. We have 30 food trucks that come in and feed all the employees, and we know people have built amazing businesses on that.\"",
+     "url": "https://x.com/firesidealpha/status/2127256630815515060",
+     "date": "2026-11-30T04:21:17Z",
+     "image": {
+      "file": "images/f-2127256630815515060.jpg",
+      "credit": "Video still: @firesidealpha",
+      "alt": "Video still from @firesidealpha’s post",
+      "w": 640,
+      "h": 360,
+      "kind": "video",
+      "auto": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "feed",
+   "items": [
+    {
+     "type": "post",
+     "id": "feed-2127180106632442013",
+     "author": "Rose Celine Investments 🌹",
+     "handle": "realroseceline",
+     "text": "What has to go right for $MELI to return 15% a year? \n\nI've owned $MELI for a long time. Holding it taught me that a company can grow far bigger than you ever imagined, and you still have to do the math at today's price. So at $1,533, what would $MELI actually have to become for someone buying today to earn 15% a year for the next decade? …",
+     "url": "https://x.com/realroseceline/status/2127180106632442013",
+     "date": "2026-11-29T23:17:13Z"
+    },
+    {
+     "type": "post",
+     "id": "feed-2127179225853837444",
+     "author": "Fireside Alpha",
+     "handle": "firesidealpha",
+     "text": "Ex-OpenAI researcher Will DePue says people get Elon Musk and Sam Altman wrong: they aren't motivated by money, they want to win and be the harbingers of history\n\nSabrina Halper: \"From working with Sam, what do you think is misunderstood about him that you would be willing to say in a podcast?\"\n\nWill DePue: \"I'm a very off-the-cuff guy. I'll basically say anything, so I'll just be really honest. I think Sam's awesome, and we know each other fairly well. I've actually had the pleasure of meeting both Elon and Sam, and both of these experiences were very interesting. …",
+     "url": "https://x.com/firesidealpha/status/2127179225853837444",
+     "date": "2026-11-29T23:13:43Z"
+    },
+    {
+     "type": "post",
+     "id": "feed-2127187321812357617",
+     "author": "Simon Sarris",
+     "handle": "simonsarris",
+     "text": "Maybe you don't need a strong sense of hatred to make a good product, but you do need to forcefully reject what is bad over and over, in a way that amounts to having a severe disposition",
+     "url": "https://x.com/simonsarris/status/2127187321812357617",
+     "date": "2026-11-29T23:45:53Z"
+    },
+    {
+     "type": "post",
+     "id": "feed-2127207483483844623",
+     "author": "Molly O’Shea",
+     "handle": "MollySOShea",
+     "text": "Elon Musk believes his companies should be “absolutely hardcore about headcount and cost reduction.”\n\nBending Spoons Co-Founder Matteo Danieli says reducing headcount often actually makes companies operate better:\n\n“An external observer that's not privy to what happens here will see that the number of people working on a product decreases as a consequence of us taking over, and reasonably argue that we don't care about making the product better.” …",
+     "url": "https://x.com/MollySOShea/status/2127207483483844623",
+     "date": "2026-11-30T01:06:00Z"
+    },
+    {
+     "type": "post",
+     "id": "feed-2127278059426549974",
+     "author": "Roger",
+     "handle": "rdd147",
+     "text": "$12.6 Billion of financing has been halted for expansion of 2 Bridge Data Centers set to host $NVDA hardware for ByteDance.\n\nThe chip industry is in so much trouble. https://t.co/sYwKgnk0q4",
+     "url": "https://x.com/rdd147/status/2127278059426549974",
+     "date": "2026-11-30T05:46:26Z",
+     "image_url": "https://pbs.twimg.com/media/HYWcHuXakAA_qRU.jpg",
+     "image_alt": "",
+     "image": {
+      "file": "images/feed-2127278059426549974.jpg",
+      "credit": "Photo: @rdd147",
+      "alt": "Photo from @rdd147’s post",
+      "w": 960,
+      "h": 464,
+      "kind": "photo",
+      "auto": true,
+      "print_file": "images/feed-2127278059426549974-print.jpg"
+     }
+    },
+    {
+     "type": "post",
+     "id": "feed-2127187769080647898",
+     "author": "Jukan @ SEMICON JAPAN",
+     "handle": "jukan05",
+     "text": "RT @AndrewCurran_: Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago…",
+     "url": "https://x.com/jukan05/status/2127187769080647898",
+     "date": "2026-11-29T23:47:40Z"
+    },
+    {
+     "type": "post",
+     "id": "feed-2127190909913579862",
+     "author": "SemiAnalysis",
+     "handle": "SemiAnalysis_",
+     "text": "No model can reliably finish GDPx legal tasks. GPT-6.2 Astra is the only model to fully pass any, on 1.7% of them. On partial credit, Gemini 4 Neon leads at 41.3%, ahead of Astra (40.1%) and Muse Wonder Full (38.4%). (1/3)🧵 https://t.co/PAL2u7z6CL",
+     "url": "https://x.com/SemiAnalysis_/status/2127190909913579862",
+     "date": "2026-11-30T00:00:08Z"
+    },
+    {
+     "type": "post",
+     "id": "feed-2127325487253110832",
+     "author": "The Humanoid Hub",
+     "handle": "TheHumanoidHub",
+     "text": "Samsung's first in-house humanoid is reportedly headed to CES 2027, built to an internal demo in under six months. \n\n- Two bodies: the factory model:  5' 9\", 75kg, 30 degrees of freedom, 5kg lift), and a smaller 4' 6\" research model tuned for dynamic whole-body motion\n\n- The Samsung board saw full-body balance control and object manipulation. The short version can reportedly dance and flip …",
+     "url": "https://x.com/TheHumanoidHub/status/2127325487253110832",
+     "date": "2026-11-30T08:54:54Z",
+     "image_url": "https://pbs.twimg.com/media/HYXFuafaAAASv3U.jpg",
+     "image_alt": "",
+     "image": {
+      "file": "images/feed-2127325487253110832.jpg",
+      "credit": "Photo: @TheHumanoidHub",
+      "alt": "Photo from @TheHumanoidHub’s post (first of 2)",
+      "w": 960,
+      "h": 1234,
+      "kind": "photo",
+      "auto": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "goats",
+   "items": [
+    {
+     "type": "post",
+     "id": "g-2127198514061230240",
+     "author": "Chris Camillo",
+     "handle": "ChrisCamillo",
+     "text": "AI makes talent cheap. Making people feel something is the new flex.",
+     "url": "https://x.com/ChrisCamillo/status/2127198514061230240",
+     "date": "2026-11-30T00:30:21Z"
+    },
+    {
+     "type": "post",
+     "id": "g-2127371581747859470",
+     "author": "Paradis",
+     "handle": "ParadisLabs",
+     "text": "Morgan Stanley logic:\n\nStep 1: Release a note recommending “Max Overweight” stocks on November 16.\nStep 2: $QQQ drops by 10% in the next 5 trading days with many investors wiped out in the process.\nStep 3: Today, release a fresh note titled “Don’t Hesitate, It’s Go Time”\n\nHow do they keep getting away with this?! 😭",
+     "url": "https://x.com/ParadisLabs/status/2127371581747859470",
+     "date": "2026-11-30T11:58:04Z",
+     "image": {
+      "file": "images/g-2127371581747859470.jpg",
+      "credit": "Photo: @ParadisLabs",
+      "alt": "Photo from @ParadisLabs’s post (first of 2)",
+      "w": 960,
+      "h": 447,
+      "kind": "photo",
+      "auto": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "investments",
+   "items": [
+    {
+     "type": "post",
+     "id": "x-2127245506174673278",
+     "author": "Ren",
+     "handle": "ren_stocks",
+     "text": "Bill Ackman is giving us the clear picture:\n\n\"Earnings have been strong and stocks are pretty cheap while hedge funds have been selling and have de-levered massively.\"\n\nI'm done trying to predict the short-term action. I'm a net buyer at these prices.\n\nI won't miss the upside, even if that means it goes a bit lower first.\n\nTo be honest? I think we've already seen the bottom already.",
+     "url": "https://x.com/ren_stocks/status/2127245506174673278",
+     "date": "2026-11-30T03:37:05Z",
+     "group": "Market mood"
+    }
+   ]
+  },
+  {
+   "id": "holdings",
+   "items": [
+    {
+     "type": "story",
+     "id": "hold-nbis-ndx",
+     "ticker": "NBIS",
+     "headline": "Nebius faces a Nasdaq-100 cutoff today",
+     "summary": "Today, the last trading day of November, decides whether Nebius (and CoreWeave) stay in the Nasdaq-100: posters on his lists put the bar at roughly a $27.5 billion market cap at the close, a threshold that moves with the companies near the cutoff. @EndicottInvests expects removal but notes Nebius is about 0.1% of the index, so index funds' selling by Dec 21 would be hundreds of millions of dollars, not billions, and changes nothing fundamental.",
+     "sources": [
+      {
+       "name": "X @EndicottInvests",
+       "url": "https://x.com/EndicottInvests/status/2127194484261716362"
+      },
+      {
+       "name": "X @FunOfInvesting",
+       "url": "https://x.com/FunOfInvesting/status/2127214377921134913"
+      }
+     ],
+     "topic": [
+      "investing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "items": [
+    {
+     "type": "post",
+     "id": "x-2127298444117332138",
+     "author": "WeRide",
+     "handle": "WeRide_ai",
+     "text": "WeRide is the first autonomous driving company to achieve ISO 24089 certification for road vehicle software update engineering, following assessment by DEKRA. A milestone in strengthening OTA safety as we scale autonomous driving across 13 countries and 60+ cities. 💪\n$WRD https://t.co/Rat6PbYR4J",
+     "url": "https://x.com/WeRide_ai/status/2127298444117332138",
+     "date": "2026-11-30T07:07:27Z",
+     "image": {
+      "file": "images/x-2127298444117332138.jpg",
+      "credit": "Photo: @WeRide_ai",
+      "alt": "Photo from @WeRide_ai’s post (first of 2)",
+      "w": 960,
+      "h": 719,
+      "kind": "photo",
+      "auto": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "evergreen",
+   "items": [
+    {
+     "type": "evergreen",
+     "id": "ev-2127289395145548180",
+     "kind": "Post",
+     "title": "I didn't read the SALP letter, I just read what people thought about it",
+     "author": "bubble boi",
+     "handle": "bubbleboi",
+     "date": "2026-11-30",
+     "url": "https://x.com/bubbleboi/status/2127289395145548180",
+     "summary": "A long take that agrees with the Situational Awareness letter's conclusions for different reasons: ASML matters less as packaging drives the next performance leap, and it has little pricing power against TSMC. He pegs Anthropic's 2027 revenue near $350B, argues Nvidia's balance-sheet moat is narrowing as hyperscalers and labs cut supplier deals directly, and says land will be valued by the gigawatts it has online."
+    },
+    {
+     "type": "evergreen",
+     "id": "ev-2112358839370527207",
+     "kind": "Post",
+     "title": "Why does $NVDA trade at a decade-low forward P/E?",
+     "author": "Ross Hendricks",
+     "handle": "Ross__Hendricks",
+     "date": "2026-10-20",
+     "url": "https://x.com/Ross__Hendricks/status/2112358839370527207",
+     "summary": "Hendricks points at a customer taking $3B of Nvidia product a month that it cannot yet plug in, turning a cash cow cash-flow negative. Multiply that across major customers and the order books in sell-side models may need cutting, so the cheap-looking forward multiple may be the market's warning."
+    }
+   ]
+  },
+  {
+   "id": "passage",
+   "items": [
+    {
+     "type": "passage",
+     "id": "oliver-mindful",
+     "text": "Every day\nI see or hear\nsomething\nthat more or less\nkills me with delight,",
+     "author": "Mary Oliver",
+     "kind": "poem",
+     "work": "“Mindful” (excerpt)",
+     "source_url": "https://grateful.org/resource/mindful/",
+     "sources": [
+      {
+       "name": "grateful.org",
+       "url": "https://grateful.org/resource/mindful/"
+      }
+     ],
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "games",
+   "items": [
+    {
+     "type": "mathq",
+     "id": "mathq-2026-11-30",
+     "title": "Mental Math",
+     "problems": [
+      {
+       "q": "28 × 6",
+       "a": "168",
+       "how": "28 × 6 = 20 × 6 + 8 × 6 = 168"
+      },
+      {
+       "q": "35% of 200",
+       "a": "70",
+       "how": "10% is 20, so 35% = 3 × 20 + half of 20 = 70"
+      },
+      {
+       "q": "Fermi: a sheet of printer paper is about 0.1 mm thick. How tall is a stack of 40 reams of 500 sheets?",
+       "a": "about 2 m",
+       "how": "40 × 500 = 20,000 sheets × 0.1 mm = 2,000 mm = 2 m"
+      }
+     ]
+    },
+    {
+     "type": "wason",
+     "id": "wason-2026-11-30",
+     "title": "Four Cards",
+     "rule": "If a card has a vowel on one side, it has an even number on the other.",
+     "cards": [
+      "4",
+      "K",
+      "3",
+      "U"
+     ],
+     "answer": "U and 3",
+     "explanation": "U could hide something that breaks the rule; 3 breaks it if the other side turns out to be U. 4 can't break it (the rule never says only those cards have it), and K isn't covered by the rule at all. Most people pick the card that matches the rule's second half instead of the one that could falsify it."
+    },
+    {
+     "type": "crossword",
+     "id": "crossword-2026-11-30",
+     "title": "Mini Crossword",
+     "size": 5,
+     "cells": [
+      [
+       {
+        "b": true
+       },
+       {
+        "n": 1
+       },
+       {
+        "n": 2
+       },
+       {
+        "n": 3
+       },
+       {
+        "b": true
+       }
+      ],
+      [
+       {
+        "n": 4
+       },
+       {
+        "n": null
+       },
+       {
+        "n": null
+       },
+       {
+        "n": null
+       },
+       {
+        "n": 5
+       }
+      ],
+      [
+       {
+        "n": 6
+       },
+       {
+        "n": null
+       },
+       {
+        "n": null
+       },
+       {
+        "n": null
+       },
+       {
+        "n": null
+       }
+      ],
+      [
+       {
+        "n": 7
+       },
+       {
+        "n": null
+       },
+       {
+        "n": null
+       },
+       {
+        "n": null
+       },
+       {
+        "n": null
+       }
+      ],
+      [
+       {
+        "b": true
+       },
+       {
+        "n": 8
+       },
+       {
+        "n": null
+       },
+       {
+        "n": null
+       },
+       {
+        "b": true
+       }
+      ]
+     ],
+     "clues": {
+      "across": [
+       {
+        "n": 1,
+        "clue": "Make imperfect",
+        "len": 3,
+        "answer": "MAR"
+       },
+       {
+        "n": 4,
+        "clue": "Engraving or carving in low relief on a stone",
+        "len": 5,
+        "answer": "CAMEO"
+       },
+       {
+        "n": 6,
+        "clue": "Relating to or concerned with a city or densely populated area",
+        "len": 5,
+        "answer": "URBAN"
+       },
+       {
+        "n": 7,
+        "clue": "A separate part of a whole",
+        "len": 5,
+        "answer": "PIECE"
+       },
+       {
+        "n": 8,
+        "clue": "The creation of beautiful or significant things",
+        "len": 3,
+        "answer": "ART"
+       }
+      ],
+      "down": [
+       {
+        "n": 1,
+        "clue": "A dark region of considerable extent on the surface of the moon",
+        "len": 5,
+        "answer": "MARIA"
+       },
+       {
+        "n": 2,
+        "clue": "A deep yellow color",
+        "len": 5,
+        "answer": "AMBER"
+       },
+       {
+        "n": 3,
+        "clue": "Act against or in opposition to",
+        "len": 5,
+        "answer": "REACT"
+       },
+       {
+        "n": 4,
+        "clue": "A small open container usually used for drinking; usually has a handle",
+        "len": 3,
+        "answer": "CUP"
+       },
+       {
+        "n": 5,
+        "clue": "The smallest whole number or a numeral representing this number",
+        "len": 3,
+        "answer": "ONE"
+       }
+      ]
+     },
+     "solution": [
+      "#MAR#",
+      "CAMEO",
+      "URBAN",
+      "PIECE",
+      "#ART#"
+     ]
+    },
+    {
+     "type": "riddle",
+     "id": "riddle-2026-11-30",
+     "title": "Riddle",
+     "q": "Some months have 31 days, some have 30. How many have 28?",
+     "a": "All twelve."
+    }
+   ]
+  }
+ ],
+ "funny_candidates": [
+  {
+   "type": "post",
+   "id": "funny-2127213959359201431",
+   "author": "Jukan @ SEMICON JAPAN",
+   "handle": "jukan05",
+   "text": "I keep hearing rumors that Anthropic’s November ARR is coming in higher than expected. https://t.co/vm1E4mIPoY https://t.co/Mb8nqoFqkR",
+   "url": "https://x.com/jukan05/status/2127213959359201431",
+   "date": "2026-11-30T01:31:44Z",
+   "image_url": "https://pbs.twimg.com/media/HYVhnS1bUAATal0.jpg",
+   "image_alt": "",
+   "score": 9.95
+  },
+  {
+   "type": "post",
+   "id": "funny-2127229729002623232",
+   "author": "MDH man",
+   "handle": "mholman12",
+   "text": "RT @arianamasters: 🚨BREAKING: WHISTLEBLOWERS ALLEGE IOWA ARMY PLANT COVERUP\n\nThe Army told the AP the lead azide had been stored at the pla…",
+   "url": "https://x.com/mholman12/status/2127229729002623232",
+   "date": "2026-11-30T02:34:24Z",
+   "score": 9.08
+  },
+  {
+   "type": "post",
+   "id": "funny-2127357249207369771",
+   "author": "Sigil Wen",
+   "handle": "0xSigil",
+   "text": "RT @naval: What I create, I remember. What I consume, I forget.",
+   "url": "https://x.com/0xSigil/status/2127357249207369771",
+   "date": "2026-11-30T11:01:07Z",
+   "score": 8.88
+  },
+  {
+   "type": "post",
+   "id": "funny-2127208860964561026",
+   "author": "Roger",
+   "handle": "rdd147",
+   "text": "Bernie Sanders gets smart. Warns Ai bubble is about to collapse the US financial system. $NVDA",
+   "url": "https://x.com/rdd147/status/2127208860964561026",
+   "date": "2026-11-30T01:11:28Z",
+   "score": 8.52
+  },
+  {
+   "type": "post",
+   "id": "funny-2127248268845518928",
+   "author": "bubble boi",
+   "handle": "bubbleboi",
+   "text": "Really good idea to me https://t.co/qkCeJ4WmmS",
+   "url": "https://x.com/bubbleboi/status/2127248268845518928",
+   "date": "2026-11-30T03:48:04Z",
+   "score": 8.32
+  },
+  {
+   "type": "post",
+   "id": "funny-2127325629343469951",
+   "author": "Zephyr",
+   "handle": "zephyr_z9",
+   "text": "Samsung will probably build a memory fab in US as well https://t.co/YgKPqObSAM",
+   "url": "https://x.com/zephyr_z9/status/2127325629343469951",
+   "date": "2026-11-30T08:55:28Z",
+   "score": 7.59
+  },
+  {
+   "type": "post",
+   "id": "funny-2127357710228406682",
+   "author": "Kip Herriage",
+   "handle": "KHerriage",
+   "text": "RT @GraduatedBen: Spain won the World Cup and expelled the communist government all in the span of like four months. Spaniards having a gen…",
+   "url": "https://x.com/KHerriage/status/2127357710228406682",
+   "date": "2026-11-30T11:02:57Z",
+   "score": 7.36
+  },
+  {
+   "type": "post",
+   "id": "funny-2127352213572075862",
+   "author": "ValueAnalyst",
+   "handle": "ValueAnalyst1",
+   "text": "RT @NickKristof: .@elonmusk has been on a tear this weekend, defending his decision to destroy USAID. And it's true that USAID could have u…",
+   "url": "https://x.com/ValueAnalyst1/status/2127352213572075862",
+   "date": "2026-11-30T10:41:06Z",
+   "score": 7.3
+  },
+  {
+   "type": "post",
+   "id": "funny-2127185596309180552",
+   "author": "Nic Cruz Patane",
+   "handle": "niccruzpatane",
+   "text": "Tesla FSD V15 just rolled out to even more customers today. \n\nCheck your cars if you haven’t yet! https://t.co/DOI8UFVukD",
+   "url": "https://x.com/niccruzpatane/status/2127185596309180552",
+   "date": "2026-11-29T23:39:02Z",
+   "image_url": "https://pbs.twimg.com/media/HYVIBnFWgAE19m7.jpg",
+   "image_alt": "",
+   "score": 7.19
+  },
+  {
+   "type": "post",
+   "id": "funny-2127192505062138286",
+   "author": "Gaetano",
+   "handle": "Gaetano2026",
+   "text": "Interesting $META https://t.co/oPDu94cUOA",
+   "url": "https://x.com/Gaetano2026/status/2127192505062138286",
+   "date": "2026-11-30T00:06:29Z",
+   "score": 7.0
+  },
+  {
+   "type": "post",
+   "id": "funny-2127376724337758301",
+   "author": "Designated Diver 🇺🇸🐻⚔",
+   "handle": "rstemler1",
+   "text": "RT @charlesmurray: Rousseau is responsible for the intellectual train wreck that is the legacy of the French Enlightenment. By that I mean…",
+   "url": "https://x.com/rstemler1/status/2127376724337758301",
+   "date": "2026-11-30T12:18:30Z",
+   "score": 6.96
+  },
+  {
+   "type": "post",
+   "id": "funny-2127302681614327843",
+   "author": "Yun-Ta Tsai",
+   "handle": "yunta_tsai",
+   "text": "My kid suddenly asked, “What’s viral today on X?”\n\nIn that instant, the Twitter I knew felt prehistoric. For this generation, X isn’t just another app. It is the era of the singularity.",
+   "url": "https://x.com/yunta_tsai/status/2127302681614327843",
+   "date": "2026-11-30T07:24:17Z",
+   "score": 6.58
+  },
+  {
+   "type": "post",
+   "id": "funny-2127208848696267135",
+   "author": "Bill Ackman",
+   "handle": "BillAckman",
+   "text": "RT @KanekoaTheGreat: @RandPaul Asks Samantha Power: 'Did USAID Fund Coronavirus Research In Wuhan China?'\n\n\"Should we be funding the Academ…",
+   "url": "https://x.com/BillAckman/status/2127208848696267135",
+   "date": "2026-11-30T01:11:25Z",
+   "score": 6.51
+  },
+  {
+   "type": "post",
+   "id": "funny-2127207980927983851",
+   "author": "Ren",
+   "handle": "ren_stocks",
+   "text": "$KOSPI $SKHY $MU $SNDK\n\nCould this be the very beginning of a beautiful rally? https://t.co/LvGZxyAyok",
+   "url": "https://x.com/ren_stocks/status/2127207980927983851",
+   "date": "2026-11-30T01:07:58Z",
+   "image_url": "https://pbs.twimg.com/media/HYVcT-8WwAAePSJ.jpg",
+   "image_alt": "",
+   "score": 6.43
+  },
+  {
+   "type": "post",
+   "id": "funny-2127271186895646999",
+   "author": "Jx1",
+   "handle": "stub077",
+   "text": "RT @timhatch: Homosexuals in 2008: “How does our right to marry affect you?!?”\n\nHomosexuals in 2026: “How dare these privately-funded Chris…",
+   "url": "https://x.com/stub077/status/2127271186895646999",
+   "date": "2026-11-30T05:19:08Z",
+   "score": 6.39
+  },
+  {
+   "type": "post",
+   "id": "funny-2127210712347152715",
+   "author": "Adrian Dittmann",
+   "handle": "AdrianDittmann",
+   "text": "Choosing to live righteously makes you a conscious agent of God’s will in the world.",
+   "url": "https://x.com/AdrianDittmann/status/2127210712347152715",
+   "date": "2026-11-30T01:18:50Z",
+   "score": 6.35
+  },
+  {
+   "type": "post",
+   "id": "funny-2127342998958841985",
+   "author": "David Senra",
+   "handle": "davidsenra",
+   "text": "Michael Rubin’s 3 traits of a real entrepreneur: \"they're born with it, they love it, they can't stop.” https://t.co/FA1pHmfzF3",
+   "url": "https://x.com/davidsenra/status/2127342998958841985",
+   "date": "2026-11-30T10:04:29Z",
+   "image_url": "https://pbs.twimg.com/media/HYXXLugbAAAQLWN.jpg",
+   "image_alt": "",
+   "score": 6.31
+  },
+  {
+   "type": "post",
+   "id": "funny-2127228547202728063",
+   "author": "Jerry",
+   "handle": "Theurgyer",
+   "text": "RT @DearS_o_n: I fell in love with this quote...\n\nA moving man will one day meet his luck.The road favours a traveller.",
+   "url": "https://x.com/Theurgyer/status/2127228547202728063",
+   "date": "2026-11-30T02:29:42Z",
+   "score": 6.26
+  },
+  {
+   "type": "post",
+   "id": "funny-2127369481139675470",
+   "author": "John Asghar",
+   "handle": "JahangirAsgha10",
+   "text": "RT @jamesdouma: Grey’s Law: “Any sufficiently advanced incompetence is indistinguishable from malice.”",
+   "url": "https://x.com/JahangirAsgha10/status/2127369481139675470",
+   "date": "2026-11-30T11:49:43Z",
+   "score": 6.23
+  },
+  {
+   "type": "post",
+   "id": "funny-2127199564855984491",
+   "author": "Molly O’Shea",
+   "handle": "MollySOShea",
+   "text": "RT @MichaelDell: The ultimate competitive advantage may not be a durable moat in the traditional sense. \n\nIt may be the ability to reinvent…",
+   "url": "https://x.com/MollySOShea/status/2127199564855984491",
+   "date": "2026-11-30T00:34:32Z",
+   "score": 6.05
+  },
+  {
+   "type": "post",
+   "id": "funny-2127253904337535261",
+   "author": "daniel brottman 🪷",
+   "handle": "danielbrottman",
+   "text": "RT @sarahlugor: i was meditating this morning and i opened my eyes to 3 humming birds and a sparrow around me like okay there’s levels to t…",
+   "url": "https://x.com/danielbrottman/status/2127253904337535261",
+   "date": "2026-11-30T04:10:27Z",
+   "score": 5.88
+  },
+  {
+   "type": "post",
+   "id": "funny-2127194943387247002",
+   "author": "OpenClaw🦞",
+   "handle": "openclaw",
+   "text": "RT @GoogleAIStudio: What are you building with Gemini 4 Neon this weekend?",
+   "url": "https://x.com/openclaw/status/2127194943387247002",
+   "date": "2026-11-30T00:16:10Z",
+   "score": 5.88
+  },
+  {
+   "type": "post",
+   "id": "funny-2127357765555232979",
+   "author": "Steven Zhang",
+   "handle": "steven_q_zhang",
+   "text": "RT @Baconbrix: damn even the Golden Gate has started migrating to Rust https://t.co/ye4pCvrPxx",
+   "url": "https://x.com/steven_q_zhang/status/2127357765555232979",
+   "date": "2026-11-30T11:03:10Z",
+   "image_url": "https://pbs.twimg.com/media/HYUNlPFaYAA9Ez2.jpg",
+   "image_alt": "",
+   "score": 5.79
+  },
+  {
+   "type": "post",
+   "id": "funny-2127223144742043888",
+   "author": "Tevis",
+   "handle": "FunOfInvesting",
+   "text": "Neon is a game-changer. $GOOG",
+   "url": "https://x.com/FunOfInvesting/status/2127223144742043888",
+   "date": "2026-11-30T02:08:14Z",
+   "score": 5.72
+  },
+  {
+   "type": "post",
+   "id": "funny-2127199291001430056",
+   "author": "Tao Lin",
+   "handle": "tao_lin",
+   "text": "Message me if you’re a book editor who likes my writing.",
+   "url": "https://x.com/tao_lin/status/2127199291001430056",
+   "date": "2026-11-30T00:33:27Z",
+   "score": 5.54
+  },
+  {
+   "type": "post",
+   "id": "funny-2127188953141047779",
+   "author": "Riva",
+   "handle": "rivatez",
+   "text": "RT @Madisonkanna: I believe it’s important to listen to the AI doomers, but it feels like that’s all I hear.\n\nFor my show on @MTSlive, I’d…",
+   "url": "https://x.com/rivatez/status/2127188953141047779",
+   "date": "2026-11-29T23:52:22Z",
+   "score": 5.52
+  },
+  {
+   "type": "post",
+   "id": "funny-2127236915724235024",
+   "author": "Gassers Ghost ™",
+   "handle": "3BluesFan",
+   "text": "RT @ESPNInsights: On this day in 2000, the St. Louis Blues overcame a 5-0 3rd period deficit to win 6-5 in overtime over the Maple Leafs!…",
+   "url": "https://x.com/3BluesFan/status/2127236915724235024",
+   "date": "2026-11-30T03:02:57Z",
+   "score": 5.21
+  },
+  {
+   "type": "post",
+   "id": "funny-2127371494774727114",
+   "author": "Nick Gray",
+   "handle": "nickgraynews",
+   "text": "RT @jmrphy: Having children is at once much better and much worse than anyone ever communicates. The platitudes about how great it is are t…",
+   "url": "https://x.com/nickgraynews/status/2127371494774727114",
+   "date": "2026-11-30T11:57:43Z",
+   "score": 5.09
+  },
+  {
+   "type": "post",
+   "id": "funny-2127247805068845067",
+   "author": "Stephen Pimentel",
+   "handle": "StephenPiment",
+   "text": "Why would she lie about this? https://t.co/zecjhOrNn0",
+   "url": "https://x.com/StephenPiment/status/2127247805068845067",
+   "date": "2026-11-30T03:46:13Z",
+   "score": 4.99
+  },
+  {
+   "type": "post",
+   "id": "funny-2127250935164342601",
+   "author": "The Kobeissi Letter",
+   "handle": "KobeissiLetter",
+   "text": "BREAKING: Nasdaq 100 futures extend gains to +1%, now up nearly +8% over the last week. https://t.co/Y3R4oKDi5e",
+   "url": "https://x.com/KobeissiLetter/status/2127250935164342601",
+   "date": "2026-11-30T03:58:40Z",
+   "image_url": "https://pbs.twimg.com/media/HYWDc5SWIAAbi93.jpg",
+   "image_alt": "",
+   "score": 4.92
+  },
+  {
+   "type": "post",
+   "id": "funny-2127257734961668602",
+   "author": "anu",
+   "handle": "anuatluru",
+   "text": "RT @ljin18: The arc of my time in technology has been a journey in shedding a certain naïveté about how the world changes. For much of my c…",
+   "url": "https://x.com/anuatluru/status/2127257734961668602",
+   "date": "2026-11-30T04:25:41Z",
+   "score": 4.89
+  },
+  {
+   "type": "post",
+   "id": "funny-2127188426923331619",
+   "author": "Elon Musk",
+   "handle": "elonmusk",
+   "text": "USAID did the dirty work https://t.co/4tSoHkDxbl",
+   "url": "https://x.com/elonmusk/status/2127188426923331619",
+   "date": "2026-11-29T23:50:16Z",
+   "score": 4.86
+  },
+  {
+   "type": "post",
+   "id": "funny-2127201598916981092",
+   "author": "Babyfolio",
+   "handle": "babyfolio",
+   "text": "Volatility is coming. As of we didn't have enough of it. https://t.co/anNjc1WNSR",
+   "url": "https://x.com/babyfolio/status/2127201598916981092",
+   "date": "2026-11-30T00:42:37Z",
+   "score": 4.8
+  },
+  {
+   "type": "post",
+   "id": "funny-2127213525248716871",
+   "author": "Dumb Money",
+   "handle": "DumbMoneyTV",
+   "text": "Jensen is just like the rest. 🤦🏻‍♂️\n$NVDA https://t.co/yjITEYhuVC",
+   "url": "https://x.com/DumbMoneyTV/status/2127213525248716871",
+   "date": "2026-11-30T01:30:00Z",
+   "score": 4.79
+  },
+  {
+   "type": "post",
+   "id": "funny-2127292594157748696",
+   "author": "Augustus Doricko",
+   "handle": "ADoricko",
+   "text": "This is possible btw https://t.co/4QAtKZvD3u https://t.co/MdGMhJIroo",
+   "url": "https://x.com/ADoricko/status/2127292594157748696",
+   "date": "2026-11-30T06:44:12Z",
+   "image_url": "https://pbs.twimg.com/media/HYWpVTOWcAAhArY.jpg",
+   "image_alt": "",
+   "score": 4.55
+  },
+  {
+   "type": "post",
+   "id": "funny-2127194198965383502",
+   "author": "Pepe Invests",
+   "handle": "pepemoonboy",
+   "text": "This would lowkey be better than the negative returns my portfolio has received this year 🤣 https://t.co/1YD6WA5MW1",
+   "url": "https://x.com/pepemoonboy/status/2127194198965383502",
+   "date": "2026-11-30T00:13:13Z",
+   "score": 4.53
+  },
+  {
+   "type": "post",
+   "id": "funny-2127193764565332467",
+   "author": "Joseph Norman",
+   "handle": "normonics",
+   "text": "If rumors are confirmed this will change everything. Ive heard it's one of the big labs. https://t.co/2ubT1zTxgr",
+   "url": "https://x.com/normonics/status/2127193764565332467",
+   "date": "2026-11-30T00:11:29Z",
+   "score": 4.53
+  },
+  {
+   "type": "post",
+   "id": "funny-2127267277326405807",
+   "author": "sourcery",
+   "handle": "sourceryy",
+   "text": "RT @sourceryy: David @friedberg reacts to @JTLonsdale saying he would pay 90% in taxes if it meant the US would become a functioning societ…",
+   "url": "https://x.com/sourceryy/status/2127267277326405807",
+   "date": "2026-11-30T05:03:36Z",
+   "score": 4.52
+  },
+  {
+   "type": "post",
+   "id": "funny-2127187444361838979",
+   "author": "Chris Williamson",
+   "handle": "ChrisWillx",
+   "text": "RT @SteveStuWill: \"Contrary to widespread belief, when you consider both paid and unpaid labor, fathers and mothers do similar amounts of w…",
+   "url": "https://x.com/ChrisWillx/status/2127187444361838979",
+   "date": "2026-11-29T23:46:22Z",
+   "score": 4.51
+  },
+  {
+   "type": "post",
+   "id": "funny-2127227308306247765",
+   "author": "Libertarian Party of Colorado",
+   "handle": "LPCO",
+   "text": "RT @LSpoonerd: Ron Paul throwing shade. 🫶🏼 https://t.co/U7qwB1z60O",
+   "url": "https://x.com/LPCO/status/2127227308306247765",
+   "date": "2026-11-30T02:24:46Z",
+   "score": 4.49
+  }
+ ],
+ "seconds": {
+  "items": [
+   {
+    "type": "post",
+    "id": "more-2127184911434179041",
+    "author": "Nebulizer",
+    "handle": "SMASIMHO",
+    "text": "Microsoft AI CEO on overbuild: \"Things are just getting started\"\n\n$NBIS is just getting started. But what's more important is how you can monetize each unit of compute. \n\n*cough cough wink wink TOKEN FACTORY* https://t.co/HKxbOwn8pl",
+    "url": "https://x.com/SMASIMHO/status/2127184911434179041",
+    "date": "2026-11-29T23:36:18Z"
+   },
+   {
+    "type": "post",
+    "id": "more-2127290876175225325",
+    "author": "Jim Liu",
+    "handle": "jiahanjimliu",
+    "text": "$IREN: What Makes the Model Work\n\nAppreciate the feedback from @dolphinR123 on my IREN model. Basically for the IREN model to work, IREN must be able to obtain ABF financing to cover a significant amount of the Capex with a medium amount of prepayments and a small amount of dilution which I do model. …",
+    "url": "https://x.com/jiahanjimliu/status/2127290876175225325",
+    "date": "2026-11-30T06:37:22Z"
+   },
+   {
+    "type": "post",
+    "id": "more-2127307397031195091",
+    "author": "Milk Road AI",
+    "handle": "MilkRoadAI",
+    "text": "Memory stocks in Asia are having a HUGE day.\n\nKioxia is up about 10.5%, SK Hynix is up about 8.4%, and SoftBank is also higher.\n\nOver the past five days, Kioxia has climbed more than 20%. SK Hynix was down more than 60% from its June high at one point.\n\nKorea's plan to expand its market stabilization fund is helping sentiment, but we do not think people realize how oversold these names got.\n\n$MU and $SNDK should feel this when the United States opens.",
+    "url": "https://x.com/MilkRoadAI/status/2127307397031195091",
+    "date": "2026-11-30T07:43:01Z",
+    "image_url": "https://pbs.twimg.com/media/HYW2zfOboAAAIOo.jpg",
+    "image_alt": "English Google Finance 1-day SK Hynix chart showing 1,203,000 won, up 8.38 percent, as of November 30, 1:39 p.m. Korea time."
+   },
+   {
+    "type": "post",
+    "id": "more-2127184989695451228",
+    "author": "The Kobeissi Letter",
+    "handle": "KobeissiLetter",
+    "text": "BREAKING: US stock market futures rise as technology stocks continue to see strong demand from dip buyers:\n\n1. S&amp;P 500: +0.4%\n2. Nasdaq 100: +0.6%\n3. Dow Jones: +0.3%\n4. Silver: +2.0%\n5. Gold: +1.5%\n\nThe S&amp;P 500 is now set to extend its rally to +6.0% in 6 days.",
+    "url": "https://x.com/KobeissiLetter/status/2127184989695451228",
+    "date": "2026-11-29T23:36:37Z"
+   },
+   {
+    "type": "post",
+    "id": "more-2127210933965762854",
+    "author": "Ren",
+    "handle": "ren_stocks",
+    "text": "$NVDA\n\nIf you didn’t buy Nvidia on Friday at 125, that’s fair, without Jensen it was not the same.\n\nBut if you didn’t buy at 141… then what exactly are you waiting for? https://t.co/n5hWANfC2g",
+    "url": "https://x.com/ren_stocks/status/2127210933965762854",
+    "date": "2026-11-30T01:19:42Z"
+   },
+   {
+    "type": "post",
+    "id": "more-2127363926497395125",
+    "author": "Daniel Romero",
+    "handle": "HyperTechInvest",
+    "text": "I wholeheartedly believe that if you're assessing an investment in AI by number of users, token rates, adoption or popularity in 2026, you're missing the big picture\n\nAnd I think many people get this wrong with $META Muse\n\nNothing you see today really matters\n\nTo assess this technology, you have to start from first principles\n\nDo the lesser labs even have a business if AI goes from a competitive race to winner-takes-all at some point, as Leopold believes?\n\nThe answer is no.\n\nSo that's what you have to analyze, not surface-level figures …",
+    "url": "https://x.com/HyperTechInvest/status/2127363926497395125",
+    "date": "2026-11-30T11:27:39Z"
+   },
+   {
+    "type": "post",
+    "id": "more-2127255069082959974",
+    "author": "Nic Cruz Patane",
+    "handle": "niccruzpatane",
+    "text": "FSD V15 Reality View seen running in a Tesla Cybercab Engineering Vehicle. \n\nI wonder if it’s coming to Robotaxi visualizations soon?  https://t.co/2SzVKd9FdM",
+    "url": "https://x.com/niccruzpatane/status/2127255069082959974",
+    "date": "2026-11-30T04:15:05Z"
+   },
+   {
+    "type": "post",
+    "id": "more-2127183622386204778",
+    "author": "Mimi Morgan",
+    "handle": "mimikmorgan",
+    "text": "Good night, this first day of Advent. 🙏🏻💙\n\nOn those days when we didn't do waiting well. \n\nWe can say, \"This is hard, Lord,\" and let Him be the one who comes toward us. \n\nThat might be the whole prayer for the night. https://t.co/QfjLSqHxSl",
+    "url": "https://x.com/mimikmorgan/status/2127183622386204778",
+    "date": "2026-11-29T23:31:11Z",
+    "image_url": "https://pbs.twimg.com/media/HYVGOu0WAAA7vNY.jpg",
+    "image_alt": ""
+   }
+  ]
+ }
+}
