@@ -1,0 +1,411 @@
+{
+ "schema": 1,
+ "paper": "field-notes",
+ "date": "2026-11-30",
+ "sections": [
+  {
+   "id": "feed",
+   "items": [
+    {
+     "type": "post",
+     "id": "slow-2127344888610013377",
+     "author": "Massimo",
+     "handle": "Rainmaker1973",
+     "text": "Iridescent clouds are a diffraction phenomenon caused by small water droplets or small ice crystals individually scattering light.\n\nThey often occur on lenticular clouds on top of a cumulonimbus, called pileus.",
+     "url": "https://x.com/Rainmaker1973/status/2127344888610013377",
+     "date": "2026-11-30T10:12:00Z",
+     "group": "feed"
+    },
+    {
+     "type": "post",
+     "id": "slow-2127089165343019225",
+     "author": "Dad Jokes",
+     "handle": "Dadsaysjokes",
+     "text": "First rule of family gatherings: always bring your own vehicle so you can leave when you want.",
+     "url": "https://x.com/Dadsaysjokes/status/2127089165343019225",
+     "date": "2026-11-29T17:15:51Z",
+     "group": "feed"
+    },
+    {
+     "type": "post",
+     "id": "slow-2127187321812357617",
+     "author": "Simon Sarris",
+     "handle": "simonsarris",
+     "text": "Maybe you don't need a strong sense of hatred to make a good product, but you do need to forcefully reject what is bad over and over, in a way that amounts to having a severe disposition",
+     "url": "https://x.com/simonsarris/status/2127187321812357617",
+     "date": "2026-11-29T23:45:53Z",
+     "group": "feed"
+    },
+    {
+     "type": "post",
+     "id": "slow-2127040886534221976",
+     "author": "Ryan Holiday",
+     "handle": "RyanHoliday",
+     "text": "5 Rules That Transformed How I Read:\n\n- Take a book everywhere\n- If you’re not reading with a pen, you’re not really reading\n- Forget the news, the best way to understand what’s happening in the world is by reading books…usually old books\n- A lot of people read, not enough people re-read\n- Never read without taking extracts.",
+     "url": "https://x.com/RyanHoliday/status/2127040886534221976",
+     "date": "2026-11-29T14:04:00Z",
+     "group": "feed"
+    },
+    {
+     "type": "post",
+     "id": "slow-2127363007911264704",
+     "author": "Massimo",
+     "handle": "Rainmaker1973",
+     "text": "While out fishing with his family, this man noticed an eagle circling above their boat.\n\nRealizing it was eyeing the fish he had just caught, he tossed it into the air and the eagle swooped down gracefully to snatch it mid flight.",
+     "url": "https://x.com/Rainmaker1973/status/2127363007911264704",
+     "date": "2026-11-30T11:24:00Z",
+     "group": "feed"
+    },
+    {
+     "type": "post",
+     "id": "slow-2127012196446273545",
+     "author": "Bishop Robert Barron",
+     "handle": "BishopBarron",
+     "text": "Friends, we’ve come to the First Sunday of Advent, which is the beginning of the liturgical year—and a great time to go back to basics. Here’s one of the fundamentals of Christianity: Jesus Christ is the savior. Thus, to appreciate him properly, you have to experience the need for a savior—someone who can liberate us from the captivity of sin. The hard work of Advent is precisely to move into this spiritual space so that we can experience the joy of Christmas.",
+     "url": "https://x.com/BishopBarron/status/2127012196446273545",
+     "date": "2026-11-29T12:10:00Z",
+     "group": "feed"
+    }
+   ]
+  },
+  {
+   "id": "faith",
+   "items": [
+    {
+     "type": "passage",
+     "id": "fn-bible-job-38-4-7",
+     "text": "Where wast thou when I laid the foundations of the earth? declare, if thou hast understanding. Who hath laid the measures thereof, if thou knowest? or who hath stretched the line upon it? Whereupon are the foundations thereof fastened? or who laid the corner stone thereof; When the morning stars sang together, and all the sons of God shouted for joy?",
+     "author": "The Bible",
+     "work": "Job 38:4–7",
+     "translation": "KJV",
+     "kind": "scripture",
+     "group": "faith"
+    },
+    {
+     "type": "post",
+     "id": "slow-2127085233421922400",
+     "author": "Desiring God",
+     "handle": "desiringGod",
+     "text": "“How precious is your steadfast love, O God! The children of mankind take refuge in the shadow of your wings.” —Psalm 36:7",
+     "url": "https://x.com/desiringGod/status/2127085233421922400",
+     "date": "2026-11-29T17:00:13Z",
+     "group": "faith"
+    },
+    {
+     "type": "post",
+     "id": "slow-2127024812769841293",
+     "author": "Chuck Swindoll",
+     "handle": "chuckswindoll",
+     "text": "Advent begins with a God who gave first.\n\nIf He didn't hold back His own Son, we can loosen our grip on lesser things. And when He presses on the one thing we hold tightest, it's an invitation to trust Him with it, not a threat. Open hands can receive far more than clenched ones.",
+     "url": "https://x.com/chuckswindoll/status/2127024812769841293",
+     "date": "2026-11-29T13:00:08Z",
+     "group": "faith",
+     "image": {
+      "file": "images/slow-2127024812769841293.jpg",
+      "credit": "Photo: @chuckswindoll",
+      "alt": "Photo from @chuckswindoll’s post",
+      "w": 960,
+      "h": 1200,
+      "kind": "photo",
+      "auto": true,
+      "print_file": "images/slow-2127024812769841293-print.jpg"
+     }
+    },
+    {
+     "type": "post",
+     "id": "slow-2127039933302833283",
+     "author": "Ligonier Ministries",
+     "handle": "Ligonier",
+     "text": "Paul teaches that we are justified by faith “apart from works.” But James tells us that “faith apart from works is dead.”\n\nHow can we reconcile these two teachings?\n\nToday on @RYMRadio, listen as @RCSproul helps us resolve this supposed contradiction.",
+     "url": "https://x.com/Ligonier/status/2127039933302833283",
+     "date": "2026-11-29T14:00:13Z",
+     "group": "faith"
+    },
+    {
+     "type": "post",
+     "id": "slow-2127183622386204778",
+     "author": "Mimi Morgan",
+     "handle": "mimikmorgan",
+     "text": "Good night, this first day of Advent. 🙏🏻💙\n\nOn those days when we didn't do waiting well.\n\nWe can say, \"This is hard, Lord,\" and let Him be the one who comes toward us.\n\nThat might be the whole prayer for the night.",
+     "url": "https://x.com/mimikmorgan/status/2127183622386204778",
+     "date": "2026-11-29T23:31:11Z",
+     "group": "faith",
+     "image": {
+      "file": "images/slow-2127183622386204778.jpg",
+      "credit": "Photo: @mimikmorgan",
+      "alt": "Photo from @mimikmorgan’s post",
+      "w": 960,
+      "h": 687,
+      "kind": "photo",
+      "auto": true,
+      "print_file": "images/slow-2127183622386204778-print.jpg"
+     }
+    },
+    {
+     "type": "post",
+     "id": "slow-2127070028931404285",
+     "author": "Billy Graham",
+     "handle": "BillyGraham",
+     "text": "“Whether prayer changes our situation or not, one thing is certain: prayer will change us.” —Billy Graham",
+     "url": "https://x.com/BillyGraham/status/2127070028931404285",
+     "date": "2026-11-29T15:59:48Z",
+     "group": "faith"
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "items": [
+    {
+     "type": "post",
+     "id": "slow-2122762825059742206",
+     "author": "Dr. Rhonda Patrick",
+     "handle": "foundmyfitness",
+     "text": "U.S. adult obesity rose by nearly 12 percentage points between 2000 and 2018. The question is why.\n\nBy most measures, we aren’t eating more: Survey data find no significant increase in reported calorie intake in the last few decades.\n\nAre we moving less? Among U.S. and European adults, energy spent on physical activity has actually increased.\n\nA major factor appears to be that we're burning less energy at rest - basal metabolism has declined by roughly 200 calories per day, on average. As Dariush Mozaffarian says, “This could entirely explain the obesity epidemic.”\n\nHe thinks changes in food quality, especially ultra-processing, may suppress thermogenesis, the energy we release as heat, through effects on the microbiome, brown fat, and muscle. That raises the possibility that what we eat affects how much energy we burn, not just how much we consume.\n\nWe talk about some of these foods and food compounds in the latest episode of the podcast.",
+     "url": "https://x.com/foundmyfitness/status/2122762825059742206",
+     "date": "2026-11-17T18:44:31Z",
+     "group": "science",
+     "image": {
+      "file": "images/slow-2122762825059742206.jpg",
+      "credit": "Video still: @foundmyfitness",
+      "alt": "Video still from @foundmyfitness’s post",
+      "w": 960,
+      "h": 540,
+      "kind": "video",
+      "auto": true
+     }
+    },
+    {
+     "type": "post",
+     "id": "slow-2127244481300672701",
+     "author": "Dutch Rojas",
+     "handle": "DutchRojas",
+     "text": "Some of what keeps you alive is older than the planet you live on.\n\nThe iron in your blood was forged through stellar processes before Earth existed. Scattered into space, it became part of the material that formed our solar system.\n\nNow it helps carry oxygen through your body.\n\nSomething made in an earlier generation of stars is helping you take your next breath.\n\nThat deserves a moment before we get back to arguing on the internet.",
+     "url": "https://x.com/DutchRojas/status/2127244481300672701",
+     "date": "2026-11-30T03:33:01Z",
+     "group": "science"
+    },
+    {
+     "type": "post",
+     "id": "slow-2127226150581670132",
+     "author": "Science News",
+     "handle": "ScienceNews",
+     "text": "Nearly 100 million years ago, spindly legged grasshoppers may have scooted across water like modern day water striders. The clues are in the fossilized insects’ legs and feet.",
+     "url": "https://x.com/ScienceNews/status/2127226150581670132",
+     "date": "2026-11-30T02:20:10Z",
+     "group": "science"
+    },
+    {
+     "type": "post",
+     "id": "slow-2124949541094867165",
+     "author": "Dr. Rhonda Patrick",
+     "handle": "foundmyfitness",
+     "text": "I take 10 grams of creatine every day, and a big reason is for my brain, not just my muscles.\n\nThe brain is incredibly energy-demanding, and emerging research suggests creatine can help preserve cognitive performance when the brain is under stress, particularly during sleep deprivation.\n\nBecause it's harder to increase creatine levels in the brain than in muscle, I take a higher dose than the standard 3–5 grams. We still need more research, but I think the potential benefits for brain health are compelling.",
+     "url": "https://x.com/foundmyfitness/status/2124949541094867165",
+     "date": "2026-11-23T19:33:44Z",
+     "group": "science"
+    },
+    {
+     "type": "post",
+     "id": "slow-2127194248290128127",
+     "author": "New Scientist",
+     "handle": "newscientist",
+     "text": "A trial starting in 2027 will see Indigenous people in the Amazon given cash in the hopes of reducing deforestation. The idea is that income security will make communities less likely to sell or lease land to loggers and miners.",
+     "url": "https://x.com/newscientist/status/2127194248290128127",
+     "date": "2026-11-30T00:13:24Z",
+     "group": "science",
+     "image": {
+      "file": "images/slow-2127194248290128127.jpg",
+      "credit": "Photo: @newscientist",
+      "alt": "Photo from @newscientist’s post",
+      "w": 960,
+      "h": 1200,
+      "kind": "photo",
+      "auto": true
+     }
+    },
+    {
+     "type": "post",
+     "id": "slow-2127364525510844480",
+     "author": "Smithsonian Magazine",
+     "handle": "SmithsonianMag",
+     "text": "Roughly three dozen chimpanzees currently live at the Keeling Center for Comparative Medicine and Research in Bastrop, Texas. Next year, however, these primates will move to a retirement home at an animal sanctuary, according to an announcement by the National Institutes of Health on November 18.",
+     "url": "https://x.com/SmithsonianMag/status/2127364525510844480",
+     "date": "2026-11-30T11:30:02Z",
+     "group": "science"
+    }
+   ]
+  },
+  {
+   "id": "ideas",
+   "items": [
+    {
+     "type": "post",
+     "id": "slow-2127039922037027262",
+     "author": "Academy of American Poets",
+     "handle": "POETSorg",
+     "text": "11/29/26 “A birdless heaven, seadusk, one lone star\nPiercing the west,”",
+     "url": "https://x.com/POETSorg/status/2127039922037027262",
+     "date": "2026-11-29T14:00:10Z",
+     "group": "ideas",
+     "image": {
+      "file": "images/slow-2127039922037027262.jpg",
+      "credit": "Photo: @POETSorg",
+      "alt": "\"Tutto è sciolto\" by James Joyce\n\nA birdless heaven, seadusk, one lone star\nPiercing the west,\nAs thou, fond heart, love’s time, so faint, so far,\nRememberest.\n\nThe clear young eyes’ soft look, the candid brow,\nThe fragrant hair,\nFalling as through the silence falleth now\nDusk of the air.\n\nWhy then, remembering those shy\nSweet lures, repine\nWhen the dear love she yielded with a sigh\nWas all but thine?",
+      "w": 960,
+      "h": 1200,
+      "kind": "photo",
+      "auto": true,
+      "print_file": "images/slow-2127039922037027262-print.jpg"
+     }
+    },
+    {
+     "type": "post",
+     "id": "slow-2127173725556805850",
+     "author": "Paul Graham",
+     "handle": "paulg",
+     "text": "Study for the Official Portrait of Kaiser Franz I of Austria, executed during his Majesty’s Luncheon, March 27th 1832, Vienna.",
+     "url": "https://x.com/paulg/status/2127173725556805850",
+     "date": "2026-11-29T22:51:51Z",
+     "group": "ideas"
+    },
+    {
+     "type": "post",
+     "id": "slow-2127241240530006079",
+     "author": "Pico Iyer",
+     "handle": "PicoIyer",
+     "text": "“Our age has shifted all emphasis to the here and now,” Jung observed sixty years ago, “and this brought about a demonization of man and his world.” It seems that looking closely into dreams and the subconscious might be a way of gazing deep into the future.",
+     "url": "https://x.com/PicoIyer/status/2127241240530006079",
+     "date": "2026-11-30T03:20:08Z",
+     "group": "ideas"
+    },
+    {
+     "type": "post",
+     "id": "slow-2127299764157030771",
+     "author": "Stephen Pimentel",
+     "handle": "StephenPiment",
+     "text": "The truth is just the opposite: Aristotle’s works are rich in worthy ideas, and were this not so, he would not be worth reading.",
+     "url": "https://x.com/StephenPiment/status/2127299764157030771",
+     "date": "2026-11-30T07:12:41Z",
+     "group": "ideas"
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "items": [
+    {
+     "type": "post",
+     "id": "slow-2127346398396137617",
+     "author": "Massimo",
+     "handle": "Rainmaker1973",
+     "text": "The best letter of recommendation ever.\n\nThe recommendation letter for John Nash, the Princeton game theorist who won the 1994 Nobel Prize in economics and was portrayed by Russell Crowe in A Beautiful Mind.",
+     "url": "https://x.com/Rainmaker1973/status/2127346398396137617",
+     "date": "2026-11-30T10:18:00Z",
+     "group": "people",
+     "image": {
+      "file": "images/slow-2127346398396137617.jpg",
+      "credit": "Photo: @Rainmaker1973",
+      "alt": "Photo from @Rainmaker1973’s post",
+      "w": 733,
+      "h": 810,
+      "kind": "photo",
+      "auto": true
+     }
+    },
+    {
+     "type": "post",
+     "id": "slow-2127353948415676913",
+     "author": "Massimo",
+     "handle": "Rainmaker1973",
+     "text": "She turned her son's little clothes into a blanket full of memories.\n\n[📹 minnie_sews]",
+     "url": "https://x.com/Rainmaker1973/status/2127353948415676913",
+     "date": "2026-11-30T10:48:00Z",
+     "group": "people"
+    }
+   ]
+  },
+  {
+   "id": "craft",
+   "items": [
+    {
+     "type": "post",
+     "id": "slow-2127064509659414953",
+     "author": "smitten kitchen",
+     "handle": "smittenkitchen",
+     "text": "What if you like quiche but there's never enough of it? This refreshingly green, mostly vegetable, and longtime favorite quiche has been stretched and tweaked to feed a small crowd, and it's one of my go-tos for potlucks and holiday events.",
+     "url": "https://x.com/smittenkitchen/status/2127064509659414953",
+     "date": "2026-11-29T15:37:52Z",
+     "group": "craft",
+     "image": {
+      "file": "images/slow-2127064509659414953.jpg",
+      "credit": "Photo: @smittenkitchen",
+      "alt": "Photo from @smittenkitchen’s post",
+      "w": 960,
+      "h": 640,
+      "kind": "photo",
+      "auto": true
+     }
+    },
+    {
+     "type": "post",
+     "id": "slow-2127341257668112433",
+     "author": "Paul Graham",
+     "handle": "paulg",
+     "text": "The Longines cal 431, a last ditch effort to keep up with quartz movements launched in 1967. It runs at twice the frequency of a conventional movement, 36,000 VPH, meaning 10 ticks per second. Well-preserved ones keep time really well, within a second or two a day.",
+     "url": "https://x.com/paulg/status/2127341257668112433",
+     "date": "2026-11-30T09:57:34Z",
+     "group": "craft"
+    }
+   ]
+  },
+  {
+   "id": "humor",
+   "items": [
+    {
+     "type": "post",
+     "id": "slow-2127206288815735074",
+     "author": "The Babylon Bee",
+     "handle": "TheBabylonBee",
+     "text": "Amazing: Clairvoyant Man Can Always Guess What Will Happen Next In Wife’s Hallmark Movie",
+     "url": "https://x.com/TheBabylonBee/status/2127206288815735074",
+     "date": "2026-11-30T01:01:15Z",
+     "group": "humor"
+    },
+    {
+     "type": "post",
+     "id": "slow-2126768299459391822",
+     "author": "The Babylon Bee",
+     "handle": "TheBabylonBee",
+     "text": "Courageous Dissident Reads Banned Book He Bought From The 'Banned Books' Section Of Barnes & Noble",
+     "url": "https://x.com/TheBabylonBee/status/2126768299459391822",
+     "date": "2026-11-28T20:00:50Z",
+     "group": "humor"
+    },
+    {
+     "type": "post",
+     "id": "slow-2127174759372747213",
+     "author": "Dad Jokes",
+     "handle": "Dadsaysjokes",
+     "text": "I went for an interview for a job today and the manager said, \"We're looking for someone who's responsible.\"\n\n\"Well, I'm your man.\" I replied, \"In my last job, whenever anything went wrong, they said I was responsible.\"",
+     "url": "https://x.com/Dadsaysjokes/status/2127174759372747213",
+     "date": "2026-11-29T22:55:58Z",
+     "group": "humor"
+    }
+   ]
+  }
+ ],
+ "joke": {
+  "type": "joke",
+  "id": "joke-post-2126833200173658410",
+  "text": "Being abducted by aliens might just be the vacation I need at this point.",
+  "author": "Dad Jokes",
+  "handle": "Dadsaysjokes",
+  "where": "on X, @Dadsaysjokes",
+  "source": "a post by @Dadsaysjokes",
+  "post_id": "2126833200173658410"
+ },
+ "coverage": "28 posts from 21 voices and one passage of Scripture and one credited joke, November 17 to November 30, 2026. About 5 minutes.",
+ "words": 1260,
+ "description": "A calm 5-minute read: From Your Feed, Faith & Scripture, Nature & Science, Books & Ideas, People & Stories, Craft & Work, Something Light. Ends with a real, credited joke."
+}

@@ -1,21 +1,21 @@
 {
  "format": "mediabot-latest/1",
  "paper": "signal-seeker",
- "date": "2026-11-29",
- "date_long": "Sunday, November 29, 2026",
+ "date": "2026-11-30",
+ "date_long": "Monday, November 30, 2026",
  "pages": {
-  "print": 8,
-  "digital": 36
+  "print": 6,
+  "digital": 26
  },
- "built_at": "2026-11-29T07:21:23-05:00",
- "words": 1178,
- "read_min": 5,
- "edition": "../2026-11-29/",
+ "built_at": "2026-11-30T07:25:06-05:00",
+ "words": 1023,
+ "read_min": 4,
+ "edition": "../2026-11-30/",
  "print_pdf": "print.pdf",
  "digital_pdf": "digital.pdf",
- "edition_print_pdf": "../2026-11-29/signal-seeker-2026-11-29-print.pdf",
+ "edition_print_pdf": "../2026-11-30/signal-seeker-2026-11-30-print.pdf",
  "absolute": {
-  "edition": "https://chrisjamesmedia.github.io/MediaBot/signal-seeker/2026-11-29/",
+  "edition": "https://chrisjamesmedia.github.io/MediaBot/signal-seeker/2026-11-30/",
   "print_pdf": "https://chrisjamesmedia.github.io/MediaBot/signal-seeker/latest/print.pdf",
   "digital_pdf": "https://chrisjamesmedia.github.io/MediaBot/signal-seeker/latest/digital.pdf"
  }
