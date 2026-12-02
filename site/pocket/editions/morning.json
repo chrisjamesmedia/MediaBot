@@ -1,0 +1,24 @@
+{
+ "format": "mediabot-pocket-latest/1",
+ "id": "morning-2026-12-02",
+ "kind": "morning",
+ "made": "2026-12-02T07:18:23-05:00",
+ "source_built_at": "2026-12-02T07:18:23-05:00",
+ "file": null,
+ "papers": [
+  {
+   "paper": "field-notes",
+   "name": "Field Notes",
+   "date": "2026-12-02",
+   "built_at": "2026-12-02T07:18:23-05:00",
+   "read_min": 6
+  },
+  {
+   "paper": "signal-seeker",
+   "name": "Signal Seeker",
+   "date": "2026-12-02",
+   "built_at": "2026-12-02T07:17:25-05:00",
+   "read_min": 12
+  }
+ ]
+}

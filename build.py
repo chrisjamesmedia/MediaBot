@@ -994,6 +994,17 @@ def write_latest(pdir, ed, base, slug):
         f'{html.escape(ed["date_long"])}</a> · <a href="print.pdf">Print PDF</a></p></body></html>\n')
 
 
+def build_pocket():
+    """Refresh Pocket Media's catalog and morning content. Does not touch the app HTML or other papers.
+    Writes site/pocket/catalog.js, content.js, and editions/morning.json. Leaves editions/latest.json
+    alone when it already points at an on-demand edition. See docs/pocket-media.md."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("pocket_media", ROOT / "tools" / "pocket_media.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    mod.write(SITE)
+
+
 def build_indexes(site_cfg, private=False):
     E = env()
     SITE = PRIVATE_SITE if private else globals()["SITE"]
@@ -1019,6 +1030,8 @@ def build_indexes(site_cfg, private=False):
             listed.append({"paper": paper, "latest": eds[0]})
             urls += [f"/{slug}/"] + [f"/{slug}/{e['date']}/" for e in eds]
     (SITE / "index.html").write_text(E.get_template("root.html.j2").render(site=site_cfg, papers=listed, base=base, root="", url_path="/", private_copy=private))
+    if not private:
+        urls.append("/pocket/")
     if private:
         (SITE / "robots.txt").write_text("User-agent: *\nDisallow: /\n")
         print("indexes: site-private/ (local only)")
@@ -1037,6 +1050,7 @@ def build_indexes(site_cfg, private=False):
     build_create(site_cfg)
     build_start(site_cfg)
     build_creators(site_cfg)
+    build_pocket()
     print(f"indexes: site/index.html ({len(listed)} public paper(s))")
 
 
