@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-02",
+ "date_long": "Wednesday, December 2, 2026",
+ "lead": "Dr. Rhonda Patrick on X",
+ "pages": {
+  "print": 4,
+  "digital": 33
+ },
+ "pdfs": {
+  "print": "field-notes-2026-12-02-print.pdf",
+  "digital": "field-notes-2026-12-02-digital.pdf",
+  "email": "field-notes-2026-12-02-email.html"
+ },
+ "sections": [
+  "From Your Feed",
+  "Faith & Scripture",
+  "Nature & Science",
+  "Books & Ideas",
+  "People & Stories",
+  "Craft & Work",
+  "Something Light"
+ ],
+ "recipe": null,
+ "words": 1386,
+ "read_min": 6,
+ "built_at": "2026-12-02T07:18:23-05:00"
+}
