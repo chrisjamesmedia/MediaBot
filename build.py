@@ -10,6 +10,7 @@
     .venv/bin/python build.py --editor                           # only rebuild the recipe editor (site/edit/)
     .venv/bin/python build.py --create                           # only rebuild Quick Create (site/create/)
     .venv/bin/python build.py --start                            # only rebuild onboarding + profile (site/start/, site/profile/)
+    .venv/bin/python build.py --creators                         # only rebuild the creator-list editor (site/creators/)
 
 Sections marked `private: true` in paper.yaml go only into site-private/ (gitignored, never published).
 
@@ -690,6 +691,20 @@ def build_create(site_cfg):
     print(f"create: site/create/index.html ({len(data['items'])} sample items)")
 
 
+def build_creators(site_cfg):
+    """site/creators/: the creator-list editor. The current lists and the checked public suggestion pool are baked in
+    (tools/creators.py site-data); edits live in the reader's browser until sent (docs/creators.md). No follows here."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    import creators
+    data = creators.site_data()
+    out = SITE / "creators"
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "index.html").write_text(env().get_template("creators.html.j2").render(
+        site=site_cfg, base=public_base(site_cfg.get("web_base", "")), root="../", url_path="/creators/", noindex=True,
+        verified=data.get("verified", ""), data_json=Markup(json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))))
+    print("creators: site/creators/index.html (" + ", ".join(f"{k} {sum(len(l['accounts']) for l in v['lanes'])}" for k, v in data["papers"].items()) + " accounts)")
+
+
 def build_start(site_cfg):
     """site/start/ (onboarding, four short steps) and site/profile/ (the same controls on one page, for edits).
     Both read and write the reader's profile in their own browser (localStorage "mediabot.profile.v1",
@@ -1021,6 +1036,7 @@ def build_indexes(site_cfg, private=False):
     build_editor(site_cfg)
     build_create(site_cfg)
     build_start(site_cfg)
+    build_creators(site_cfg)
     print(f"indexes: site/index.html ({len(listed)} public paper(s))")
 
 
@@ -1042,6 +1058,10 @@ def main(argv):
         build_editor(site_cfg); return
     if "--create" in flags:
         build_create(site_cfg); return
+    if "--creators" in flags:
+        if (SITE / "assets").exists(): shutil.rmtree(SITE / "assets")
+        shutil.copytree(STATIC, SITE / "assets")
+        build_creators(site_cfg); return
     if "--start" in flags:
         if (SITE / "assets").exists(): shutil.rmtree(SITE / "assets")
         shutil.copytree(STATIC, SITE / "assets")

@@ -1,0 +1,144 @@
+{
+ "_about": "Public suggestion pool for Signal Seeker's account list. Verified read-only on X on the 'verified' date (name and bio matched). Add more only after a lookup.",
+ "verified": "2026-12-02",
+ "pool": [
+  {
+   "handle": "karpathy",
+   "name": "Andrej Karpathy",
+   "section": "Tech & AI",
+   "blurb": "AI researcher"
+  },
+  {
+   "handle": "ylecun",
+   "name": "Yann LeCun",
+   "section": "Tech & AI",
+   "blurb": "Professor at NYU; ex Chief AI Scientist at Meta"
+  },
+  {
+   "handle": "JeffDean",
+   "name": "Jeff Dean",
+   "section": "Tech & AI",
+   "blurb": "Former Chief Scientist at Google"
+  },
+  {
+   "handle": "fchollet",
+   "name": "François Chollet",
+   "section": "Tech & AI",
+   "blurb": "Creator of Keras and ARC-AGI"
+  },
+  {
+   "handle": "DrJimFan",
+   "name": "Jim Fan",
+   "section": "Tech & AI",
+   "blurb": "NVIDIA Director of Robotics"
+  },
+  {
+   "handle": "emollick",
+   "name": "Ethan Mollick",
+   "section": "Tech & AI",
+   "blurb": "Wharton professor studying AI"
+  },
+  {
+   "handle": "AndrewYNg",
+   "name": "Andrew Ng",
+   "section": "Tech & AI",
+   "blurb": "Co-founder of Coursera"
+  },
+  {
+   "handle": "stratechery",
+   "name": "Stratechery",
+   "section": "Tech & AI",
+   "blurb": "Articles and updates from Stratechery"
+  },
+  {
+   "handle": "morganhousel",
+   "name": "Morgan Housel",
+   "section": "Investments",
+   "blurb": "Author, Collaborative Fund"
+  },
+  {
+   "handle": "awealthofcs",
+   "name": "Ben Carlson",
+   "section": "Investments",
+   "blurb": "Writes about finance with common sense"
+  },
+  {
+   "handle": "BrianFeroldi",
+   "name": "Brian Feroldi",
+   "section": "Investments",
+   "blurb": "Teaches investors to analyze businesses"
+  },
+  {
+   "handle": "dollarsanddata",
+   "name": "Nick Maggiulli",
+   "section": "Investments",
+   "blurb": "Author of Just Keep Buying"
+  },
+  {
+   "handle": "patrick_oshag",
+   "name": "Patrick OShaughnessy",
+   "section": "Investments",
+   "blurb": "Host of Invest Like the Best"
+  },
+  {
+   "handle": "michaelbatnick",
+   "name": "Michael Batnick",
+   "section": "Investments",
+   "blurb": "Long-distance reader"
+  },
+  {
+   "handle": "farnamstreet",
+   "name": "Farnam Street",
+   "section": "Worth Reading",
+   "blurb": "Deep conversations with the best in the world"
+  },
+  {
+   "handle": "aeonmag",
+   "name": "Aeon Magazine",
+   "section": "Worth Reading",
+   "blurb": "A magazine of ideas and culture"
+  },
+  {
+   "handle": "openculture",
+   "name": "Open Culture",
+   "section": "Worth Reading",
+   "blurb": "Daily culture, free courses, films and books"
+  },
+  {
+   "handle": "dailystoic",
+   "name": "Daily Stoic",
+   "section": "Worth Reading",
+   "blurb": "Stoic wisdom for everyday life"
+  },
+  {
+   "handle": "ThisIsSethsBlog",
+   "name": "Seth Godin",
+   "section": "Worth Reading",
+   "blurb": "Author and blogger"
+  },
+  {
+   "handle": "DrAndyGalpin",
+   "name": "Andy Galpin, PhD",
+   "section": "Science & Health",
+   "blurb": "Professor of human performance"
+  },
+  {
+   "handle": "hubermanlab",
+   "name": "Andrew D. Huberman, Ph.D.",
+   "section": "Science & Health",
+   "blurb": "Stanford neurobiology professor; host of Huberman Lab"
+  },
+  {
+   "handle": "veritasium",
+   "name": "Veritasium",
+   "section": "Science & Health",
+   "blurb": "Videos about science and education"
+  },
+  {
+   "handle": "SciShow",
+   "name": "SciShow",
+   "section": "Science & Health",
+   "blurb": "Hank Green and team, science every day"
+  }
+ ]
+}

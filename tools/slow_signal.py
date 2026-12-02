@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Field Notes (v2): pick a calm, varied read of 15-25 lasting X posts (plus one passage of Scripture), NOT about AI,
+"""Field Notes (v2): pick a calm, varied read of 15-25 lasting X posts (plus one or two KJV passages in Biblical), NOT about AI,
 NOT about investing, NOT about politics or war. Sized to a 3-10 minute read (900-2,500 words).
 
     .venv/bin/python tools/slow_signal.py field-notes 2026-11-26 /tmp/feed/p*.json                           # dry run: show the pick
@@ -12,11 +12,11 @@ NOT about investing, NOT about politics or war. Sized to a 3-10 minute read (900
     ... --topic ID=section,... file a post under a section (faith, science, ideas, people, craft, humor)
     ... --cuts 40              print this many cut examples per reason (default 4)
     ... --full 60              print the top 60 survivors in full (with quoted text) so the worker can read them
-    ... --no-scripture         leave out the daily passage
+    ... --no-scripture         leave out the daily passage(s)
 
 Input: raw replies of the read-only X tools, saved OUTSIDE the repo, one file per page. Positional dumps are the
 reader's home timeline and Lists; --evergreen is bookmarks/likes (never labeled as such in the public paper); both
-feed the opening "From Your Feed" section after AI / investing / politics cuts. --curated fills the topic sections.
+feed the opening "Your Feed" section after AI / investing / politics cuts. --curated fills the topic sections.
 and search_posts_all pages for the curated accounts). Both `note_tweet` and `note_post` (long-post text) are understood.
 
 How the filter works (paper.yaml sources.x.slow), applied to the post AND to any post it quotes:
@@ -25,6 +25,12 @@ How the filter works (paper.yaml sources.x.slow), applied to the post AND to any
   2. HARD words (exclude.ai / money / politics_war / ragebait): one whole-word hit cuts the post. These are only unambiguous words.
   3. SOFT words (exclude.soft): words that are fine alone ("judge", "border", "market", "trade", "token", "meta", "ice", "money") but
      together mean a post is drifting to politics, tech or finance. One soft hit is kept; two different ones cut it.
+Diversity (enforced in code, see take() and the "Diversity check" printout; paper.yaml sources.x.slow.diversity):
+  - Your Feed: at most ONE post per author, and at most `feed_max_per_lane` (2) posts from the same lane (food, health, or a topic).
+  - Whole paper: at most `max_per_author_hard` (2) posts per author (raise one author with --allow-author handle, only for a real reason).
+  - At most `max_food` (2) food/recipe posts and `max_health` (2) health/nutrition posts per edition.
+  - "restricted" accounts (curated_accounts.json: heavy politics/promos) pass only a clearly non-political, on-topic post (no soft words, the
+    restricted_words list, a real topic hit), 1 per author and at most `max_restricted` (2) per edition; they are skipped when nothing fits.
 Topic: every section scores the post by how many of its topic words it uses; a curated account's default section counts too.
 Selection: each section's minimum first (best score), then the best of what is left, one post per author (a second only if the paper
 is still short), the section maximums, then stop at the count and word targets. Nothing is invented or shortened: full post text
@@ -102,7 +108,7 @@ def arg_list(argv, flag):
 
 
 def main(argv):
-    flags = ("--skip", "--pin", "--topic", "--evergreen", "--curated", "--cuts", "--full")
+    flags = ("--skip", "--pin", "--topic", "--evergreen", "--curated", "--cuts", "--full", "--allow-author")
     args, i = [], 0
     while i < len(argv):
         if argv[i] in flags: i += 2; continue
@@ -111,6 +117,7 @@ def main(argv):
     if len(args) < 2: sys.exit(__doc__)
     write = "--write" in argv
     skip_ids, pin_ids = set(arg_list(argv, "--skip")), arg_list(argv, "--pin")
+    allow_authors = {h.lstrip("@").lower() for h in arg_list(argv, "--allow-author")}
     topic_of = dict(x.split("=", 1) for x in arg_list(argv, "--topic"))
     evergreen, curated_files = arg_list(argv, "--evergreen"), arg_list(argv, "--curated")
     ncuts = int((arg_list(argv, "--cuts") or ["4"])[0])
@@ -124,6 +131,12 @@ def main(argv):
     wcfg = cfg.get("words") or {}
     w_min, w_target, w_max = int(wcfg.get("min", 900)), int(wcfg.get("target", 1800)), int(wcfg.get("max", 2500))
     per_author_max = int(cfg.get("max_per_author", 2))
+    dv = cfg.get("diversity") or {}
+    hard_author_max = int(dv.get("max_per_author_hard", 2))      # whole paper; --allow-author lifts it for one handle
+    feed_lane_max = int(dv.get("feed_max_per_lane", 2))
+    max_food, max_health, max_restricted = int(dv.get("max_food", 2)), int(dv.get("max_health", 2)), int(dv.get("max_restricted", 2))
+    food_rx, health_rx = word_re(dv.get("food_words") or []), word_re(dv.get("health_words") or [])
+    restricted_rx = word_re(dv.get("restricted_words") or [])
     min_chars = int(cfg.get("min_chars", 100)); min_chars_voice = int(cfg.get("min_chars_voice", 55))
     ed_day = datetime.datetime.fromisoformat(date + "T23:59:59+00:00")
     max_age = datetime.timedelta(days=float(cfg.get("max_age_days", 3)))
@@ -139,8 +152,8 @@ def main(argv):
     if cfg.get("curated_accounts") and (pdir / cfg["curated_accounts"]).exists():
         for sec, g in json.loads((pdir / cfg["curated_accounts"]).read_text()).items():
             if sec.startswith("_"): continue
-            for kind in ("voices", "orgs"):
-                for h in g.get(kind) or []: reg.setdefault(h.lower(), (sec, "org" if kind == "orgs" else "voice"))
+            for kind in ("voices", "restricted", "orgs"):
+                for h in g.get(kind) or []: reg.setdefault(h.lower(), (sec, {"orgs": "org", "restricted": "restricted"}.get(kind, "voice")))
     ex_cfg = dict(cfg.get("exclude") or {})
     soft_words = ex_cfg.pop("soft", [])
     soft_rx, soft_hits = word_re(soft_words), int(cfg.get("soft_hits", 2))
@@ -200,6 +213,7 @@ def main(argv):
         return None
 
     cut_ex, scored, seen_text = {}, [], {}
+    lane_of, flags_of = {}, {}                    # pid -> lane ("food", "health", a topic id, "other"); pid -> (is_food, is_health)
     by_author = {}                                # engagement per author across the dumps: a post is judged against its author's usual
     for pid_, t_ in posts.items():
         m_ = t_.get("public_metrics") or {}
@@ -224,6 +238,7 @@ def main(argv):
         if not limit: limit = max_age
         reason = why.get(pid)
         need = (min_chars_voice if who == "voice" else (min_chars + 25 if who == "org" else min_chars))
+        if h in prefer: need = min(need, 40)                   # his own "worth reading" voices (Naval...) may be a single short line
         if reason: pass
         elif not h: reason = "author unknown"
         elif pid in skip_ids: reason = "skipped by editor"
@@ -248,6 +263,11 @@ def main(argv):
         else:
             ex = excluded(text) or (excluded(f"@{handle(q)} {qtext}") if q else None)
             if ex: reason = f"{ex[0]} ({ex[1]})"
+            elif who == "restricted":              # heavy-politics / promo accounts: no soft words at all, the extra word list, a real sentence
+                both_ = f"{text}\n{qtext}"
+                bad = (restricted_rx.search(both_) if restricted_rx else None) or (soft_rx.search(both_) if soft_rx else None)
+                if bad: reason = f"restricted account ({bad.group(1).lower()})"
+                elif nwords(bare) < 12: reason = "restricted account (too short to judge)"
         if not reason:
             nk = norm(text)
             if nk in seen_text and seen_text[nk] != pid: reason = "duplicate text"
@@ -263,6 +283,15 @@ def main(argv):
             continue
         both = text + "\n" + qtext
         hits = {k: len({m.group(1).lower() for m in rx.finditer(both)}) for k, rx in topics.items() if rx and k in sections}
+        real = {k: v for k, v in hits.items() if k != "feed"}
+        if who == "restricted" and pid not in pin_ids and not any(v >= 1 for k, v in real.items() if k != "humor"):
+            why[pid] = "restricted account (no clear non-political topic)"
+            cut_ex.setdefault("restricted account", []).append((h, pid, why[pid], " ".join(text.split())[:110]))
+            continue
+        is_food = bool(food_rx and food_rx.search(both))
+        is_health = bool(health_rx and health_rx.search(both)) and not is_food
+        lane_of[pid] = "food" if is_food else ("health" if is_health else (max(real.items(), key=lambda kv: kv[1])[0] if real and max(real.values()) > 0 else "other"))
+        flags_of[pid] = (is_food, is_health)
         if dflt in sections: hits[dflt] = hits.get(dflt, 0) + 2
         if topic_of.get(pid): topic = topic_of[pid]
         elif dflt == "humor": topic = "humor"                      # humor comes only from the humor accounts
@@ -284,7 +313,7 @@ def main(argv):
         score = math.log1p(eng) ** 0.7 * rel / (1 + fol / 1e5) ** 0.1 * lasting * body * (1.15 if is_ever else 1) * voice \
             * (1 if topic else 0.5) + (100 if pid in pin_ids else 0)
         feed_age = ever_age if is_ever else max_age
-        feed_ok = (("home" in kinds or "evergreen" in kinds) and age <= feed_age)
+        feed_ok = (("home" in kinds or "evergreen" in kinds) and age <= feed_age) or (dflt == "feed" and age <= cur_age)
         scored.append((score, pid, t, topic, q, who, feed_ok))
     scored.sort(key=lambda x: -x[0])
 
@@ -294,22 +323,33 @@ def main(argv):
     scripture = None
     if "--no-scripture" not in argv and (cfg.get("scripture", True)):
         import fn_scripture
-        scripture = fn_scripture.pick(date, record=False)
-        total_w += nwords(scripture["text"])
+        scripture = fn_scripture.pick(date, record=False)   # list of 1 or 2 verified KJV passages
+        total_w += sum(nwords(p["text"]) for p in scripture)
+
+    n_food = n_health = n_restricted = 0
+    feed_auth, feed_lane = Counter(), Counter()
 
     def take(s, author_cap, force=None):
-        nonlocal total_w
+        """Add a post if every limit allows it. The diversity rules live here, so no pass (pin, second post per author, backfill) can break them."""
+        nonlocal total_w, n_food, n_health, n_restricted
         score, pid, t, topic, q, who, feed_ok = s if len(s) == 7 else (*s, False)
         topic = force or topic
         if not topic or any(p[1] == pid for p in pick): return False
+        author_cap = min(author_cap, hard_author_max) if handle(t).lower() not in allow_authors else max(author_cap, 4)
         if per_auth[t["author_id"]] >= author_cap or per_sec[topic] >= max_per.get(topic, 99): return False
+        is_food, is_health = flags_of.get(pid, (False, False))
+        lane = lane_of.get(pid, "other")
+        if topic == "feed" and (feed_auth[t["author_id"]] >= 1 or (lane != "other" and feed_lane[lane] >= feed_lane_max)): return False
+        if (is_food and n_food >= max_food) or (is_health and n_health >= max_health) or (who == "restricted" and n_restricted >= max_restricted): return False
         w = words_of(t, q)
         if total_w + w > w_max or len(pick) >= max_count: return False
         per_auth[t["author_id"]] += 1; per_sec[topic] += 1; total_w += w
+        n_food += is_food; n_health += is_health; n_restricted += (who == "restricted")
+        if topic == "feed": feed_auth[t["author_id"]] += 1; feed_lane[lane] += 1
         pick.append((score, pid, t, topic, q, who, feed_ok))
         return True
 
-    if "feed" in sections:                                       # 0. From Your Feed first (his home, Lists, bookmarks, likes)
+    if "feed" in sections:                                       # 0. Your Feed first (his home, Lists, bookmarks, likes)
         for cap in (1, per_author_max):
             want = min_per.get("feed", 4) if cap == 1 else target_per.get("feed", 6)
             for s in scored:
@@ -353,7 +393,7 @@ def main(argv):
     print(f"{rows} rows, {len(cands)} distinct posts → {len(scored)} pass the filter "
           f"({sum(1 for s in scored if s[3])} with a section), {len(why)} cut")
     print("cut: " + ", ".join(f"{k} {v}" for k, v in reasons.most_common()))
-    for key in ("hook account", "ai", "money", "politics_war", "crude", "ragebait", "soft", "promo", "incomplete", "cut off at ~300 characters", "link caption", "media caption", "quotes a hook account"):
+    for key in ("hook account", "restricted account", "ai", "money", "politics_war", "crude", "ragebait", "soft", "promo", "incomplete", "cut off at ~300 characters", "link caption", "media caption", "quotes a hook account"):
         ex = cut_ex.get(key, [])
         if ex:
             print(f"\n  {key} ({len(ex)}), e.g.:")
@@ -362,19 +402,36 @@ def main(argv):
     refetch = [r_[1] for r_ in cut_ex.get("cut off at ~300 characters", []) if reg.get(r_[0])]
     if refetch:
         print(f"\nREFETCH ({len(refetch)} curated posts cut at ~300 characters; get_posts_by_ids, then pass that file LAST in --curated): " + ",".join(refetch[:100]))
-    print(f"\nField Notes pick: {len(pick)} posts" + (" + 1 passage" if scripture else "") + f" · {total_w} words ≈ {read_minutes(total_w)} min read "
+    print(f"\nField Notes pick: {len(pick)} posts" + (f" + {len(scripture)} passage{'s' if len(scripture)!=1 else ''}" if scripture else "") + f" · {total_w} words ≈ {read_minutes(total_w)} min read "
           f"(targets: {min_count}-{max_count} posts, {w_min}-{w_max} words)")
     for sid in sections:
         rows_ = [p for p in pick if p[3] == sid]
         if not rows_ and not (sid == "faith" and scripture): continue
         print(f"\n  == {sid} ({len(rows_)}; min {min_per[sid]}, max {max_per[sid]})")
-        if sid == "faith" and scripture: print(f"       passage  {scripture['work']} (KJV)")
+        if sid == "faith" and scripture:
+            for psg in scripture: print(f"       passage  {psg['work']} ({len(psg['text'].split())}w, KJV)")
         for score, pid, t, topic, q, who, *rest in rows_:
             txt = " ".join(tidy(full_text(t)).split())
             print(f"  {score:5.2f} @{handle(t):<16} {pid} {words_of(t, q):>3}w  {txt[:150]}"
                   + (f"\n          ⤷ quotes @{handle(q)}: {' '.join(tidy(full_text(q)).split())[:100]}" if q else ""))
     for sid in sections:
         if per_sec[sid] < min_per[sid]: print(f"\nSECTION {sid} is under its minimum ({per_sec[sid]} < {min_per[sid]}): pull more of its accounts, or --topic a post into it.")
+    # ---- diversity check (a safety net: take() already enforces these)
+    feed_pick = [p for p in pick if p[3] == "feed"]
+    fa = Counter(handle(p[2]).lower() for p in feed_pick)
+    wa = Counter(handle(p[2]).lower() for p in pick)
+    lanes = Counter(lane_of.get(p[1], "other") for p in feed_pick)
+    problems = []
+    if any(n > 1 for n in fa.values()): problems.append("Your Feed has more than one post from an author")
+    if any(n > hard_author_max and a not in allow_authors for a, n in wa.items()): problems.append(f"an author has more than {hard_author_max} posts")
+    if sum(flags_of.get(p[1], (0, 0))[0] for p in pick) > max_food: problems.append(f"more than {max_food} food posts")
+    if sum(flags_of.get(p[1], (0, 0))[1] for p in pick) > max_health: problems.append(f"more than {max_health} health posts")
+    if sum(1 for p in pick if p[5] == "restricted") > max_restricted: problems.append(f"more than {max_restricted} restricted-account posts")
+    print(f"\nDiversity check: feed {len(feed_pick)} posts from {len(fa)} authors, lanes " + ", ".join(f"{k} {v}" for k, v in lanes.most_common())
+          + f"; paper {len(pick)} posts from {len(wa)} authors (most from one: {max(wa.values()) if wa else 0}); food {sum(flags_of.get(p[1], (0, 0))[0] for p in pick)}/{max_food}"
+          + f", health {sum(flags_of.get(p[1], (0, 0))[1] for p in pick)}/{max_health}, restricted {sum(1 for p in pick if p[5] == 'restricted')}/{max_restricted}")
+    for pr in problems: print("DIVERSITY VIOLATION: " + pr)
+    if problems and write: sys.exit("refusing to write: diversity rules broken")
     taken = {p[1] for p in pick}
     print("\nnext in line (swap with --skip / --pin):")
     for score, pid, t, topic, q, who, *rest in [s for s in scored if s[1] not in taken and s[3]][:16]:
@@ -391,7 +448,7 @@ def main(argv):
     taken = {p[1] for p in pick}
     unused_feed = [s for s in scored if s[6] and s[1] not in taken]
     if unused_feed:
-        print(f"\nunused From Your Feed ({len(unused_feed)}; --pin to promote, --skip to veto):")
+        print(f"\nunused Your Feed ({len(unused_feed)}; --pin to promote, --skip to veto):")
         for score, pid, t_, topic, q, who, *rest in unused_feed[:20]:
             print(f"  {score:5.2f} @{handle(t_):<16} {pid}  {' '.join(tidy(full_text(t_)).split())[:120]}")
 
@@ -434,7 +491,8 @@ def main(argv):
             items = [to_item(pid, t, topic, q) for _, pid, t, topic, q, *_ in pick if topic == sid]
             if sid == "faith" and scripture:
                 import fn_scripture
-                items.insert(0, fn_scripture.item(fn_scripture.pick(date, record=True)))
+                for psg in reversed(fn_scripture.pick(date, record=True)):
+                    items.insert(0, fn_scripture.item(psg))
             if items: secs.append({"id": sid, "items": items})
         ed["sections"] = secs
         days = sorted(ts(t["created_at"]) for _, _, t, *_ in pick)
@@ -447,7 +505,7 @@ def main(argv):
             ed["joke"] = joke
         elif "joke" in ed:
             ed.pop("joke", None)
-        extra = (" and one passage of Scripture" if scripture else "") + (" and one credited joke" if joke else "")
+        extra = ((" and one passage of Scripture" if len(scripture)==1 else f" and {len(scripture)} passages of Scripture") if scripture else "") + (" and one credited joke" if joke else "")
         ed["coverage"] = (f"{len(pick)} posts from {voices} voices" + extra +
                           f", {days[0]:%B} {days[0].day} to {days[-1]:%B} {days[-1].day}, 2026. About {read_minutes(total_w)} minutes.")
         ed["words"] = total_w

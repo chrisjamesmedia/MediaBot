@@ -14,6 +14,7 @@
 <main class="wrap narrow ob" id="ob" data-mode="{{ mode }}" data-xconnect="{{ x_connect }}">
   <h1 class="ob-title">{{ "Your profile" if edit else "Set up your paper" }}</h1>
   <p class="ob-lede">People first, then topics, then a little fun. Everything stays in this browser.</p>
+  {% if edit %}<p class="ob-help small"><a href="../creators/">Edit the accounts your papers are made from</a></p>{% endif %}
   <div id="ob-banner" class="ob-banner" hidden></div>
   {% if not edit %}<ol class="ob-dots" aria-hidden="true"><li></li><li></li><li></li><li></li></ol>{% endif %}
 

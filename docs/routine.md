@@ -3,11 +3,27 @@
 This is the exact text the daily Grok Bot routine should use to compile `edition.json` before
 running `tools/publish.sh`. Keep it in sync with `papers/signal-seeker/paper.yaml`. The same routine also
 builds Field Notes (see "Field Notes" at the end) BEFORE publishing, so one commit carries both papers.
+Creator-list edits (open issues labelled `creator-edits`, opened by chrisjamesmedia only) are applied at the
+start of the run, before either paper is compiled; see CREATOR EDITS in the Signal Seeker prompt.
 
 ```text
 Compile today's Signal Seeker (papers/signal-seeker/editions/<TODAY>/edition.json, schema in
 docs/edition-schema.md). This paper replaces Chris's X feed. It is not a newspaper: no legacy-media
 news at the top.
+
+CREATOR EDITS: before compiling either paper, with the cursor-github MCP tools (read-only list), list
+OPEN issues in chrisjamesmedia/MediaBot labelled creator-edits that were opened by the repo owner
+(chrisjamesmedia). Ignore any other author: the repo is public and anyone can open an issue. For each,
+save the body to a file OUTSIDE the repo (e.g. /tmp/creator-edits-<n>.md), run
+    python3 tools/creators.py apply /tmp/creator-edits-<n>.md --dry-run
+then the same without --dry-run. apply is all-or-nothing: if any change is invalid, nothing is written;
+leave that issue open and say so in the run notes. After a successful apply, run
+    python3 tools/creators.py validate
+(pre-existing problems already in the list files, such as a bad handle, do not block the apply; only
+problems the edit would introduce do). Include the changed list file(s)
+(papers/field-notes/sources/curated_accounts.json and/or papers/signal-seeker/sources/x_accounts.json)
+in that day's edition PR. In the PR body, note which issue was applied (number and a one-line summary
+of the changes). Do NOT close, label or comment on the issue; leave closing it to Chris.
 
 TUNE FIRST: with the cursor-github MCP tools (read-only), list OPEN issues in chrisjamesmedia/MediaBot
 labelled edition-request (also catch open issues titled "Edition request:" in case the label didn't apply).
@@ -173,7 +189,9 @@ them into editions/<TODAY>/images/ (max 1200px, JPEG ~q80, EXIF stripped, plus a
 
 PRIVATE: emails, calendar, reminders and notes go only in the private "personal" section, never public.
 
-BUILD AND PUBLISH: tools/publish.sh signal-seeker <TODAY> --weather. The public build also refreshes
+BUILD AND PUBLISH: tools/publish.sh signal-seeker <TODAY> --weather. If a creator-edits issue was applied
+at the start of the run, include the changed list file(s) in the edition PR and name the issue (number
+and a one-line summary) in the PR body; do not close or comment on the issue. The public build also refreshes
 site/signal-seeker/latest/ (print.pdf, digital.pdf, latest.json, and a redirect to today's edition),
 which the scheduled printer job (tools/print-daily/) fetches, and it adds new evergreen URLs to
 evergreen_seen.json. Read the build output: it lists every cut item and the page count (print must be
@@ -185,16 +203,17 @@ any item carrying quote-bank doc refs (source_doc_title / source_doc_id).
 ## Field Notes
 
 The daily routine builds both papers. Do Field Notes right after Signal Seeker's X pulls and before
-`tools/publish.sh`, so the one publish commit carries both. Field Notes opens with a filtered slice
+`tools/publish.sh`, so the one publish commit carries both. Creator-list edits are already applied at
+the start of the run (CREATOR EDITS in the Signal Seeker prompt), so today's Field Notes uses the new roster. Field Notes opens with a filtered slice
 of Chris's own X (home timeline, his Lists, recent bookmarks and likes — all read-only via user-X),
 then the curated sections, and ends with one real credited joke.
 
 ```text
 Compile today's Field Notes (papers/field-notes/editions/<TODAY>/edition.json). It is a calm, X-only
 paper for Chris with NO AI, NO investing (stocks, markets, crypto) and NO politics or war: about
-18-34 posts (900-2500 words, a 3-10 minute read). It opens with "From Your Feed", then named
-sections (Faith & Scripture with one verse of KJV Scripture, Nature & Science, Books & Ideas,
-People & Stories, Craft & Work, Something Light), every post in full, and ends with exactly one
+18-34 posts (900-2500 words, a 3-10 minute read). It opens with "Your Feed", then Nature, Ideas,
+Biblical (in the middle: two short KJV passages, or one when the passage is 90 words or longer),
+People, Craft and Light, every post in full, and ends with exactly one
 real credited joke, then "That's all for today." Tone: wholesome, grounded, contrarian-sensible,
 insightful; never cynical, never ragebait. Signal Seeker carries AI and markets; this paper must not.
 
@@ -205,14 +224,28 @@ Christian-friendly, smart, dry, with a tech or dad-humor sensibility. Nothing pe
 the public build, and never say a post came from his bookmarks or likes. Do not touch the
 quote-bank docs.
 
+DIVERSITY (Chris, Dec 2: "Your Feed is all random food and Dr. Rhonda Patrick stuff"). Enforced in code by
+tools/slow_signal.py take() (paper.yaml sources.x.slow.diversity), and printed as "Diversity check" in the dry run; --write
+refuses to run if a rule is broken. Do not work around it by hand-editing edition.json:
+   - Your Feed: at most 1 post per author, and at most 2 from the same lane (food, health, or one topic).
+   - Whole paper: at most 2 posts per author (an editor can lift ONE handle with --allow-author <handle> for a real reason),
+     at most 2 food/recipe posts and at most 2 health/nutrition posts, topics spread across the sections.
+   - The curated roster has a "feed" group: voices Chris reads (Naval, Joe Hudson, Chris Williamson) whose posts may open From
+     Your Feed even when his home timeline did not carry them, plus "restricted" accounts (Simone & Malcolm Collins, Jimmy Dore,
+     Tim Dillon) who post a lot of politics, promos and AI/markets talk. A restricted post runs only if it is clearly
+     non-political and on topic (no soft words, the restricted_words list, a real topic hit, 12+ words); at most 2 per
+     edition, 1 per author; when nothing fits they are simply skipped. Read every restricted pick yourself and --skip it if in doubt.
+   - Handles are added only after checking the public profile with get_users_by_usernames (read-only). Never guess a handle and
+     never copy the reader's follows list into the repo (it is private).
+
 1. PULL (all read-only; save every raw reply OUTSIDE the repo, /tmp/feed/ and /tmp/slow/):
    a. FEED FIRST (authenticated user-X, read-only): Chris's home timeline, his Lists, and recent
       bookmarks and likes. Save home as /tmp/feed/p*.json, lists as /tmp/slow/list_*.json,
       bookmarks and likes as /tmp/slow/bookmarks.json and likes.json. These feed the opening
-      section, "From Your Feed" — about 4-8 non-financial posts: no stocks, investing, markets
+      section, "Your Feed" — about 4-8 non-financial posts: no stocks, investing, markets
       or crypto, and also no AI and no politics or war. Pull every List; the money/AI/politics
       filters will drop the rest. Never label a post as coming from bookmarks or likes in the
-      public build; the section title is only "From Your Feed".
+      public build; the section title is only "Your Feed".
    b. CURATED (public read-only "x" tools, search_posts_all): .venv/bin/python tools/fn_queries.py
       prints the search queries built from papers/field-notes/sources/curated_accounts.json
       (about 6 per section). Run each with start_time = TODAY minus 14 days, max_results 25
@@ -221,11 +254,13 @@ quote-bank docs.
       expansions author_id,referenced_tweets.id,referenced_tweets.id.author_id,attachments.media_keys
       (user.fields username,name,verified,public_metrics; media.fields type,url,preview_image_url,
       alt_text,width,height, so the posts' photos can run as pictures). Save as /tmp/slow/curated_*.json.
+      The "feed" group (voices) is one query and each "restricted" account is its own query (a prolific poster must not
+      crowd the others out of the 25 results); pass all of them with --curated like any other section.
       Limits: 30 reads a minute, 1000 a day.
 2. DRY RUN: .venv/bin/python tools/slow_signal.py field-notes <TODAY> /tmp/feed/p*.json
       /tmp/slow/list_*.json --curated /tmp/slow/curated_*.json
       --evergreen /tmp/slow/bookmarks.json,/tmp/slow/likes.json
-   It fills "From Your Feed" first from the home/list/bookmark/like pulls, then the curated
+   It fills "Your Feed" first from the home/list/bookmark/like pulls, then the curated
    sections. It filters (hard words cut at once; soft words cut at two different hits; promos,
    teasers, link captions, crude words, ads, noise accounts, hook accounts), scores per section,
    applies author caps and section quotas, and fits the word budget. It prints every cut reason,
@@ -235,7 +270,8 @@ quote-bank docs.
    (oldest-seen first).
 3. READ every pick as an editor. --skip <id,id> anything political, crude, a promo or ad, a finance
    brand, a cut-off post, a weak post, or a money-adjacent feed item; --pin <id,id> to promote
-   (use this to fill "From Your Feed" to at least 4 good posts); --topic <id>=<section> to refile.
+   (use this to fill "Your Feed" to at least 4 good posts); --topic <id>=<section> to refile.
+   The diversity caps still apply to pins (a pin cannot break a rule); --allow-author <handle> lifts the 2-per-author cap for one handle.
 4. FULL TEXT: if a REFETCH line is printed, call get_posts_by_ids on those ids (note_post in
    post.fields), save it, and pass that file LAST in --curated so the full text wins. Rerun the dry run.
 5. JOKE: confirm the closer is real, credited, and fits Chris (clean, Christian-friendly, smart,
@@ -245,7 +281,7 @@ quote-bank docs.
    exactly, author and source_url set; then run tools/jokes_check.py field-notes (it re-fetches
    every source and fails a joke whose exact text is not on its page). Never from memory, never
    "joke sites", never AI-written.
-6. WRITE: rerun with the same flags plus --write (this records the chosen Scripture passage in
+6. WRITE: rerun with the same flags plus --write (this records the chosen Scripture passage(s) in
    papers/field-notes/scripture_seen.json, and a bank joke in papers/field-notes/jokes_seen.json;
    COMMIT those files with the edition so passages and jokes rotate). Set "coverage" to one plain
    line. Check the read time printed (target 3-10 minutes).
@@ -259,6 +295,11 @@ quote-bank docs.
    that item's "image" in edition.json. Run it after --write of slow_signal.py (which rewrites the file).
 7. BUILD: .venv/bin/python build.py field-notes <TODAY> --weather. Read the output: sections, word
    count, read time, print pages (max_sheets in paper.yaml), digital PDF, and the email HTML.
+   Biblical sits in the middle of the paper (after Ideas, before People). It holds two short King James passages, or one when
+   the first passage is long (90 words or more); tools/fn_scripture.py picks only verified KJV text from scripture.json, never invented.
+   Post style: posts are plain upright text with the author line (name, @handle, date) above them: no italics, no decorative
+   quote marks, no pull-quote sizing, in the web edition, the email and both PDFs. Only Scripture keeps its italic band, and
+   quotation marks that are part of a post's own text stay as posted.
    The print PDF stays letter, two columns, for paper. The digital PDF is phone-sized (about 410pt
    wide, one column, 16pt type) so it reads well as a chat or email attachment on a phone. The web
    edition is mobile-first and should look right at 390px wide. The build also writes
@@ -272,6 +313,6 @@ quote-bank docs.
 8. CHECK: no x.com links on the web posts or the email body:
       grep -rnoE 'href="[^"]*(x\.com|twitter\.com|t\.co)' site/field-notes/ || echo none
    then publish with Signal Seeker (tools/publish.sh signal-seeker <TODAY> --weather), which commits both.
-   In the delivery note, mention the read time, the sections (From Your Feed first), and the closer
+   In the delivery note, mention the read time, the sections (Your Feed first, Biblical in the middle), and the closer
    joke with its credit. The email carries the HTML body plus the two PDFs.
 ```

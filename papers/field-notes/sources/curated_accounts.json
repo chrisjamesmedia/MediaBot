@@ -1,5 +1,17 @@
 {
- "_about": "Curated, calm X accounts for Field Notes, by default section. 'voices' are people or ministries posting standalone thoughts; 'orgs' are institutions (ranked lower, they often post headline teasers). Read-only public reads: tools/fn_queries.py turns this into search queries. Nothing here is followed, liked or messaged. Handles that do not exist or post nothing are simply skipped.",
+ "_about": "Curated, calm X accounts for Field Notes, by default section. 'voices' are people or ministries posting standalone thoughts; 'orgs' are institutions (ranked lower, they often post headline teasers). Read-only public reads: tools/fn_queries.py turns this into search queries. Nothing here is followed, liked or messaged. Handles that do not exist or post nothing are simply skipped. 'feed' = voices Chris reads whose posts may open From Your Feed even when the home timeline did not carry them. 'restricted' = accounts that post a lot of politics, promos or AI/markets talk: only a clearly non-political, on-topic post passes (tools/slow_signal.py filters them much harder: no soft words, the restricted_words list, a real topic hit), at most 1 post per author and 2 restricted posts per edition, and they are skipped when nothing fits. Every handle here was checked against the public X profile (see docs/routine.md). Do not add handle lists from the reader's private follows.",
+ "feed": {
+  "voices": [
+   "naval",
+   "FU_joehudson",
+   "ChrisWillx"
+  ],
+  "restricted": [
+   "SimoneHCollins",
+   "jimmy_dore",
+   "TimJDillon"
+  ]
+ },
  "faith": {
   "voices": [
    "JohnPiper",
@@ -59,12 +71,17 @@
    "POETSorg",
    "sapinker",
    "adamgrant",
-   "naval",
    "david_perell",
    "RobertGreene",
    "RyanHoliday",
    "AnnieDuke",
-   "sivers"
+   "sivers",
+   "neuranne",
+   "AE_Robbert",
+   "lauracincera",
+   "jimmyasoni",
+   "charliedbecker",
+   "AirKistler"
   ],
   "orgs": [
    "LitHub",
@@ -103,7 +120,8 @@
    "SteveBackshall",
    "amortowles",
    "RickSteves",
-   "susanorlean"
+   "susanorlean",
+   "YehudisUM"
   ],
   "orgs": [
    "StoryCorps",

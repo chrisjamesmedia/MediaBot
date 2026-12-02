@@ -11,9 +11,9 @@ reader: Chris James
 layout: slow                   # templates/slow.html.j2 + slow-print.html.j2: open editorial newsletter
 description: >-
   A calm three-to-ten-minute read of lasting posts from X that are not about AI,
-  investing or politics: a slice of your own feed first, then Scripture and faith,
-  nature and science, books and ideas, people and stories, craft and work, and some
-  real humor, ending with one credited joke. Printed in full, with a clear end.
+  investing or politics: Your Feed first, then Nature, Ideas, Biblical (one or two
+  King James passages), People, Craft and Light, ending with one credited joke.
+  Printed in full, with a clear end.
 
 masthead:
   style: slow                  # one quiet title line: name, date, weather high/low
@@ -49,20 +49,21 @@ web:
   read_time: true              # "7 min read" in the masthead, counted from the words printed
   topic_labels: false          # section headers name the topic; no per-post tag
 
-# Sections are named topic groups, in reading order. The first section is a filtered slice of the reader's own X
-# (home timeline, Lists, recent bookmarks and likes — never labeled as bookmarks or likes in the public paper).
-# Every other item is an X post from the curated roster, except one short passage of King James Scripture at the
-# top of Faith & Scripture (tools/fn_scripture.py) and one real credited joke at the end (tools/fn_jokes.py).
-# 3-10 minute read: total 900-2,500 words. The build caps the whole paper at total_max posts.
+# Sections are named topic groups, in reading order (Plain names, Dec 2). The first section is a filtered
+# slice of the reader's own X (home timeline, Lists, recent bookmarks and likes — never labeled as bookmarks
+# or likes in the public paper). Biblical sits in the middle, not at the top: one long KJV passage, or two
+# short ones (tools/fn_scripture.py; real King James text only). Every other item is an X post from the
+# curated roster. One real credited joke at the end (tools/fn_jokes.py). Section ids stay stable so earlier
+# editions still rebuild; only the titles changed. 3-10 minute read: total 900-2,500 words.
 total_max: 34
 sections:
-  - {id: feed,    title: From Your Feed,    enabled: true, weight: 8, min_items: 4, target_items: 6, max_items: 8}
-  - {id: faith,   title: Faith & Scripture, enabled: true, weight: 6, min_items: 2, max_items: 5}
-  - {id: science, title: Nature & Science,  enabled: true, weight: 6, min_items: 3, max_items: 6}
-  - {id: ideas,   title: Books & Ideas,     enabled: true, weight: 6, min_items: 3, max_items: 6}
-  - {id: people,  title: People & Stories,  enabled: true, weight: 5, min_items: 2, target_items: 4, max_items: 5}
-  - {id: craft,   title: Craft & Work,      enabled: true, weight: 5, min_items: 2, target_items: 3, max_items: 4}
-  - {id: humor,   title: Something Light,   enabled: true, weight: 4, min_items: 2, target_items: 3, max_items: 3}
+  - {id: feed,    title: Your Feed, enabled: true, weight: 8, min_items: 4, target_items: 6, max_items: 8}
+  - {id: science, title: Nature,    enabled: true, weight: 6, min_items: 3, max_items: 6}
+  - {id: ideas,   title: Ideas,     enabled: true, weight: 6, min_items: 3, max_items: 6}
+  - {id: faith,   title: Biblical,  enabled: true, weight: 6, min_items: 2, max_items: 5}
+  - {id: people,  title: People,    enabled: true, weight: 5, min_items: 2, target_items: 4, max_items: 5}
+  - {id: craft,   title: Craft,     enabled: true, weight: 5, min_items: 2, target_items: 3, max_items: 4}
+  - {id: humor,   title: Light,     enabled: true, weight: 4, min_items: 2, target_items: 3, max_items: 3}
   # Legacy section ids, so earlier editions still rebuild. New editions never fill them.
   - {id: making,  title: Building & Making, enabled: true, weight: 1, max_items: 3}
   - {id: nature,  title: Nature & History,  enabled: true, weight: 1, max_items: 3}
@@ -73,7 +74,7 @@ sources:
   x:
     reader_handle: "@ChrisJamesUSA"     # the reader's own posts are never picked
     # Read-only pulls (never post, like, follow, bookmark, reply or DM). Saved raw OUTSIDE the repo; tools/slow_signal.py reads them:
-    #   home timeline + Lists + bookmarks/likes → the opening "From Your Feed" section (AI, investing and politics cut;
+    #   home timeline + Lists + bookmarks/likes → the opening "Your Feed" section (AI, investing and politics cut;
     #   never label a post as a bookmark or like in the public paper);
     #   curated accounts (tools/fn_queries.py prints the search_posts_all queries) → the named topic sections that follow.
     slow:
@@ -89,7 +90,31 @@ sources:
       min_chars_voice: 55      # …(a Pico Iyer line, a one-line joke)
       allow_phrases: ["library of congress", "congress of vienna", "continental congress"]
       soft_hits: 2             # exclude.soft: this many different soft words cut a post
-      scripture: true          # one verified KJV passage at the top of Faith & Scripture (tools/fn_scripture.py)
+      # Diversity rules, enforced in code by tools/slow_signal.py take() (Chris, Dec 2: Your Feed was all food and one health
+      # voice). One post per author in Your Feed, two per author in the whole paper, a cap on food and on health posts,
+      # and a cap per lane inside the feed so no single theme fills it.
+      diversity:
+        max_per_author_hard: 2   # whole paper; one author may go higher only with --allow-author <handle> and a real reason
+        feed_max_per_lane: 2     # Your Feed: at most this many from one lane (food, health, or a topic like ideas)
+        max_food: 2              # food/recipe posts in the whole edition
+        max_health: 2            # health/nutrition/longevity posts in the whole edition
+        max_restricted: 2        # posts from "restricted" accounts (heavy politics/promos) in the whole edition
+        food_words: [recipe*, cook*, cooking, bake*, baking, dinner, breakfast, lunch, meal, meals, soup, stew, pie, bread, casserole, steak,
+                     beef, chicken, pork, eggs, butter, cheese, pasta, sourdough, "seed oil*", carnivore, keto, vegan, vegetarian, snack*,
+                     dessert*, restaurant*, eating, eat, food, foods, feast, ingredient*, oven, roast*, grill*]
+        health_words: [nutrition, nutrient*, diet, dieting, protein, fasting, supplement*, vitamin*, mineral*, magnesium, omega, sauna, longevity,
+                       biomarker*, glucose, insulin, metabolic, metabolism, microbiome, sleep, cholesterol, "blood sugar", "blood pressure",
+                       inflammation, "mental health", psychiatr*, depression, anxiety, fitness, workout*, exercise, "zone 2", aging, ageing, hormone*]
+        # Words that also cut a post from a "restricted" account (on top of the hard and soft lists, where ONE soft word cuts it).
+        restricted_words: [covid*, vaccin*, jab, jabs, pandemic, lockdown*, mandate*, pharma, fda, cdc, "big pharma", media, journalist*, cnn, msnbc, fox,
+                           nyt, "new york times", propaganda, regime, establishment, misinformation, disinformation, corrupt*, scandal*, lawsuit*, sue,
+                           sued, indict*, prosecut*, "israel*", jew*, jewish, zionis*, taliban, afghanistan, syria, sanction*, blockade, nuclear,
+                           bomb*, attack*, invasion, genocide, slavery, racis*, racial, gender, trans, transgender, lgbt*, gay, abortion, birth, natalis*,
+                           fertility, "birth rate*", gun*, shooting, "free speech", cancel*, ban, banned, legislat*, policy, policies, law, laws, bill,
+                           ruling, rights, activist*, movement, ideolog*, culture-war*, "culture war*", left, right, leftist, rightist, conservative*, liberal*,
+                           progressive*, populis*, nationalis*, globalis*, elite*, billionaire*, oligarch*, corporat*, capitalis*, tax*, welfare, healthcare,
+                           "health care", insurance, doge, trumpist, qanon, conspiracy, cia, fbi, nsa, deep state, "deep-state"]
+      scripture: true          # one long or two short verified KJV passages in Biblical, mid-paper (tools/fn_scripture.py)
       hook_accounts: sources/hook_accounts.json   # never printed: accounts that mostly post AI/markets/crypto/Tesla
       curated_accounts: sources/curated_accounts.json   # default section + voice/org for each curated account
       # His own "worth reading" voices: ranked a little higher.
