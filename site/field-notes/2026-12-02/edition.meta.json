@@ -4,7 +4,7 @@
  "lead": "Dr. Rhonda Patrick on X",
  "pages": {
   "print": 4,
-  "digital": 33
+  "digital": 24
  },
  "pdfs": {
   "print": "field-notes-2026-12-02-print.pdf",
@@ -12,16 +12,16 @@
   "email": "field-notes-2026-12-02-email.html"
  },
  "sections": [
-  "From Your Feed",
-  "Faith & Scripture",
-  "Nature & Science",
-  "Books & Ideas",
-  "People & Stories",
-  "Craft & Work",
-  "Something Light"
+  "Your Feed",
+  "Nature",
+  "Ideas",
+  "Biblical",
+  "People",
+  "Craft",
+  "Light"
  ],
  "recipe": null,
- "words": 1386,
+ "words": 1438,
  "read_min": 6,
- "built_at": "2026-12-02T07:18:23-05:00"
+ "built_at": "2026-12-02T17:18:03-05:00"
 }

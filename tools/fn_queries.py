@@ -17,12 +17,16 @@ SUFFIX = " -is:reply -is:retweet lang:en"
 
 
 def queries():
+    """'restricted' accounts (heavy politics/promos) get their own queries so they can be filtered much harder by tools/slow_signal.py."""
     reg = json.loads(REG.read_text())
     out = []
     for sec, g in reg.items():
         if sec.startswith("_"): continue
-        for kind in ("voices", "orgs"):         # voices and orgs are searched apart so an org's volume cannot crowd a voice out
+        for kind in ("voices", "restricted", "orgs"):   # searched apart so an org's (or a high-volume poster's) volume cannot crowd a voice out
             hs, cur = g.get(kind) or [], []
+            if kind == "restricted":                # one query each: a prolific poster must not push the others out of the 25 results
+                out += [{"section": sec, "kind": kind, "query": f"(from:{h})" + SUFFIX} for h in hs]
+                continue
             for h in hs + [None]:
                 q = "(" + " OR ".join("from:" + x for x in cur + ([h] if h else [])) + ")" + SUFFIX
                 if h is None or len(q) > 1000:

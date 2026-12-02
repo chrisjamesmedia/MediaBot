@@ -1,0 +1,73 @@
+{% extends "_base.html.j2" %}
+{% set title = "Your creators · " ~ site.name %}
+{% set description = "See, search and edit the X accounts that feed your papers, with suggestions. Edits stay in this browser until you send them." %}
+{% set body_class = "obpage crpage" %}
+{% set csp = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'" %}
+{% block head %}<link rel="stylesheet" href="{{ root }}assets/start.css">
+<link rel="stylesheet" href="{{ root }}assets/creators.css">
+{% endblock %}
+{% block body %}
+<header class="ob-top wrap narrow">
+  <a class="ob-home" href="../">&larr; MediaBot</a>
+  <a class="ob-home quiet" href="../profile/">Your profile</a>
+</header>
+<main class="wrap narrow ob cr" id="cr">
+  <h1 class="ob-title">Your creators</h1>
+  <p class="ob-lede">The X accounts your papers are made from. Change them here; nothing is saved to the paper until you send the changes.</p>
+  <div id="cr-banner" class="ob-banner" hidden></div>
+
+  <div class="cr-tabs" role="tablist" aria-label="Paper" id="cr-tabs"></div>
+
+  <div class="cr-tools">
+    <label class="cr-search"><span class="sr">Search creators</span>
+      <input id="cr-q" type="search" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Search by handle or lane">
+    </label>
+    <button type="button" class="ob-btn primary" id="cr-add-open">+ Add a creator</button>
+  </div>
+
+  <section class="cr-add" id="cr-add" hidden aria-labelledby="cr-add-h">
+    <h2 id="cr-add-h">Add a creator</h2>
+    <label class="ob-field">X handle or link
+      <span class="ob-at"><span aria-hidden="true">@</span><input id="cr-h" type="text" inputmode="text" maxlength="80" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="handle"></span>
+    </label>
+    <label class="ob-field">Lane <select id="cr-lane" class="cr-sel"></select></label>
+    <label class="ob-field" id="cr-kind-wrap">Type <select id="cr-kind" class="cr-sel"></select></label>
+    <label class="ob-field" id="cr-name-wrap" hidden>Name (optional) <input id="cr-name" type="text" maxlength="80" autocomplete="off"></label>
+    <p class="ob-err" id="cr-err" hidden></p>
+    <div class="ob-actions">
+      <button type="button" class="ob-btn primary" id="cr-add-go">Add</button>
+      <button type="button" class="ob-btn quiet" id="cr-add-cancel">Cancel</button>
+    </div>
+  </section>
+
+  <section class="cr-sug" id="cr-sug" aria-labelledby="cr-sug-h">
+    <h2 id="cr-sug-h">Suggested for you</h2>
+    <p class="ob-help small" id="cr-sug-note"></p>
+    <ul class="cr-cards" id="cr-cards"></ul>
+    <button type="button" class="ob-btn quiet" id="cr-more" hidden>Show more</button>
+  </section>
+
+  <section class="cr-lanes" id="cr-lanes" aria-label="Current creators"></section>
+
+  <section class="cr-review" id="cr-review" hidden aria-labelledby="cr-rev-h">
+    <h2 id="cr-rev-h">Your changes</h2>
+    <ul class="cr-changes" id="cr-changes"></ul>
+    <p class="ob-help small">Sending opens a pre-filled GitHub issue on {{ site.requests.repo }}. It is public and holds only the handles above. The morning routine applies it with <code>tools/creators.py apply</code>, so the next paper uses the new list.</p>
+    <div class="ob-actions col">
+      <a class="ob-btn primary" id="cr-send" href="#" target="_blank" rel="noopener">Send to MediaBot (opens GitHub)</a>
+      <button type="button" class="ob-btn" id="cr-copy">Copy changes</button>
+      <button type="button" class="ob-btn" id="cr-copy-cli">Copy as commands</button>
+      <button type="button" class="ob-btn quiet" id="cr-clear">Discard all changes</button>
+    </div>
+    <p class="ob-help small" id="cr-status" aria-live="polite"></p>
+  </section>
+
+  <div class="cr-bar" id="cr-bar" hidden>
+    <span id="cr-count"></span>
+    <button type="button" class="ob-btn primary" id="cr-review-open">Review and send</button>
+  </div>
+  <p class="ob-help small cr-foot">Read-only: MediaBot never follows, posts to, likes or messages anyone on X. Suggestions come from a checked public list{% if verified %} (looked up {{ verified }}){% endif %} and, only on this device, from the follows you imported on <a href="../profile/">your profile</a>.</p>
+</main>
+<script id="cr-data" type="application/json">{{ data_json }}</script>
+<script src="{{ root }}assets/creators.js"></script>
+{% endblock %}

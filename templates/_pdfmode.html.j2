@@ -14,4 +14,8 @@ body.pdfmode .afterword{margin-top:30px}
 body.pdfmode .post{padding-top:58px;break-inside:avoid}
 body.pdfmode .post::before{position:absolute;left:0;top:34px;height:auto;margin:0}
 body.pdfmode .post{break-inside:avoid-page}
+/* Field Notes: plain posts, no quote mark to make room for, and a long post may flow across pages (otherwise it leaves a blank half page). */
+body.pdfmode.fn .post{padding-top:26px;break-inside:auto}
+body.pdfmode.fn .post header{break-after:avoid}
+body.pdfmode.fn .post .ptext p{orphans:3;widows:3}
 </style>

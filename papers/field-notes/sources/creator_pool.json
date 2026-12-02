@@ -1,0 +1,800 @@
+{
+ "_about": "Public suggestion pool for the creators editor (/creators/ and tools/creators.py suggest). Every handle was looked up read-only on X on the 'verified' date and the name and bio matched the person or organisation named. 'blurb' restates the account's own bio. 'like' lists accounts already in curated_accounts.json it is similar to. No politics, AI or markets accounts. Never derived from a reader's private follows. Re-check handles before adding more (hijacked and renamed accounts exist).",
+ "verified": "2026-12-02",
+ "lanes": {
+  "feed": {
+   "label": "Your Feed",
+   "blurb": "Voices you read first. Their posts can open Your Feed.",
+   "kinds": [
+    "voices",
+    "restricted"
+   ]
+  },
+  "faith": {
+   "label": "Biblical",
+   "blurb": "Scripture, pastors and teachers.",
+   "kinds": [
+    "voices",
+    "orgs"
+   ]
+  },
+  "science": {
+   "label": "Nature",
+   "blurb": "Nature, space and how the world works.",
+   "kinds": [
+    "voices",
+    "orgs"
+   ]
+  },
+  "ideas": {
+   "label": "Ideas",
+   "blurb": "Books, essays and big ideas.",
+   "kinds": [
+    "voices",
+    "orgs"
+   ]
+  },
+  "people": {
+   "label": "People",
+   "blurb": "Stories, history and good people.",
+   "kinds": [
+    "voices",
+    "orgs"
+   ]
+  },
+  "craft": {
+   "label": "Craft",
+   "blurb": "Making, building, cooking and gardens.",
+   "kinds": [
+    "voices",
+    "orgs"
+   ]
+  },
+  "humor": {
+   "label": "Light",
+   "blurb": "Something to smile at.",
+   "kinds": [
+    "voices",
+    "orgs"
+   ]
+  }
+ },
+ "pool": [
+  {
+   "handle": "tferriss",
+   "name": "Tim Ferriss",
+   "lane": "feed",
+   "kind": "voice",
+   "blurb": "Author and host of The Tim Ferriss Show",
+   "like": [
+    "naval",
+    "JamesClear"
+   ]
+  },
+  {
+   "handle": "visakanv",
+   "name": "Visakan Veerasamy",
+   "lane": "feed",
+   "kind": "voice",
+   "blurb": "Writer; bio: \"Friendly ambitious nerd\"",
+   "like": [
+    "naval",
+    "david_perell"
+   ]
+  },
+  {
+   "handle": "StevenBartlett",
+   "name": "Steven Bartlett",
+   "lane": "feed",
+   "kind": "voice",
+   "blurb": "Founder and podcast host",
+   "like": [
+    "shaneparrish"
+   ]
+  },
+  {
+   "handle": "AliAbdaal",
+   "name": "Ali Abdaal",
+   "lane": "feed",
+   "kind": "voice",
+   "blurb": "Doctor turned creator, writes about focus and clarity",
+   "like": [
+    "JamesClear"
+   ]
+  },
+  {
+   "handle": "BreneBrown",
+   "name": "Brené Brown",
+   "lane": "feed",
+   "kind": "voice",
+   "blurb": "Researcher and storyteller",
+   "like": [
+    "oliverburkeman"
+   ]
+  },
+  {
+   "handle": "zen_habits",
+   "name": "Leo Babauta",
+   "lane": "feed",
+   "kind": "voice",
+   "blurb": "Creator of Zen Habits",
+   "like": [
+    "JamesClear",
+    "oliverburkeman"
+   ]
+  },
+  {
+   "handle": "ThisIsSethsBlog",
+   "name": "Seth Godin",
+   "lane": "feed",
+   "kind": "voice",
+   "blurb": "Author and blogger; posts are his blog",
+   "like": [
+    "paulg",
+    "david_perell"
+   ]
+  },
+  {
+   "handle": "waitbutwhy",
+   "name": "Tim Urban",
+   "lane": "feed",
+   "kind": "voice",
+   "blurb": "Writer behind Wait But Why",
+   "like": [
+    "paulg"
+   ]
+  },
+  {
+   "handle": "jasonfried",
+   "name": "Jason Fried",
+   "lane": "feed",
+   "kind": "voice",
+   "blurb": "Runs 37signals, makers of Basecamp",
+   "like": [
+    "paulg"
+   ]
+  },
+  {
+   "handle": "Pontifex",
+   "name": "Pope Leo XIV",
+   "lane": "faith",
+   "kind": "voice",
+   "blurb": "Official account of the Pope",
+   "like": [
+    "BishopBarron"
+   ]
+  },
+  {
+   "handle": "louiegiglio",
+   "name": "Louie Giglio",
+   "lane": "faith",
+   "kind": "voice",
+   "blurb": "Pastor; bio: \"Happy to be a door holder\"",
+   "like": [
+    "MaxLucado",
+    "RickWarren"
+   ]
+  },
+  {
+   "handle": "CSLewisDaily",
+   "name": "C. S. Lewis",
+   "lane": "faith",
+   "kind": "voice",
+   "blurb": "Inspiring quotes from C. S. Lewis",
+   "like": [
+    "BillyGraham",
+    "timkellernyc"
+   ]
+  },
+  {
+   "handle": "RCSproul",
+   "name": "R.C. Sproul",
+   "lane": "faith",
+   "kind": "voice",
+   "blurb": "Founder of Ligonier (1939-2017)",
+   "like": [
+    "Ligonier",
+    "JohnPiper"
+   ]
+  },
+  {
+   "handle": "NTWrightOnline",
+   "name": "NT Wright Online",
+   "lane": "faith",
+   "kind": "voice",
+   "blurb": "Biblical teaching from N. T. Wright",
+   "like": [
+    "BibleProject",
+    "timkellernyc"
+   ]
+  },
+  {
+   "handle": "CardinalDolan",
+   "name": "Cardinal Dolan",
+   "lane": "faith",
+   "kind": "voice",
+   "blurb": "Official account of Timothy Cardinal Dolan",
+   "like": [
+    "BishopBarron",
+    "WordOnFire"
+   ]
+  },
+  {
+   "handle": "johnmacarthur",
+   "name": "John MacArthur",
+   "lane": "faith",
+   "kind": "voice",
+   "blurb": "Account run by those close to pastor John MacArthur (1939-2025)",
+   "like": [
+    "kevindeyoung",
+    "JohnPiper"
+   ]
+  },
+  {
+   "handle": "lecrae",
+   "name": "Lecrae",
+   "lane": "faith",
+   "kind": "voice",
+   "blurb": "Musician; bio: \"Trusting God & figuring it out as I go\"",
+   "like": [
+    "MaxLucado"
+   ]
+  },
+  {
+   "handle": "christomlin",
+   "name": "Chris Tomlin",
+   "lane": "faith",
+   "kind": "voice",
+   "blurb": "Worship leader",
+   "like": [
+    "YouVersion"
+   ]
+  },
+  {
+   "handle": "CTmagazine",
+   "name": "Christianity Today",
+   "lane": "faith",
+   "kind": "org",
+   "blurb": "Storyteller of the global church",
+   "like": [
+    "TGC",
+    "desiringGod"
+   ]
+  },
+  {
+   "handle": "veritasium",
+   "name": "Veritasium",
+   "lane": "science",
+   "kind": "voice",
+   "blurb": "Videos about science, education and interesting things",
+   "like": [
+    "MarkRober",
+    "kurzgesagt"
+   ]
+  },
+  {
+   "handle": "3blue1brown",
+   "name": "Grant Sanderson",
+   "lane": "science",
+   "kind": "voice",
+   "blurb": "Maker of the 3Blue1Brown maths videos",
+   "like": [
+    "kurzgesagt",
+    "neiltyson"
+   ]
+  },
+  {
+   "handle": "minutephysics",
+   "name": "Henry Reich",
+   "lane": "science",
+   "kind": "voice",
+   "blurb": "Cool science videos",
+   "like": [
+    "kurzgesagt",
+    "MarkRober"
+   ]
+  },
+  {
+   "handle": "SciShow",
+   "name": "SciShow",
+   "lane": "science",
+   "kind": "voice",
+   "blurb": "Hank Green and team, science every day",
+   "like": [
+    "hankgreen",
+    "kurzgesagt"
+   ]
+  },
+  {
+   "handle": "Cmdr_Hadfield",
+   "name": "Chris Hadfield",
+   "lane": "science",
+   "kind": "voice",
+   "blurb": "Astronaut, three spaceflights",
+   "like": [
+    "neiltyson",
+    "ProfBrianCox"
+   ]
+  },
+  {
+   "handle": "Astro_Mike",
+   "name": "Mike Massimino",
+   "lane": "science",
+   "kind": "voice",
+   "blurb": "Former NASA astronaut and author of Spaceman",
+   "like": [
+    "Cmdr_Hadfield"
+   ]
+  },
+  {
+   "handle": "Astro_Doug",
+   "name": "Doug Hurley",
+   "lane": "science",
+   "kind": "voice",
+   "blurb": "Astronaut and pilot; commanded SpaceX Demo-2",
+   "like": [
+    "Cmdr_Hadfield"
+   ]
+  },
+  {
+   "handle": "BillNye",
+   "name": "Bill Nye",
+   "lane": "science",
+   "kind": "voice",
+   "blurb": "The Science Guy",
+   "like": [
+    "neiltyson"
+   ]
+  },
+  {
+   "handle": "seanmcarroll",
+   "name": "Sean Carroll",
+   "lane": "science",
+   "kind": "voice",
+   "blurb": "Physics and philosophy; host of Mindscape",
+   "like": [
+    "ProfBrianCox",
+    "sapinker"
+   ]
+  },
+  {
+   "handle": "carlorovelli",
+   "name": "Carlo Rovelli",
+   "lane": "science",
+   "kind": "voice",
+   "blurb": "Physicist on time and quantum gravity",
+   "like": [
+    "ProfBrianCox"
+   ]
+  },
+  {
+   "handle": "NASA",
+   "name": "NASA",
+   "lane": "science",
+   "kind": "org",
+   "blurb": "Making the seemingly impossible, possible",
+   "like": [
+    "NASAWebb",
+    "NASAHubble"
+   ]
+  },
+  {
+   "handle": "Space_Station",
+   "name": "International Space Station",
+   "lane": "science",
+   "kind": "org",
+   "blurb": "NASA's page for ISS mission and science updates",
+   "like": [
+    "NASAWebb",
+    "esa"
+   ]
+  },
+  {
+   "handle": "ScienceChannel",
+   "name": "Science Channel",
+   "lane": "science",
+   "kind": "org",
+   "blurb": "For the love of science",
+   "like": [
+    "NatGeo",
+    "BBCEarth"
+   ]
+  },
+  {
+   "handle": "AudubonMag",
+   "name": "Audubon Magazine",
+   "lane": "science",
+   "kind": "org",
+   "blurb": "Articles and photos about birds and nature",
+   "like": [
+    "AudubonSociety",
+    "cornellbirds"
+   ]
+  },
+  {
+   "handle": "NatlParkService",
+   "name": "National Park Service",
+   "lane": "science",
+   "kind": "org",
+   "blurb": "What's #YourParkStory?",
+   "like": [
+    "pbsnature",
+    "NatGeo"
+   ]
+  },
+  {
+   "handle": "WWF",
+   "name": "WWF",
+   "lane": "science",
+   "kind": "org",
+   "blurb": "A future where people live in harmony with nature",
+   "like": [
+    "AudubonSociety",
+    "BBCEarth"
+   ]
+  },
+  {
+   "handle": "NatGeoPhotos",
+   "name": "Nat Geo Photography",
+   "lane": "science",
+   "kind": "org",
+   "blurb": "All things photography from National Geographic",
+   "like": [
+    "NatGeo"
+   ]
+  },
+  {
+   "handle": "dailystoic",
+   "name": "Daily Stoic",
+   "lane": "ideas",
+   "kind": "voice",
+   "blurb": "Stoic wisdom for everyday life",
+   "like": [
+    "RyanHoliday"
+   ]
+  },
+  {
+   "handle": "farnamstreet",
+   "name": "Farnam Street",
+   "lane": "ideas",
+   "kind": "voice",
+   "blurb": "Deep conversations with the best in the world",
+   "like": [
+    "shaneparrish"
+   ]
+  },
+  {
+   "handle": "SPressfield",
+   "name": "Steven Pressfield",
+   "lane": "ideas",
+   "kind": "voice",
+   "blurb": "Wrote The War of Art and Gates of Fire",
+   "like": [
+    "RobertGreene",
+    "Austin_Kleon"
+   ]
+  },
+  {
+   "handle": "onbeing",
+   "name": "The On Being Project",
+   "lane": "ideas",
+   "kind": "org",
+   "blurb": "Wisdom and conversations to live by; poetry, science, spirit",
+   "like": [
+    "BrainPicker",
+    "PicoIyer"
+   ]
+  },
+  {
+   "handle": "aeonmag",
+   "name": "Aeon Magazine",
+   "lane": "ideas",
+   "kind": "org",
+   "blurb": "A magazine of ideas and culture",
+   "like": [
+    "BrainPicker",
+    "TheParisReview"
+   ]
+  },
+  {
+   "handle": "openculture",
+   "name": "Open Culture",
+   "lane": "ideas",
+   "kind": "org",
+   "blurb": "Daily culture posts, free courses, films and books",
+   "like": [
+    "LitHub",
+    "BrainPicker"
+   ]
+  },
+  {
+   "handle": "matthaig1",
+   "name": "Matt Haig",
+   "lane": "ideas",
+   "kind": "voice",
+   "blurb": "Bestselling author",
+   "like": [
+    "oliverburkeman",
+    "KateDiCamillo"
+   ]
+  },
+  {
+   "handle": "tomscott",
+   "name": "Tom Scott",
+   "lane": "ideas",
+   "kind": "voice",
+   "blurb": "Makes things and videos about how the world works",
+   "like": [
+    "kurzgesagt"
+   ]
+  },
+  {
+   "handle": "levarburton",
+   "name": "LeVar Burton",
+   "lane": "people",
+   "kind": "voice",
+   "blurb": "Actor and storyteller",
+   "like": [
+    "TheMoth",
+    "KateDiCamillo"
+   ]
+  },
+  {
+   "handle": "tomhanks",
+   "name": "Tom Hanks",
+   "lane": "people",
+   "kind": "voice",
+   "blurb": "Actor; bio: \"that actor in some of the movies you liked\"",
+   "like": [
+    "Nick_Offerman"
+   ]
+  },
+  {
+   "handle": "DollyParton",
+   "name": "Dolly Parton",
+   "lane": "people",
+   "kind": "voice",
+   "blurb": "The official X of Dolly Parton",
+   "like": [
+    "KateDiCamillo"
+   ]
+  },
+  {
+   "handle": "StephenCurry30",
+   "name": "Stephen Curry",
+   "lane": "people",
+   "kind": "voice",
+   "blurb": "Basketball player; bio: \"Believer. Husband. Father.\"",
+   "like": [
+    "mikeroweworks"
+   ]
+  },
+  {
+   "handle": "MrBeast",
+   "name": "MrBeast",
+   "lane": "people",
+   "kind": "voice",
+   "blurb": "Bio: \"I want to make the world a better place\"",
+   "like": [
+    "GoodNewsMovement"
+   ]
+  },
+  {
+   "handle": "KenBurns",
+   "name": "Ken Burns",
+   "lane": "people",
+   "kind": "voice",
+   "blurb": "Documentary filmmaker for almost 50 years",
+   "like": [
+    "HistoryHit",
+    "calfussman"
+   ]
+  },
+  {
+   "handle": "Radiolab",
+   "name": "Radiolab",
+   "lane": "people",
+   "kind": "org",
+   "blurb": "Deep-dive journalism, storytelling and sound design",
+   "like": [
+    "TheMoth",
+    "StoryCorps"
+   ]
+  },
+  {
+   "handle": "ThisAmerLife",
+   "name": "This American Life",
+   "lane": "people",
+   "kind": "org",
+   "blurb": "Weekly public radio show hosted by Ira Glass",
+   "like": [
+    "TheMoth",
+    "StoryCorps"
+   ]
+  },
+  {
+   "handle": "goodnewsnetwork",
+   "name": "Good News Network",
+   "lane": "people",
+   "kind": "org",
+   "blurb": "The #1 place for what's good since 1997",
+   "like": [
+    "GoodNewsMovement",
+    "upworthy"
+   ]
+  },
+  {
+   "handle": "jessicahische",
+   "name": "Jessica Hische",
+   "lane": "craft",
+   "kind": "voice",
+   "blurb": "Lettering artist and author",
+   "like": [
+    "Austin_Kleon",
+    "craigmod"
+   ]
+  },
+  {
+   "handle": "jamieoliver",
+   "name": "Jamie Oliver",
+   "lane": "craft",
+   "kind": "voice",
+   "blurb": "Chef and cookbook author",
+   "like": [
+    "ottolenghi",
+    "smittenkitchen"
+   ]
+  },
+  {
+   "handle": "Nigella_Lawson",
+   "name": "Nigella Lawson",
+   "lane": "craft",
+   "kind": "voice",
+   "blurb": "Cook and food writer",
+   "like": [
+    "ottolenghi",
+    "smittenkitchen"
+   ]
+  },
+  {
+   "handle": "make",
+   "name": "Make:",
+   "lane": "craft",
+   "kind": "org",
+   "blurb": "DIY projects, how-tos, electronics, crafts",
+   "like": [
+    "donttrythis",
+    "MHTMakerspace"
+   ]
+  },
+  {
+   "handle": "instructables",
+   "name": "Instructables",
+   "lane": "craft",
+   "kind": "org",
+   "blurb": "Learn to make, make to learn: a project sharing community",
+   "like": [
+    "make",
+    "Wood_Whisperer"
+   ]
+  },
+  {
+   "handle": "adafruit",
+   "name": "adafruit industries",
+   "lane": "craft",
+   "kind": "org",
+   "blurb": "Open-source hardware from Brooklyn, NY",
+   "like": [
+    "make",
+    "MHTMakerspace"
+   ]
+  },
+  {
+   "handle": "BobVila",
+   "name": "BobVila.com",
+   "lane": "craft",
+   "kind": "org",
+   "blurb": "Tried and true home advice",
+   "like": [
+    "thisoldhouse",
+    "FineWoodworking"
+   ]
+  },
+  {
+   "handle": "seriouseats",
+   "name": "Serious Eats",
+   "lane": "craft",
+   "kind": "org",
+   "blurb": "Good cooks know how. Great cooks know why.",
+   "like": [
+    "smittenkitchen",
+    "ottolenghi"
+   ]
+  },
+  {
+   "handle": "alyankovic",
+   "name": "Al Yankovic",
+   "lane": "humor",
+   "kind": "voice",
+   "blurb": "\"You know... the weird one.\"",
+   "like": [
+    "Pogue",
+    "tim_hawkins"
+   ]
+  },
+  {
+   "handle": "JerrySeinfeld",
+   "name": "Jerry Seinfeld",
+   "lane": "humor",
+   "kind": "voice",
+   "blurb": "Comedian",
+   "like": [
+    "JimGaffigan",
+    "Brian_Regan"
+   ]
+  },
+  {
+   "handle": "kumailn",
+   "name": "Kumail Nanjiani",
+   "lane": "humor",
+   "kind": "voice",
+   "blurb": "Comedian and actor",
+   "like": [
+    "TomSegura",
+    "ConanOBrien"
+   ]
+  },
+  {
+   "handle": "xkcd",
+   "name": "Randall Munroe",
+   "lane": "humor",
+   "kind": "voice",
+   "blurb": "\"I draw the comic xkcd\"",
+   "like": [
+    "mcsweeneys"
+   ]
+  },
+  {
+   "handle": "PBFcomics",
+   "name": "PBF Comics",
+   "lane": "humor",
+   "kind": "voice",
+   "blurb": "Webcomic by Nick G",
+   "like": [
+    "mcsweeneys"
+   ]
+  },
+  {
+   "handle": "Garfield",
+   "name": "Garfield",
+   "lane": "humor",
+   "kind": "voice",
+   "blurb": "Lasagna enthusiast, anti-Mondays",
+   "like": [
+    "Dadsaysjokes"
+   ]
+  },
+  {
+   "handle": "montypython",
+   "name": "Monty Python",
+   "lane": "humor",
+   "kind": "org",
+   "blurb": "Official Monty Python updates",
+   "like": [
+    "ConanOBrien",
+    "mcsweeneys"
+   ]
+  },
+  {
+   "handle": "Reductress",
+   "name": "Reductress",
+   "lane": "humor",
+   "kind": "org",
+   "blurb": "Satire magazine",
+   "like": [
+    "mcsweeneys",
+    "TheBabylonBee"
+   ]
+  }
+ ]
+}

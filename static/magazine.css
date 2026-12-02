@@ -312,8 +312,11 @@ body.mag{
 .fn .post .ptext p:last-child{margin:0}
 .fn .ptext{white-space:normal}
 .fn .post{margin-bottom:76px}
-.fn .passage{margin:20px calc(var(--bleed) * -1) 76px}
-@media (min-width:900px){.fn .passage{margin:20px -40px 76px;padding:72px 56px}}
+.fn .passage{margin:20px calc(var(--bleed) * -1) 40px}
+@media (min-width:900px){.fn .passage{margin:20px -40px 40px;padding:72px 56px}}
+/* Two short passages in Biblical share one band: less gap, and the label stays on each for the citation. */
+.fn .passage + .passage{margin-top:0;padding-top:36px;border-top:1px solid color-mix(in srgb, var(--parchment-ink) 18%, transparent)}
+.fn .passage + .post{margin-top:36px}
 .fn .hero{margin-bottom:34px}
 .fn .opener-post{margin-top:0}
 .fn .jokewrap{margin:90px 0 0}
@@ -322,7 +325,26 @@ body.mag{
 .fn .jokecard .text{font-style:normal}
 .fn .end .note{font:400 12.5px/1.6 var(--sans);color:var(--mute);margin:0 0 10px}
 .fn .end .note a{color:var(--mute);text-underline-offset:3px}
-.fn .end .line{font:italic 400 20px/1.45 var(--serif);color:var(--ink2);margin:0 0 24px;max-width:30ch}
+.fn .end .line{font:400 20px/1.45 var(--serif);color:var(--ink2);margin:0 0 24px;max-width:30ch}
+.fn .afterword .note{font-style:normal;font:400 13px/1.6 var(--sans);color:var(--mute)}
+
+/* Field Notes posts: plain upright text, no decorative quote marks, no pull-quote sizing (Chris, Dec 2: "everything is in italics and in quotes").
+   Author line first (name, then @handle and date), then the post in a calm book-sized serif; a thin rule between posts.
+   Real quotation marks inside a post's own text are left exactly as posted. Scripture (.passage) keeps its own italic band. */
+.fn .post{margin:0;padding:30px 0 32px;border-top:1px solid var(--rule)}
+.fn .sec-head + .post,.fn .hero + .post,.fn .passage + .post{border-top:0;padding-top:6px}
+.fn .post::before{content:none;display:none}
+.fn .post header{order:0;margin:0 0 10px}
+.fn .post .who{flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:0 8px;font:600 14px/1.4 var(--sans);color:var(--ink)}
+.fn .post .who .mute{font-weight:400;font-size:13px;color:var(--mute);overflow-wrap:anywhere}
+.fn .post .ptext,.fn .post.q-l .ptext,.fn .post.q-m .ptext,.fn .post.q-s .ptext,.fn .post.q-r .ptext{font:400 19px/1.62 var(--serif);font-style:normal;letter-spacing:0;max-width:var(--measure);color:var(--ink)}
+.fn .post.q-l .ptext{font-size:21px;line-height:1.5}
+.fn .post .ptext p{margin:0 0 .7em}
+.fn .post .ptext p:last-child{margin:0}
+.fn .post .qt{margin-top:18px;font:400 16px/1.55 var(--serif);font-style:normal}
+.fn .post .qt .who{font-size:13px}
+.fn .post.is-read .ptext{color:var(--mute)}
+@media (min-width:640px){.fn .post .ptext,.fn .post.q-m .ptext,.fn .post.q-s .ptext,.fn .post.q-r .ptext{font-size:20px}.fn .post.q-l .ptext{font-size:23px}}
 
 /* ---- app bar: slim, sticky, with reading progress (shown by magazine.js after the first scroll) ---- */
 .appbar{display:none}
