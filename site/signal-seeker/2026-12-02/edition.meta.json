@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-02",
+ "date_long": "Wednesday, December 2, 2026",
+ "lead": "Warren Buffett has died at 96",
+ "pages": {
+  "print": 6,
+  "digital": 32
+ },
+ "pdfs": {
+  "print": "signal-seeker-2026-12-02-print.pdf",
+  "digital": "signal-seeker-2026-12-02-digital.pdf"
+ },
+ "sections": [
+  "Front Page",
+  "Top of your feed",
+  "From Your X",
+  "The GOATs",
+  "Investments",
+  "Tech & AI",
+  "Evergreen",
+  "The Passage",
+  "Games"
+ ],
+ "recipe": null,
+ "words": 2864,
+ "read_min": 12,
+ "built_at": "2026-12-02T07:17:25-05:00"
+}
