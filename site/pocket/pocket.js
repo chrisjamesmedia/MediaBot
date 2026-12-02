@@ -441,16 +441,24 @@
     }
     return '<div class="connect-line">' + status + '<div class="row-actions">' + f.links + "</div></div>";
   }
+  function pieceTotal(plan) {
+    var n = 0;
+    (plan.sections || []).forEach(function (s) { n += (s.items && s.items.length) || 0; });
+    return n;
+  }
+  function mixSentence(n) {
+    var line = recipe.minutes + " minutes, shared";
+    if (n > 0) line += " across " + n + (n === 1 ? " piece" : " pieces");
+    return line + ". Making one section bigger shrinks the others.";
+  }
   function lengthCard(plan) {
     var pct = ((recipe.minutes - 5) / 25) * 100;
-    var pieces = 0;
-    plan.sections.forEach(function (s) { pieces += s.items.length; });
     return '<section class="card length"><p class="kicker">Length</p><p class="length-num"><span id="minutes">' + recipe.minutes + '</span><span>min</span></p>' +
       '<label class="length-slider"><span class="vh">Length of the whole paper, 5 to 30 minutes</span>' +
       '<input id="length" type="range" min="5" max="30" step="1" value="' + recipe.minutes + '" style="--pct:' + pct + '%" aria-valuemin="5" aria-valuemax="30" aria-valuenow="' + recipe.minutes + '" aria-valuetext="' + recipe.minutes + ' minutes"></label>' +
       '<div class="scale"><span>5 min</span><span>30 min</span></div>' +
       '<div class="mix" id="mix" aria-hidden="true">' + barHtml(plan) + '</div>' +
-      '<p class="mix-note" id="mix-note">' + recipe.minutes + ' minutes, shared. About ' + pieces + ' pieces on hand. Making one section bigger shrinks the others.</p></section>';
+      '<p class="mix-note" id="mix-note">' + esc(mixSentence(pieceTotal(plan))) + '</p></section>';
   }
   function barHtml(plan) {
     var total = recipe.minutes || 1;
@@ -734,8 +742,9 @@
     if (mix) mix.innerHTML = barHtml(plan);
     var note = document.getElementById("mix-note");
     if (note) {
-      var pieces = plan.sections.reduce(function (a, s) { return a + s.items.length; }, 0);
-      note.textContent = recipe.minutes + " minutes, shared. About " + pieces + " pieces on hand. Making one section bigger shrinks the others.";
+      var shown = 0;
+      document.querySelectorAll("[data-pieces]").forEach(function (el) { shown += parseInt(el.textContent, 10) || 0; });
+      note.textContent = mixSentence(shown);
     }
     paintTimes();
   }
