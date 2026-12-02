@@ -64,7 +64,7 @@ Saved in this browser under `mediabot.follows`’s neighbor key `mediabot.pocket
 }
 ```
 
-`your-feed` is required and stays first. Other ids are `fn:` or `ss:` plus the `id` in that paper’s `paper.yaml` (`fn:faith`, `ss:tech`, …). `size` is 1–10. `minutes` is 5–30. `handle` is an X handle without `@`. Unknown sections and bad handles are dropped on import.
+`your-feed` is required and stays first. Other ids are `fn:` or `ss:` plus the `id` in that paper’s `paper.yaml` (`fn:faith`, `ss:tech`, …). Field Notes titles are the plain names in that file: Your Feed, Nature, Ideas, Biblical, People, Craft, Light. The ids did not change. `size` is 1–10. `minutes` is 5–30. `handle` is an X handle without `@`. Unknown sections and bad handles are dropped on import.
 
 A future morning step can read this file (Chris exports it, or a later tool copies the export into a local path outside the repo) and build that day’s Pocket edition with the steps below. Do not commit the export.
 

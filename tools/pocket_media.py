@@ -25,29 +25,30 @@ PAPERS, SITE = ROOT / "papers", ROOT / "site"
 POCKET = SITE / "pocket"
 LEGACY_FN = {"making", "nature", "books", "lighter"}
 
-# Short blurbs taken from the section titles and deks in paper.yaml, for the tiles.
+# One-liners that add something the title does not already say. Field Notes lanes
+# prefer the blurb in creator_pool.json when that file has one.
 BLURB = {
-    "fn:feed": "A filtered slice of your own feed.",
-    "fn:faith": "Scripture and faith.",
-    "fn:science": "Nature and science.",
-    "fn:ideas": "Books and ideas.",
-    "fn:people": "People and stories.",
-    "fn:craft": "Craft and work.",
-    "fn:humor": "Something light, and one credited joke.",
-    "ss:front": "The front page. X only.",
-    "ss:x": "From the accounts you always check.",
-    "ss:goats": "One strong post from the GOATs.",
-    "ss:investments": "Investing, grouped by theme.",
-    "ss:holdings": "Material news only. No values or share counts.",
-    "ss:tech": "Tech and AI.",
-    "ss:reading": "Worth reading.",
+    "fn:feed": "Voices you read first.",
+    "fn:faith": "Scripture, pastors and teachers.",
+    "fn:science": "Nature, space and how the world works.",
+    "fn:ideas": "Books, essays and big ideas.",
+    "fn:people": "Stories, history and good people.",
+    "fn:craft": "Making, building, cooking and gardens.",
+    "fn:humor": "Something to smile at.",
+    "ss:front": "The lead. X only.",
+    "ss:x": "The accounts you always check.",
+    "ss:goats": "One strong post from each GOAT.",
+    "ss:investments": "Grouped by theme, not by author.",
+    "ss:holdings": "Material news only. No share counts.",
+    "ss:tech": "From the tech and AI accounts.",
+    "ss:reading": "Longer pieces worth the time.",
     "ss:evergreen": "Lasting pieces from your own X.",
-    "ss:business": "Business.",
-    "ss:science": "Science and health.",
-    "ss:local": "Local.",
-    "ss:bigstuff": "Only what is genuinely major.",
-    "ss:worth": "A few links worth your time.",
-    "ss:passage": "One passage: a quote, a poem, or scripture.",
+    "ss:business": "A few business items.",
+    "ss:science": "Science and health, kept short.",
+    "ss:local": "Boston and nearby, when it matters.",
+    "ss:bigstuff": "Only what is front-page major.",
+    "ss:worth": "A short list of links.",
+    "ss:passage": "One quote, poem, or scripture.",
     "ss:games": "A puzzle, a riddle, and a little math.",
 }
 
@@ -196,6 +197,36 @@ def catalog():
         if sid:
             add(a.get("handle"), sid, a.get("name") or "", blurb=a.get("coverage") or "")
 
+    # Public suggestion pools (papers/*/sources/creator_pool.json). Voices first, file order kept.
+    suggest_rows = {}
+
+    def remember(sid, item):
+        if sid in by_id or sid == "your-feed":
+            suggest_rows.setdefault(sid, []).append(item)
+
+    fn_pool_path = PAPERS / "field-notes" / "sources" / "creator_pool.json"
+    if fn_pool_path.exists():
+        fn_pool = json.loads(fn_pool_path.read_text())
+        for key, lane in (fn_pool.get("lanes") or {}).items():
+            sid = "fn:" + key
+            if sid in by_id and (lane.get("blurb") or "").strip():
+                by_id[sid]["blurb"] = lane["blurb"].strip()
+        for item in fn_pool.get("pool") or []:
+            sid = "fn:" + (item.get("lane") or "")
+            add(item.get("handle"), sid, item.get("name") or "", kind=item.get("kind") or "voice", blurb=item.get("blurb") or "")
+            remember(sid, item)
+            if item.get("lane") == "feed":
+                remember("your-feed", item)
+    ss_pool_path = PAPERS / "signal-seeker" / "sources" / "creator_pool.json"
+    if ss_pool_path.exists():
+        ss_pool = json.loads(ss_pool_path.read_text())
+        for item in ss_pool.get("pool") or []:
+            sid = SS_SECTION_NAME.get(item.get("section") or "")
+            if not sid:
+                continue
+            add(item.get("handle"), sid, item.get("name") or "", kind="voice", blurb=item.get("blurb") or "")
+            remember(sid, item)
+
     # Field Notes lanes first (the long-form paper), then the order already appended.
     fn_ids = {s["id"] for s in sections if s["paper"] == "field-notes"}
 
@@ -212,10 +243,31 @@ def catalog():
     for s in sections:
         s["people"] = [p["handle"] for p in people_list if s["id"] in p["lanes"]]
 
+    def suggest_handles(sid):
+        rows = suggest_rows.get(sid) or []
+        rows = sorted(rows, key=lambda r: 0 if (r.get("kind") or "voice") in ("voice", "voices") else 1)
+        out = []
+        for r in rows:
+            h = handle(r.get("handle"))
+            if h and h not in out:
+                out.append(h)
+        if len(out) < 3:
+            for h in (by_id.get(sid) or {}).get("people") or []:
+                if h not in out:
+                    out.append(h)
+                if len(out) >= 8:
+                    break
+        return out[:8]
+
+    suggestions = {"your-feed": suggest_handles("your-feed")}
+    for s in sections:
+        suggestions[s["id"]] = suggest_handles(s["id"])
+
     return {
         "format": "mediabot-pocket-catalog/1",
         "sections": [{k: s[k] for k in ("id", "title", "paper", "paperName", "blurb", "maxItems", "keywords", "people")} for s in sections],
         "people": people_list,
+        "suggestions": suggestions,
         "buckets": BUCKETS,
     }
 
@@ -442,6 +494,13 @@ def check():
     humor = next(s for s in cat["sections"] if s["id"] == "fn:humor")
     assert humor["keywords"] == []
     faith = next(s for s in cat["sections"] if s["id"] == "fn:faith")
+    nature = next(s for s in cat["sections"] if s["id"] == "fn:science")
+    ideas = next(s for s in cat["sections"] if s["id"] == "fn:ideas")
+    assert faith["title"] == "Biblical" and nature["title"] == "Nature" and ideas["title"] == "Ideas"
+    assert "nature and science" not in nature["blurb"].lower()
+    assert "books and ideas" not in ideas["blurb"].lower()
+    assert len(cat["suggestions"].get("fn:faith") or []) >= 2
+    assert len(cat["suggestions"].get("your-feed") or []) >= 2
     assert "prayer" in [k.rstrip("*") for k in faith["keywords"]] or any(k.startswith("pray") for k in faith["keywords"])
     latest = json.loads((POCKET / "editions" / "latest.json").read_text())
     assert latest["kind"] == "morning" and latest["source_built_at"]

@@ -57,7 +57,7 @@
     var hm = h12 + ":" + p.minute;
     var core;
     if (etKey(d) === etKey(now)) {
-      var part = hour < 12 ? "this morning" : hour < 17 ? "this afternoon" : hour < 21 ? "this evening" : "tonight";
+      var part = hour < 12 ? "this morning" : hour < 18 ? "this afternoon" : hour < 21 ? "this evening" : "tonight";
       core = part + " at " + hm + " ET";
     } else if (etKey(d) === etKey(new Date(now.getTime() - 86400000))) {
       core = "yesterday at " + hm + " " + ap + " ET";
@@ -83,7 +83,7 @@
     return new RegExp("\\b" + safe + (star ? "" : "\\b"), "i").test(hay);
   }
   function sectionMeta(id, catalog) {
-    if (id === "your-feed") return { id: "your-feed", title: "Your Feed", paper: "", paperName: "", blurb: "The top 4 posts from people you follow who are not in a section.", maxItems: 4, keywords: [], people: [] };
+    if (id === "your-feed") return { id: "your-feed", title: "Your Feed", paper: "", paperName: "", blurb: "Top 4 posts from people who are not in a section.", maxItems: 4, keywords: [], people: [] };
     var list = (catalog && catalog.sections) || [];
     for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i];
     return { id: id, title: id, paper: "", paperName: "", blurb: "", maxItems: 4, keywords: [], people: [] };
@@ -391,52 +391,55 @@
     var meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.setAttribute("content", currentTheme() === "dark" ? "#14110f" : "#f3eee6");
   }
-  function swatches() {
-    return '<ul class="swatches" data-region="palette" aria-label="Pocket colors">' +
-      '<li><i class="swatch swatch-accent"></i><span>Coral</span></li>' +
-      '<li><i class="swatch swatch-support"></i><span>Grove</span></li>' +
-      '<li><i class="swatch swatch-paper"></i><span>Paper</span></li>' +
-      '<li><i class="swatch swatch-ink"></i><span>Ink</span></li>' +
-      '<li><i class="swatch swatch-info"></i><span>Note</span></li>' +
-      '<li><i class="swatch swatch-danger"></i><span>Alert</span></li></ul>';
-  }
   function mast(extra) {
     return '<header class="mast"><div class="topbar"><a class="brand" href="./">' + mark() +
       '<span class="word"><span class="word-pocket">Pocket</span><span class="word-media">Media</span></span></a>' +
       (extra || "") +
-      '<button type="button" class="iconbtn" data-action="theme" aria-label="' + (currentTheme() === "dark" ? "Light mode" : "Dark mode") + '">' + themeIcon() + '</button></div>' +
-      swatches() + '</header>';
+      '<button type="button" class="iconbtn" data-action="theme" aria-label="' + (currentTheme() === "dark" ? "Light mode" : "Dark mode") + '">' + themeIcon() + '</button></div></header>';
   }
-
-  function tour() {
-    if (ui.onboard >= 4) return "";
-    var steps = [
-      ["Connect X", "First, bring in who you follow. Pocket never signs in to X and never calls the X API. The list stays on this phone."],
-      ["Pick sections", "Tap a tile to add a chapter. Your Feed stays at the top for people who don't fit a section."],
-      ["Set the length", "Choose 5 to 30 minutes. Each section has a size, and they share this time."],
-      ["Make my paper", "See the latest morning posts laid out in your mix. You can ask for a fresh edition after that."]
-    ];
-    var s = steps[ui.onboard];
-    var dots = "";
-    for (var i = 0; i < 4; i++) dots += '<i class="' + (i === ui.onboard ? "on" : "") + '"></i>';
-    return '<section class="card tour" data-region="tour"><p class="steps">Step ' + (ui.onboard + 1) + ' of 4</p><h2>' + s[0] + '</h2><p class="lede">' + s[1] + '</p><div class="dots" aria-hidden="true">' + dots + '</div><button type="button" class="btn btn-quiet" data-action="skip">Skip the tour</button></section>';
-  }
-  function connectCard() {
+  function followBits() {
     var n = followList().length;
-    var body;
+    var line, links;
     if (recipe.x.connected && n) {
-      body = '<p class="status ok">Connected' + (recipe.x.handle ? " as @" + esc(recipe.x.handle) : "") + " · " + n + " people you follow, on this phone only.</p>";
+      line = "Connected" + (recipe.x.handle ? " as @" + recipe.x.handle : "") + " · " + n + " people you follow, on this phone only.";
     } else if (recipe.x.connected) {
-      body = '<p class="status">Connected, but no follows are stored on this phone.</p>';
+      line = "Connected, but no follows are stored on this phone.";
     } else if (n) {
-      body = "<p class=\"lede\">" + n + " people you follow are already on this phone. One tap keeps them here. Nothing is uploaded.</p>";
+      line = n + " people you follow are already on this phone. One tap keeps them here.";
     } else {
-      body = "<p class=\"lede\">Bring in who you follow. There is no X sign-in on this page, and Pocket never calls the X API.</p>";
+      line = "Pocket never signs in to X. Who you follow stays on this phone.";
     }
-    var extra = recipe.x.connected
+    links = recipe.x.connected
       ? '<button type="button" class="btn btn-quiet" data-action="import">Import a different list</button><button type="button" class="btn btn-quiet" data-action="disconnect">Disconnect</button>'
       : '<button type="button" class="btn btn-quiet" data-action="import">Use a follows file or link</button>';
-    return '<section class="card connect" data-region="connect"><p class="kicker">Follows</p><h2>Connect X</h2>' + body + '<div class="row-actions">' + extra + '</div></section>';
+    return { line: line, links: links, ok: !!(recipe.x.connected && n) };
+  }
+  function connectBlock() {
+    var f = followBits();
+    var status = '<p class="status' + (f.ok ? " ok" : "") + '" data-region="connect">' + esc(f.line) + "</p>";
+    if (ui.onboard === 0) {
+      var dots = "";
+      for (var i = 0; i < 4; i++) dots += '<i class="' + (i === 0 ? "on" : "") + '"></i>';
+      var known = followList().length || recipe.x.connected;
+      return '<section class="card tour" data-region="tour"><p class="steps">Step 1 of 4</p><h2>Connect X</h2>' +
+        '<p class="lede">Bring in who you follow. Nothing is uploaded, and Pocket never calls the X API.</p>' +
+        (known ? status : "") + '<div class="row-actions">' + f.links + '</div><div class="dots" aria-hidden="true">' + dots +
+        '</div><button type="button" class="btn btn-quiet" data-action="skip">Skip the tour</button></section>';
+    }
+    if (ui.onboard < 4) {
+      var steps = [
+        null,
+        ["Pick sections", "Tap a tile to add a chapter. Your Feed stays at the top for people who don't fit a section."],
+        ["Set the length", "Choose 5 to 30 minutes. Each section has a size, and they share this time."],
+        ["Make my paper", "See the latest morning posts laid out in your mix."]
+      ];
+      var s = steps[ui.onboard];
+      var dots2 = "";
+      for (var j = 0; j < 4; j++) dots2 += '<i class="' + (j === ui.onboard ? "on" : "") + '"></i>';
+      return '<section class="card tour" data-region="tour"><p class="steps">Step ' + (ui.onboard + 1) + ' of 4</p><h2>' + s[0] + '</h2><p class="lede">' + s[1] + '</p>' +
+        status + '<div class="dots" aria-hidden="true">' + dots2 + '</div><button type="button" class="btn btn-quiet" data-action="skip">Skip the tour</button></section>';
+    }
+    return '<div class="connect-line">' + status + '<div class="row-actions">' + f.links + "</div></div>";
   }
   function lengthCard(plan) {
     var pct = ((recipe.minutes - 5) / 25) * 100;
@@ -479,21 +482,38 @@
         '<button type="button" class="tool danger" data-remove-section="' + esc(s.id) + '" aria-label="Remove ' + esc(meta.title) + '">×</button></div>';
     }
     var grip = s.id === "your-feed" ? "" : '<button type="button" class="grip" data-drag="' + esc(s.id) + '" aria-label="Drag to reorder ' + esc(meta.title) + '"><svg width="16" height="22" viewBox="0 0 16 22" aria-hidden="true"><circle cx="5" cy="4" r="1.4" fill="currentColor"/><circle cx="11" cy="4" r="1.4" fill="currentColor"/><circle cx="5" cy="11" r="1.4" fill="currentColor"/><circle cx="11" cy="11" r="1.4" fill="currentColor"/><circle cx="5" cy="18" r="1.4" fill="currentColor"/><circle cx="11" cy="18" r="1.4" fill="currentColor"/></svg></button>';
-    var empty = people.length ? "" : '<p class="empty">' + (s.id === "your-feed"
-      ? "Posts from people you follow, once they are not in a section, collect here."
-      : "No one is filed here yet. Add a person and Pocket will sort them.") + "</p>";
-    var followNote = "";
-    if (s.id === "your-feed" && recipe.x.connected) {
-      var claimed = claimedMap(recipe), loose = 0;
-      followList().forEach(function (f) { if (!claimed[f.handle.toLowerCase()]) loose++; });
-      if (loose) followNote = '<p class="lede">' + loose + ' people you follow are not in a section, so their posts feed this one. The list stays on this phone.</p>';
-    }
+    var blurb = usefulBlurb(meta);
+    var suggests = people.length ? "" : suggestHtml(s.id);
     return '<article class="card section" data-sec="' + esc(s.id) + '" style="--stripe:' + stripe + '"><header class="section-h">' + grip +
-      '<div class="section-id">' + (meta.paperName ? '<p class="kicker">' + esc(meta.paperName) + '</p>' : '<p class="kicker">Pocket</p>') +
-      '<h2>' + esc(meta.title) + '</h2></div>' + tools + '</header><p class="blurb">' + esc(meta.blurb) + '</p>' + followNote +
-      '<label class="size">Size <input type="range" min="1" max="10" step="1" value="' + s.size + '" data-size="' + esc(s.id) + '" style="--pct:' + pct + '%" aria-label="Size of ' + esc(meta.title) + '" aria-valuetext="Size ' + s.size + ', ' + minutes + ' minutes, ' + n + ' pieces"></label>' +
-      '<p class="meta"><b data-min>' + minutes + ' min</b> · <b data-pieces>' + n + (n === 1 ? " piece" : " pieces") + '</b></p>' +
-      (chips ? '<div class="chips">' + chips + more + '</div>' : empty) + '</article>';
+      '<div class="section-id"><h2>' + esc(meta.title) + '</h2></div>' + tools + '</header>' +
+      (blurb ? '<p class="blurb">' + esc(blurb) + "</p>" : "") +
+      '<div class="size-row"><label class="size"><span class="vh">Size of ' + esc(meta.title) + '</span>' +
+      '<input type="range" min="1" max="10" step="1" value="' + s.size + '" data-size="' + esc(s.id) + '" style="--pct:' + pct + '%" aria-label="Size of ' + esc(meta.title) + '" aria-valuetext="Size ' + s.size + ', ' + minutes + ' minutes, ' + n + ' pieces"></label>' +
+      '<p class="meta"><b data-min>' + minutes + ' min</b> · <b data-pieces>' + n + (n === 1 ? " piece" : " pieces") + '</b></p></div>' +
+      (chips ? '<div class="chips">' + chips + more + '</div>' : suggests) + '</article>';
+  }
+  function usefulBlurb(meta) {
+    var b = (meta.blurb || "").replace(/\s+/g, " ").trim();
+    if (!b) return "";
+    var t = (meta.title || "").toLowerCase().replace(/&/g, "and").replace(/[^a-z]+/g, " ").trim();
+    var n = b.toLowerCase().replace(/&/g, "and").replace(/[^a-z]+/g, " ").trim();
+    if (!t || n === t) return "";
+    return b;
+  }
+  function suggestHtml(sectionId) {
+    var ids = (catalog.suggestions && catalog.suggestions[sectionId]) || [];
+    var taken = {};
+    recipe.people.forEach(function (p) { taken[p.handle.toLowerCase()] = 1; });
+    var picks = [];
+    ids.forEach(function (h) {
+      if (picks.length >= 3 || taken[String(h).toLowerCase()]) return;
+      picks.push(h);
+    });
+    if (!picks.length) return '<p class="empty">No suggestions in this pool yet.</p>';
+    return '<div class="suggest">' + picks.map(function (h) {
+      var name = displayName(h);
+      return '<button type="button" class="sug" data-suggest="' + esc(h) + '" data-into="' + esc(sectionId) + '">+ ' + esc(name) + "</button>";
+    }).join("") + "</div>";
   }
   function dock() {
     if (ui.waiting) return { primary: { action: "check", label: "Check for the edition", disabled: false }, note: "Making your edition, usually a few minutes." };
@@ -503,18 +523,18 @@
       return { primary: { action: "add-section", label: "Add a section" }, note: "Tap a tile to add it to the paper." };
     }
     if (ui.onboard === 2) return { primary: { action: "next", label: "Next" }, note: "The sizes below share these minutes." };
-    if (ui.onboard === 3) return { primary: { action: "make-paper", label: "Make my paper" }, note: "Lays out this morning's posts in your mix." };
+    if (ui.onboard === 3) return { primary: { action: "make-paper", label: "Make my paper" }, note: "Lays out the latest morning posts in your mix." };
     return {
-      primary: { action: "make-now", label: "Make one now" },
-      second: { action: "make-paper", label: "Make my paper" },
-      note: "Make one now asks for a fresh edition. Handles only, no follow list. Usually a few minutes."
+      primary: { action: "make-paper", label: "Make my paper" },
+      minor: { action: "make-now", label: "Make one now" },
+      note: "Make one now asks for a fresh edition. Usually a few minutes."
     };
   }
   function dockHtml() {
     var d = dock();
     return '<div class="dock" data-region="dock"><button type="button" class="btn btn-primary" data-action="' + d.primary.action + '"' + (d.primary.disabled ? " disabled" : "") + '>' + esc(d.primary.label) + '</button>' +
-      (d.second ? '<button type="button" class="btn btn-ghost" data-action="' + d.second.action + '">' + esc(d.second.label) + '</button>' : "") +
-      '<p class="dock-note">' + esc(d.note) + '</p></div>';
+      (d.minor ? '<button type="button" class="btn btn-quiet dock-minor" data-action="' + d.minor.action + '">' + esc(d.minor.label) + '</button>' : "") +
+      (d.note ? '<p class="dock-note">' + esc(d.note) + '</p>' : "") + '</div>';
   }
   function makingHtml() {
     if (!ui.waiting) return "";
@@ -528,9 +548,9 @@
       '<p class="row-actions"><button type="button" class="btn btn-quiet" data-action="export">Export recipe</button><button type="button" class="btn btn-quiet" data-action="import-recipe">Import recipe</button></p>' +
       '<p class="lede">The recipe file is sections, sizes, and handles. It is not your follow list.</p>';
     return '<div class="app" data-region="builder">' + mast("") +
-      '<div class="studio"><div class="rail">' + makingHtml() + tour() +
+      '<div class="studio"><div class="rail">' + makingHtml() + connectBlock() +
       '<p class="fresh" data-fresh>' + esc(freshLine()) + '</p><p class="made" data-made>' + esc(madeLine()) + '</p>' +
-      connectCard() + lengthCard(plan) + dockHtml() + '</div><div data-region="sections">' + sections + empty + tools + '</div></div></div>';
+      lengthCard(plan) + dockHtml() + '</div><div data-region="sections">' + sections + empty + tools + '</div></div></div>';
   }
 
   function pieceHtml(it) {
@@ -567,8 +587,8 @@
       return '<section class="sec" id="sec-' + esc(s.id) + '"><h2>' + esc(s.title) + '</h2><p class="sec-meta">' + s.minutes + " min · " + (s.items || []).length + " pieces</p>" + (items || '<p class="empty">' + empty + "</p>") + "</section>";
     }).join("");
     var primary = ui.waiting
-      ? '<button type="button" class="btn btn-primary" disabled>Making your edition…</button>'
-      : '<button type="button" class="btn btn-primary" data-action="make-now">Make one now</button>';
+      ? '<p class="status">Making your edition, usually a few minutes.</p>'
+      : '<button type="button" class="btn btn-quiet dock-minor" data-action="make-now">Make one now</button><p class="dock-note">Asks for a fresh edition. Usually a few minutes.</p>';
     return '<div class="app"><header class="mast"><div class="topbar"><a class="brand" href="./">' + mark() +
       '<span class="word"><span class="word-pocket">Pocket</span><span class="word-media">Media</span></span></a>' +
       '<button type="button" class="btn btn-quiet" data-action="back">Edit the mix</button>' +
@@ -812,6 +832,15 @@
     render();
     toast(displayName(h) + " filed under " + sectionMeta(c.id, catalog).title);
   }
+  function addSuggested(h, sectionId) {
+    h = canonical(h);
+    if (!sectionId || findPerson(h)) return;
+    if (sectionId !== "your-feed" && !recipe.sections.some(function (s) { return s.id === sectionId; })) recipe.sections.push({ id: sectionId, size: 5 });
+    recipe.people.push({ handle: h, section: sectionId, pin: true });
+    saveRecipe();
+    render();
+    toast(displayName(h) + " added to " + sectionMeta(sectionId, catalog).title);
+  }
   function cyclePerson(h) {
     var p = findPerson(h);
     if (!p) return;
@@ -951,11 +980,12 @@
 
   function onClick(e) {
     if (suppressClick) { suppressClick = false; return; }
-    var t = e.target.closest("[data-action], [data-add-section], [data-add], [data-remove-section], [data-remove-person], [data-up], [data-down], [data-person], [data-filter]");
+    var t = e.target.closest("[data-action], [data-add-section], [data-add], [data-suggest], [data-remove-section], [data-remove-person], [data-up], [data-down], [data-person], [data-filter]");
     if (!t) return;
     var action = t.getAttribute("data-action");
     if (t.hasAttribute("data-add-section")) { addSection(t.getAttribute("data-add-section")); return; }
     if (t.hasAttribute("data-add")) { addPerson(t.getAttribute("data-add")); return; }
+    if (t.hasAttribute("data-suggest")) { addSuggested(t.getAttribute("data-suggest"), t.getAttribute("data-into")); return; }
     if (t.hasAttribute("data-remove-section")) { removeSection(t.getAttribute("data-remove-section")); return; }
     if (t.hasAttribute("data-remove-person")) {
       var h = t.getAttribute("data-remove-person");
