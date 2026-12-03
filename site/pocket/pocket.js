@@ -25,6 +25,14 @@
     for (var i = 0; i < h.length; i++) n = (n + h.charCodeAt(i)) % 4;
     return "fill-" + n;
   }
+  function toneOf(id) {
+    if (id === "for-you") return 0;
+    if (id === "everyone-else") return 7;
+    var n = 0, s = String(id || "");
+    for (var i = 0; i < s.length; i++) n = (n + s.charCodeAt(i) * (i + 3)) % 6;
+    return n + 1;
+  }
+  function toneClass(id) { return "tone-" + toneOf(id); }
   function safeSrc(s) {
     return /^\.\.\/(field-notes|signal-seeker)\/\d{4}-\d{2}-\d{2}\/images\/[A-Za-z0-9._-]+$/.test(s || "") ? s : "";
   }
@@ -325,7 +333,8 @@
   function loadUi() {
     var o = {};
     try { o = JSON.parse(localStorage.getItem(UI_KEY) || "{}") || {}; } catch (e) {}
-    return { theme: o.theme === "light" || o.theme === "dark" ? o.theme : "", onboard: 4, waiting: o.waiting || null, sheet: "", query: "", filter: "all", reading: "preview", topic: typeof o.topic === "string" ? o.topic : "all", returnTo: "" };
+    var themes = { editorial: 1, ink: 1, gradient: 1, contrast: 1 };
+    return { theme: themes[o.theme] ? o.theme : "editorial", onboard: 4, waiting: o.waiting || null, sheet: "", query: "", filter: "all", reading: "preview", topic: typeof o.topic === "string" ? o.topic : "all", returnTo: "" };
   }
   function saveUi() {
     try { localStorage.setItem(UI_KEY, JSON.stringify({ theme: ui.theme, onboard: 4, waiting: ui.waiting, topic: ui.topic || "all" })); } catch (e) {}
@@ -383,30 +392,34 @@
   function freshLine() { return phrase("Updated", sourceBuilt()); }
   function madeLine() { return phrase("Last made:", madeAt()); }
 
+  var THEMES = ["editorial", "ink", "gradient", "contrast"];
+  var THEME_LABEL = { editorial: "Editorial", ink: "Midnight", gradient: "Gradient", contrast: "Contrast" };
+  var THEME_BAR = { editorial: "#F4EFE6", ink: "#0C0E14", gradient: "#F7F5F2", contrast: "#000000" };
   function mark() {
-    return '<svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" d="M8.2 21.6c.4-5.4 5-9.2 9.6-7.8 3.2 1 5 4.4 3.8 7.6-1.4 3.6-5.8 5.4-9.4 3.8-4-1.8-5.6-6.6-3.4-10.8 2.6-5.2 9-7.2 14.2-4.6"/></svg>';
+    var grad = ui && ui.theme === "gradient";
+    var stroke = grad ? "url(#pocket-grad)" : "currentColor";
+    var defs = grad ? '<defs><linearGradient id="pocket-grad" x1="4" y1="4" x2="28" y2="28" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6D28D9"/><stop offset="1" stop-color="#0F766E"/></linearGradient></defs>' : "";
+    return '<svg class="mark" viewBox="0 0 32 32" aria-hidden="true">' + defs +
+      '<g fill="none" stroke="' + stroke + '" stroke-width="2" stroke-linecap="round">' +
+      '<rect x="2.8" y="2.8" width="26.4" height="26.4" rx="9"/>' +
+      '<path d="M16 17.2c1.6-.2 2.6-1.8 2-3.2-1-1.8-3.4-1.6-4.2.2-1 2.2.4 4.6 2.8 5.2 3 .8 6-1.2 6.6-4.2.8-3.6-1.6-7.2-5.4-8-4.4-.8-8.6 2-9.2 6.4"/>' +
+      "</g></svg>";
   }
   function themeIcon() {
-    var dark = currentTheme() === "dark";
-    return dark
-      ? '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19" stroke="currentColor" stroke-width="2" fill="none"/></svg>'
-      : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 14.5A6.5 6.5 0 0 1 9.5 4 7 7 0 1 0 16 14.5z" fill="none" stroke="currentColor" stroke-width="2"/></svg>';
+    return '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 4.5a7.5 7.5 0 0 1 0 15z" fill="currentColor"/></svg>';
   }
-  function currentTheme() {
-    if (ui.theme) return ui.theme;
-    return matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-  }
+  function currentTheme() { return THEMES.indexOf(ui.theme) >= 0 ? ui.theme : "editorial"; }
   function applyTheme() {
-    if (ui.theme) document.documentElement.setAttribute("data-theme", ui.theme);
-    else document.documentElement.removeAttribute("data-theme");
+    ui.theme = currentTheme();
+    document.documentElement.setAttribute("data-theme", ui.theme);
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", currentTheme() === "dark" ? "#14110f" : "#f3eee6");
+    if (meta) meta.setAttribute("content", THEME_BAR[ui.theme]);
   }
   function mast(extra) {
     return '<header class="mast"><div class="topbar"><a class="brand" href="./">' + mark() +
       '<span class="word">PocketMedia</span></a>' +
       (extra || "") +
-      '<button type="button" class="iconbtn" data-action="theme" aria-label="' + (currentTheme() === "dark" ? "Light mode" : "Dark mode") + '">' + themeIcon() + '</button></div></header>';
+      '<button type="button" class="iconbtn" data-action="theme" aria-label="Theme, ' + THEME_LABEL[currentTheme()] + '. Show the next theme.">' + themeIcon() + '</button></div></header>';
   }
   function followBits() {
     var n = followList().length;
@@ -457,7 +470,7 @@
   }
   function chipHtml(p) {
     var name = displayName(p.handle);
-    return '<span class="chip"><button type="button" class="chip-name" data-person="' + esc(p.handle) + '"><span class="avatar ' + fillOf(p.handle) + '">' + esc(initials(name, p.handle)) + '</span>' + esc(name) + '</button>' +
+    return '<span class="chip"><button type="button" class="chip-name" data-person="' + esc(p.handle) + '"><span class="avatar ' + toneClass(p.handle) + '">' + esc(initials(name, p.handle)) + '</span>' + esc(name) + '</button>' +
       '<button type="button" class="chip-x" data-remove-person="' + esc(p.handle) + '" aria-label="Remove ' + esc(name) + '">×</button></span>';
   }
   function sectionCard(s, plan) {
@@ -531,7 +544,13 @@
       '<p class="row-actions"><button type="button" class="btn btn-quiet" data-action="export">Export recipe</button><button type="button" class="btn btn-quiet" data-action="import-recipe">Import recipe</button></p>' +
       '<p class="lede">The recipe file is topics, sizes, and handles. It is not your follow list.</p>';
     return sheetFrame("Edit", '<p class="lede">For You stays first. Everyone else stays at the end. Each slider is how much of that topic shows in the feed.</p>' +
-      lengthCard(plan) + tools + sections + connectBlock());
+      themePicker() + lengthCard(plan) + tools + sections + connectBlock());
+  }
+  function themePicker() {
+    return '<div class="theme-pick" role="radiogroup" aria-label="Theme">' + THEMES.map(function (id) {
+      var on = currentTheme() === id;
+      return '<button type="button" role="radio" aria-checked="' + on + '" data-theme-set="' + id + '"' + (on ? ' aria-pressed="true"' : "") + '><i class="sw-' + id + '"></i>' + THEME_LABEL[id] + "</button>";
+    }).join("") + "</div>";
   }
 
   function mediaSrc(it) {
@@ -584,14 +603,14 @@
     return out;
   }
   function postCard(row, plan) {
-    var chip = '<button type="button" class="topic-chip" data-topic="' + esc(row.topicId) + '">' + esc(row.topicTitle || sectionMeta(row.topicId, catalog).title) + "</button>";
+    var chip = '<button type="button" class="topic-chip ' + toneClass(row.topicId) + '" data-topic="' + esc(row.topicId) + '">' + esc(row.topicTitle || sectionMeta(row.topicId, catalog).title) + "</button>";
     if (row.placeholder) {
-      return '<article class="post" data-region="for-you-placeholder"><header class="post-top"><span class="avatar fill-0" aria-hidden="true">FY</span><div class="post-who"><strong>For You</strong><span class="byline">From people you follow</span></div>' + chip + "</header>" +
+      return '<article class="post" data-region="for-you-placeholder"><header class="post-top"><span class="avatar tone-0" aria-hidden="true">FY</span><div class="post-who"><strong>For You</strong><span class="byline">From people you follow</span></div>' + chip + "</header>" +
         '<p class="post-label">' + esc(forYouBlurb(plan)) + '</p><p class="empty">Fills in on the next build. No posts until then.</p></article>';
     }
     var it = row.item;
     var name = it.author || (it.handle ? "@" + it.handle : sectionMeta(row.topicId, catalog).title);
-    var bits = ['<header class="post-top"><span class="avatar ' + fillOf(it.handle || row.topicId) + '" aria-hidden="true">' + esc(initials(it.author, it.handle || row.topicTitle)) + '</span><div class="post-who"><strong>' + esc(name) + "</strong>"];
+    var bits = ['<header class="post-top"><span class="avatar ' + toneClass(row.topicId) + '" aria-hidden="true">' + esc(initials(it.author, it.handle || row.topicTitle)) + '</span><div class="post-who"><strong>' + esc(name) + "</strong>"];
     var meta = [];
     if (it.handle) meta.push("@" + it.handle);
     var sd = shortDate(it.date);
@@ -636,7 +655,7 @@
       '<span class="word">PocketMedia</span></a><div class="mast-actions">' +
       '<button type="button" class="btn btn-quiet" data-action="make-now">Make one now</button>' +
       '<button type="button" class="btn btn-ghost" data-action="edit">Edit</button>' +
-      '<button type="button" class="iconbtn" data-action="theme" aria-label="' + (currentTheme() === "dark" ? "Light mode" : "Dark mode") + '">' + themeIcon() + "</button></div></div>" +
+      '<button type="button" class="iconbtn" data-action="theme" aria-label="Theme, ' + THEME_LABEL[currentTheme()] + '. Show the next theme.">' + themeIcon() + "</button></div></div>" +
       tabsHtml() + '</header>' + makingHtml() +
       '<p class="fresh" data-fresh>' + esc(freshLine()) + "</p>" + made + caption +
       '<div class="stream" data-region="stream">' + cards + empty + "</div></div>";
@@ -1035,7 +1054,7 @@
 
   function onClick(e) {
     if (suppressClick) { suppressClick = false; return; }
-    var t = e.target.closest("[data-action], [data-add-section], [data-add], [data-suggest], [data-remove-section], [data-remove-person], [data-up], [data-down], [data-person], [data-filter], [data-topic]");
+    var t = e.target.closest("[data-action], [data-add-section], [data-add], [data-suggest], [data-remove-section], [data-remove-person], [data-up], [data-down], [data-person], [data-filter], [data-topic], [data-theme-set]");
     if (!t) return;
     var action = t.getAttribute("data-action");
     if (t.hasAttribute("data-add-section")) { addSection(t.getAttribute("data-add-section")); return; }
@@ -1066,7 +1085,15 @@
       return;
     }
     if (action === "theme") {
-      ui.theme = currentTheme() === "dark" ? "light" : "dark";
+      var ti = THEMES.indexOf(currentTheme());
+      ui.theme = THEMES[(ti + 1) % THEMES.length];
+      saveUi();
+      applyTheme();
+      render();
+      return;
+    }
+    if (t.hasAttribute("data-theme-set")) {
+      ui.theme = t.getAttribute("data-theme-set");
       saveUi();
       applyTheme();
       render();

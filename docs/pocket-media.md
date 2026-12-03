@@ -149,19 +149,19 @@ When an assistant or the morning routine sees an open `pocket-request` issue:
 
 The edition uses the same item fields the feed already renders (`id`, `type`, `title`, `text`, `author`, `handle`, `url`, `date`, `work`, `paper`, `paperName`, `words`, and optional `image`, `imageAlt`, `credit`, `quoted`, `answer`, `media_preview_url`). Images that ship with a morning paper are files under `site/<paper>/<date>/images/`, referenced from `/pocket/` as `../<paper>/<date>/images/<file>`.
 
-## Colors and the mark
+## Themes and the mark
 
-One variable, `--accent`, is the whole accent. The default is a muted sage, `#61704C`. Buttons, the mark, sliders, and topic washes are mixed from it. White on `#61704C` is about 5.3:1. Sage on the paper `#f3eee6` is about 4.6:1. Both clear WCAG AA. In the dark theme the sage itself stays put, so white type on a button still clears, and a lighter `--accent-ui` is mixed for text, the mark, and slider tracks on `#14110f`. Red is only for remove.
+`data-theme` on the page root picks a whole palette: paper, card, ink, muted text, accent, accent-soft, and eight topic-chip pairs. Editorial is the default. The header button cycles the four. Edit has the named set. The choice is saved in `mediabot.pocket.ui.v1`. Text and button labels clear WCAG AA. Red is only the remove control. Sky blue is not an accent.
 
-Two other accents were tried on the same feed and not saved as the default: a warm clay `#9A5640`, and a soft slate `#514C45`. Paper, card, and ink stay the warm neutrals below.
+| Theme | Feel | Paper | Card | Ink | Accent |
+| ----- | ---- | ----- | ---- | --- | ------ |
+| Editorial | Warm magazine, deep emerald | `#F4EFE6` | `#FFFCF6` | `#1A1714` | `#0C6B52` |
+| Midnight | Ink field, electric violet | `#0C0E14` | `#151924` | `#F5F7FB` | `#624CF2` button, `#C4B6FF` text |
+| Gradient | Light field, violet into teal | `#F7F5F2` | `#FFFFFF` | `#16141C` | `#6D28D9` to `#0F766E` |
+| Contrast | Black field, tangerine | `#000000` | `#141414` | `#FFFFFF` | `#FF8C32` with near-black type |
 
-| Role   | Light     | Dark      |
-| ------ | --------- | --------- |
-| Paper  | `#f3eee6` | `#14110f` |
-| Card   | `#fffdf8` | `#221c18` |
-| Ink    | `#1c1612` | `#f6f1ea` |
-| Muted  | `#5e564c` | `#cbbbaa` |
-| Accent | `#61704C` | `#61704C` |
-| Alert  | `#9f1239` | `#ffb8c0` |
+Topic chips use their own pair from that theme, so a mixed feed stays scannable. For You is always chip 0. Everyone else is always chip 7.
 
-Type is Inter for the controls and Newsreader for the posts, both already in `site/assets/fonts/`. Spacing is an 8px scale. The mark is one hand-drawn stroke, an organic swirl, inline in the header and in the favicon. It uses `currentColor`, so it follows `--accent`. No external images, no trackers.
+The mark in the header is a spiral drawn inside a rounded pocket, so the frame keeps it from reading as a numeral. Two other hand-drawn marks sit beside it for a later pick: a balanced two-arm swirl, and two droplets meeting. No image files. The favicon is the pocket spiral in editorial emerald.
+
+Type is Inter for the controls and Newsreader for the posts, both already in `site/assets/fonts/`. Spacing is an 8px scale.
