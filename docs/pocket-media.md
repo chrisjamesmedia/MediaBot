@@ -43,6 +43,12 @@ Legacy Field Notes sections (Your Feed, Building & Making, Nature & History, Boo
 
 **Everyone else** is always the last tab. It holds people who do not fit a topic that is in the mix, and anyone left on the follows list who was not filed into a topic. It has its own slider.
 
+A new mix starts with For You, Elon Musk, and Everyone else. Elon Musk’s only source is the public handle `elonmusk`. Nothing else about that account is stored.
+
+Edit also offers starter topics from `papers/pocket/sources/starters.json` (the page loads the same list as `site/pocket/starters.js`). The handles are copied from the creator pools that were looked up read-only on X, plus `elonmusk`. One tap adds the topic. One tap adds a source into the topic named on the chip.
+
+Ask AI, in that same sheet, sends the phrase you type to `https://api.x.ai/v1/chat/completions` with the xAI key already used by Quick Create (`localStorage` key `mb:qc:key`). The key stays on this phone and is not written into the recipe, the issue, or the build. If there is no key, the sheet asks for one. The chips that come back are labeled suggestions to check, because a handle can be wrong. Adding one files it into the topic the suggestion names.
+
 Adding a person files them into exactly one topic:
 
 1. Their lane in the catalog, preferring a topic already in the mix. Field Notes lanes come first.

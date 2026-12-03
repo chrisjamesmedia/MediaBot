@@ -273,6 +273,11 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.02e
 .size-row { display: flex; align-items: center; gap: 8px; }
 .size-row .size { flex: 1; margin: 0; }
 .size-row .meta { margin: 0; white-space: nowrap; font-size: 14px; }
+.suggest-block h3 { font-family: var(--serif); font-size: 22px; margin: 0 0 8px; }
+.ask-h { margin-top: 8px; }
+.ask-note { color: var(--muted); font-size: 13px; margin: 4px 0 8px; }
+.starter { margin: 0 0 12px; }
+.sug-topic { background: var(--accent-soft); color: var(--accent-ui); }
 .suggest { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
 .sug {
   min-height: 36px; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line);

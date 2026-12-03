@@ -90,9 +90,24 @@
     var safe = stem.replace(/[.+?^${}()|[\]\\]/g, "\\$&");
     return new RegExp("\\b" + safe + (star ? "" : "\\b"), "i").test(hay);
   }
+  function starterById(id) {
+    var topics = (root.POCKET_STARTERS && root.POCKET_STARTERS.topics) || [];
+    for (var i = 0; i < topics.length; i++) if (topics[i].id === id) return topics[i];
+    return null;
+  }
+  function customIdOk(id) { return /^(starter|custom):[a-z0-9-]{1,40}$/.test(id || ""); }
+  function cleanTitle(s) { return String(s || "").replace(/\s+/g, " ").trim().slice(0, 40); }
   function sectionMeta(id, catalog) {
     if (id === "for-you") return { id: "for-you", title: "For You", paper: "", paperName: "", blurb: "", maxItems: 10, keywords: [], people: [] };
     if (id === "everyone-else") return { id: "everyone-else", title: "Everyone else", paper: "", paperName: "", blurb: "Anyone who doesn't fit another section.", maxItems: 8, keywords: [], people: [] };
+    if (customIdOk(id)) {
+      var title = "";
+      if (typeof recipe !== "undefined" && recipe && recipe.sections) {
+        recipe.sections.forEach(function (s) { if (s.id === id && s.title) title = s.title; });
+      }
+      if (!title) { var st = starterById(id); if (st) title = st.title; }
+      return { id: id, title: title || id, paper: "", paperName: "", blurb: "", maxItems: 6, keywords: [], people: [] };
+    }
     var list = (catalog && catalog.sections) || [];
     for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i];
     return { id: id, title: id, paper: "", paperName: "", blurb: "", maxItems: 4, keywords: [], people: [] };
@@ -273,10 +288,18 @@
     (Array.isArray(o.sections) ? o.sections : []).forEach(function (s) {
       if (!s) return;
       var id = mapSection(s.id);
-      if (!ids[id] || seen[id]) return;
+      var custom = customIdOk(id);
+      if ((!ids[id] && !custom) || seen[id]) return;
       var size = Math.round(Number(s.size));
+      var row = { id: id, size: size >= 1 && size <= 10 ? size : 5 };
+      if (custom) {
+        var known = starterById(id);
+        var title = cleanTitle(s.title) || (known && known.title) || "";
+        if (!title) return;
+        row.title = title;
+      }
       seen[id] = 1;
-      sections.push({ id: id, size: size >= 1 && size <= 10 ? size : 5 });
+      sections.push(row);
     });
     var rest = sections.filter(function (s) { return s.id !== "everyone-else" && s.id !== "for-you"; });
     var tail = sections.filter(function (s) { return s.id === "everyone-else"; });
@@ -289,7 +312,7 @@
       if (!handleOk(h) || ph[h.toLowerCase()]) return;
       ph[h.toLowerCase()] = 1;
       var sec = mapSection(p.section);
-      if (!ids[sec]) sec = "everyone-else";
+      if (!ids[sec] && !customIdOk(sec)) sec = "everyone-else";
       if (!sections.some(function (s) { return s.id === sec; })) sec = "everyone-else";
       people.push({ handle: h, section: sec, pin: keepPin ? !!p.pin : true });
     });
@@ -299,7 +322,11 @@
     return {
       format: "mediabot-pocket-recipe/1",
       minutes: recipe.minutes,
-      sections: recipe.sections.map(function (s) { return { id: s.id, size: s.size }; }),
+      sections: recipe.sections.map(function (s) {
+        var row = { id: s.id, size: s.size };
+        if (s.title && customIdOk(s.id)) row.title = s.title;
+        return row;
+      }),
       people: recipe.people.map(function (p) { return { handle: p.handle, section: p.section }; })
     };
   }
@@ -315,7 +342,7 @@
   var recipe, ui, state, toastTimer, pollTimer, drag;
 
   function blankRecipe() {
-    return { format: "mediabot-pocket-recipe/1", minutes: 12, updated: "", x: { connected: false, handle: "" }, sections: [{ id: "for-you", size: 4 }, { id: "everyone-else", size: 4 }], people: [] };
+    return { format: "mediabot-pocket-recipe/1", minutes: 12, updated: "", x: { connected: false, handle: "" }, sections: [{ id: "for-you", size: 4 }, { id: "starter:elon-musk", size: 4, title: "Elon Musk" }, { id: "everyone-else", size: 4 }], people: [{ handle: "elonmusk", section: "starter:elon-musk", pin: true }] };
   }
   function loadRecipe() {
     var o = null;
@@ -545,12 +572,94 @@
     var link = ui.waiting.url ? '<p><a href="' + esc(ui.waiting.url) + '" target="_blank" rel="noopener">If no tab opened, open the note</a></p>' : "";
     return '<div class="making" role="status" data-region="making"><strong>Making your edition, usually a few minutes.</strong><p>This page checks for it on its own. Pocket is not calling X. When the edition is published, it shows up here.</p>' + link + '<p><button type="button" class="btn btn-ghost" data-action="check">Check now</button></p></div>';
   }
+  var XAI_KEY = "mb:qc:key";
+  function xaiKey() { try { return localStorage.getItem(XAI_KEY) || ""; } catch (e) { return ""; } }
+  function hasTopic(id) { return recipe.sections.some(function (s) { return s.id === id; }); }
+  function ensureTopic(id, title) {
+    if (hasTopic(id)) {
+      if (title) recipe.sections.forEach(function (s) { if (s.id === id && !s.title) s.title = title; });
+      return true;
+    }
+    var row = null;
+    if ((id.indexOf("fn:") === 0 || id.indexOf("ss:") === 0) && catalog.sections.some(function (s) { return s.id === id; })) row = { id: id, size: 5 };
+    else if (customIdOk(id) && cleanTitle(title)) row = { id: id, size: 4, title: cleanTitle(title) };
+    if (!row) return false;
+    var idx = recipe.sections.length;
+    recipe.sections.forEach(function (s, i) { if (s.id === "everyone-else") idx = i; });
+    recipe.sections.splice(idx, 0, row);
+    ensureBookends(recipe);
+    return true;
+  }
+  function addSourceTo(handle, id, title) {
+    handle = String(handle || "").replace(/^@/, "");
+    if (!handleOk(handle) || !ensureTopic(id, title)) return;
+    var known = canonical(handle);
+    if (handleOk(known)) handle = known;
+    var existing = findPerson(handle);
+    if (existing) { existing.section = id; existing.pin = true; }
+    else recipe.people.push({ handle: handle, section: id, pin: true });
+    rebalance(liveCtx());
+    var pinned = findPerson(handle);
+    if (pinned && pinned.section !== id) { pinned.section = id; pinned.pin = true; }
+    saveRecipe();
+    render();
+    toast((displayName(handle)) + " filed under " + sectionMeta(id, catalog).title);
+  }
+  function addTopicOnly(id, title) {
+    if (hasTopic(id)) { toast(sectionMeta(id, catalog).title + " is already in the mix"); return; }
+    if (!ensureTopic(id, title)) return;
+    saveRecipe();
+    render();
+    toast(sectionMeta(id, catalog).title + " added");
+  }
+  function suggestBlock() {
+    var topics = (root.POCKET_STARTERS && root.POCKET_STARTERS.topics) || [];
+    var rows = topics.map(function (t) {
+      var on = hasTopic(t.id);
+      var sources = (t.sources || []).map(function (src) {
+        var added = !!findPerson(src.handle);
+        return '<button type="button" class="sug" data-add-source="' + esc(src.handle) + '" data-into="' + esc(t.id) + '" data-title="' + esc(t.title) + '">' +
+          (added ? "Added" : "+") + " " + esc(src.name || src.handle) + " · " + esc(t.title) + "</button>";
+      }).join("");
+      return '<div class="starter"><button type="button" class="sug sug-topic" data-add-topic="' + esc(t.id) + '" data-title="' + esc(t.title) + '">' +
+        (on ? "Added" : "+") + " " + esc(t.title) + '</button><div class="suggest">' + sources + "</div></div>";
+    }).join("");
+    var key = xaiKey();
+    var keyBox = key
+      ? '<p class="ask-note">Key saved on this phone. It is sent only to api.x.ai.</p>'
+      : '<p class="ask-note">Add your xAI key to ask. It stays on this phone and is sent only to api.x.ai.</p>' +
+        '<input id="xai-key" class="search" type="password" autocomplete="off" placeholder="xai-…">' +
+        '<p><button type="button" class="btn btn-ghost" data-action="save-xai-key">Save key</button></p>';
+    var asked = "";
+    if (ui.askBusy) asked = '<p class="ask-note">Asking…</p>';
+    else if (ui.askError) asked = '<p class="ask-note">' + esc(ui.askError) + "</p>";
+    else if (ui.askTopics && ui.askTopics.length) {
+      asked = '<p class="ask-note">Suggestions to check. Handles can be wrong.</p>' + ui.askTopics.map(function (t) {
+        var id = "custom:" + slugId(t.title);
+        var handles = (t.handles || []).map(function (src) {
+          return '<button type="button" class="sug" data-add-source="' + esc(src.handle) + '" data-into="' + esc(id) + '" data-title="' + esc(t.title) + '">+ ' +
+            esc(src.name || src.handle) + " · " + esc(t.title) + "</button>";
+        }).join("");
+        return '<div class="starter"><button type="button" class="sug sug-topic" data-add-topic="' + esc(id) + '" data-title="' + esc(t.title) + '">+ ' + esc(t.title) +
+          '</button><div class="suggest">' + handles + "</div></div>";
+      }).join("");
+    }
+    return '<section class="suggest-block" data-region="suggestions"><h3>Suggestions</h3><p class="ask-note">One tap adds a topic. One tap adds a source into the topic named on the chip.</p>' +
+      rows + '<h3 class="ask-h">Ask AI</h3>' + keyBox +
+      '<input id="ask-q" class="search" placeholder="A topic or a person" value="' + esc(ui.askQuery || "") + '" autocomplete="off">' +
+      '<p><button type="button" class="btn btn-primary" data-action="ask-ai"' + (ui.askBusy ? " disabled" : "") + ">Ask AI</button></p>" +
+      asked + "</section>";
+  }
+  function slugId(title) {
+    var s = String(title || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 32);
+    return s || "topic";
+  }
   function sheetEdit(plan) {
     var sections = recipe.sections.map(function (s) { return sectionCard(s, plan); }).join("");
     var tools = '<p class="row-actions"><button type="button" class="btn btn-ghost" data-action="add-section">Add a topic</button><button type="button" class="btn btn-ghost" data-action="add-people">Add people</button></p>' +
       '<p class="row-actions"><button type="button" class="btn btn-quiet" data-action="export">Export recipe</button><button type="button" class="btn btn-quiet" data-action="import-recipe">Import recipe</button></p>' +
-      '<p class="lede">The recipe file is topics, sizes, and handles. It is not your follow list.</p>';
-    return sheetFrame("Edit", '<p class="lede">For You stays first. Everyone else stays at the end. Each slider is how much of that topic shows in the feed.</p>' +
+      '<p class="lede">The recipe file is topics, sizes, and handles. It is not your follow list, and it is not your xAI key.</p>';
+    return sheetFrame("Edit", suggestBlock() + '<p class="lede">For You stays first. Everyone else stays at the end. Each slider is how much of that topic shows in the feed.</p>' +
       themePicker() + lengthCard(plan) + tools + sections + connectBlock());
   }
   function themePicker() {
@@ -1058,11 +1167,75 @@
   function startPoll() { if (!pollTimer) pollTimer = setInterval(checkLatest, 15000); }
   function stopPoll() { if (pollTimer) { clearInterval(pollTimer); pollTimer = null; } }
 
+  function parseAsk(text) {
+    text = String(text || "").replace(/```(?:json)?/gi, "");
+    var a = text.indexOf("{"), b = text.lastIndexOf("}");
+    if (a < 0 || b <= a) return [];
+    var parsed;
+    try { parsed = JSON.parse(text.slice(a, b + 1)); } catch (e) { return []; }
+    var topics = Array.isArray(parsed.topics) ? parsed.topics : [];
+    var out = [];
+    topics.slice(0, 4).forEach(function (t) {
+      var title = cleanTitle(t && t.title);
+      if (!title) return;
+      var handles = [], seen = {};
+      (Array.isArray(t.handles) ? t.handles : []).forEach(function (h) {
+        if (handles.length >= 4 || !h) return;
+        var handle = String(h.handle || "").replace(/^@/, "");
+        if (!handleOk(handle) || seen[handle.toLowerCase()]) return;
+        seen[handle.toLowerCase()] = 1;
+        handles.push({ handle: handle, name: cleanTitle(h.name) || handle });
+      });
+      if (handles.length) out.push({ title: title, handles: handles });
+    });
+    return out;
+  }
+  function askAi() {
+    var qEl = document.getElementById("ask-q");
+    var q = qEl ? String(qEl.value || "").trim() : "";
+    ui.askQuery = q.slice(0, 200);
+    var key = xaiKey();
+    if (!key) { ui.askError = "Add your xAI key first. It stays on this phone."; ui.askTopics = null; render(); return; }
+    if (!q) { ui.askError = "Type a topic or a person first."; ui.askTopics = null; render(); return; }
+    ui.askBusy = true;
+    ui.askError = "";
+    ui.askTopics = null;
+    render();
+    var model = "grok-4.7";
+    try { model = localStorage.getItem("mb:qc:model") || model; } catch (e) {}
+    fetch("https://api.x.ai/v1/chat/completions", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Authorization": "Bearer " + key },
+      body: JSON.stringify({
+        model: model,
+        messages: [
+          { role: "system", content: "Suggest public X topics and accounts for a personal feed. Reply with JSON only, no markdown: {\"topics\":[{\"title\":\"Short name\",\"handles\":[{\"handle\":\"username\",\"name\":\"Display name\"}]}]}. At most 4 topics and 4 handles each. handle is a public X username without @. If you are not sure a handle exists, leave it out." },
+          { role: "user", content: q.slice(0, 200) }
+        ]
+      })
+    }).then(function (r) {
+      if (!r.ok) throw new Error("bad");
+      return r.json();
+    }).then(function (data) {
+      var msg = data && data.choices && data.choices[0] && data.choices[0].message;
+      ui.askTopics = parseAsk(msg && msg.content);
+      ui.askBusy = false;
+      if (!ui.askTopics.length) ui.askError = "No suggestions came back. Try a different phrase.";
+      render();
+    }).catch(function () {
+      ui.askBusy = false;
+      ui.askError = "That didn't work. Check the key and try again.";
+      ui.askTopics = null;
+      render();
+    });
+  }
   function onClick(e) {
     if (suppressClick) { suppressClick = false; return; }
-    var t = e.target.closest("[data-action], [data-add-section], [data-add], [data-suggest], [data-remove-section], [data-remove-person], [data-up], [data-down], [data-person], [data-filter], [data-topic], [data-theme-set]");
+    var t = e.target.closest("[data-action], [data-add-section], [data-add], [data-suggest], [data-add-topic], [data-add-source], [data-remove-section], [data-remove-person], [data-up], [data-down], [data-person], [data-filter], [data-topic], [data-theme-set]");
     if (!t) return;
     var action = t.getAttribute("data-action");
+    if (t.hasAttribute("data-add-topic")) { addTopicOnly(t.getAttribute("data-add-topic"), t.getAttribute("data-title")); return; }
+    if (t.hasAttribute("data-add-source")) { addSourceTo(t.getAttribute("data-add-source"), t.getAttribute("data-into"), t.getAttribute("data-title")); return; }
     if (t.hasAttribute("data-add-section")) { addSection(t.getAttribute("data-add-section")); return; }
     if (t.hasAttribute("data-add")) { addPerson(t.getAttribute("data-add")); return; }
     if (t.hasAttribute("data-suggest")) { addSuggested(t.getAttribute("data-suggest"), t.getAttribute("data-into")); return; }
@@ -1113,6 +1286,17 @@
     if (action === "add-people") { openSheet("people"); return; }
     if (action === "close-sheet") { closeSheet(); return; }
     if (action === "edit") { ui.returnTo = ""; openSheet("edit"); return; }
+    if (action === "save-xai-key") {
+      var keyEl = document.getElementById("xai-key");
+      var key = keyEl ? String(keyEl.value || "").trim() : "";
+      if (!key) { toast("Paste a key first."); return; }
+      try { localStorage.setItem(XAI_KEY, key); } catch (err) { toast("This browser wouldn't save the key."); return; }
+      if (keyEl) keyEl.value = "";
+      toast("Key saved on this phone.");
+      render();
+      return;
+    }
+    if (action === "ask-ai") { askAi(); return; }
     if (action === "show-mix") { ui.reading = "preview"; render({ top: true }); return; }
     if (action === "disconnect") { recipe.x.connected = false; saveRecipe(); render(); toast("Disconnected. The follows list is still on this phone."); return; }
     if (action === "forget") {
@@ -1197,6 +1381,10 @@
     }
     recipe = loadRecipe();
     ui = loadUi();
+    ui.askQuery = "";
+    ui.askTopics = null;
+    ui.askBusy = false;
+    ui.askError = "";
     state = { latest: null, madeEdition: null, plan: null };
     applyTheme();
     try {
