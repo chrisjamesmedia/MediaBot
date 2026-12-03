@@ -463,7 +463,7 @@
   function barHtml(plan) {
     var total = recipe.minutes || 1;
     return plan.sections.map(function (s) {
-      var color = s.id.indexOf("fn:") === 0 ? "var(--support)" : "var(--accent-fill)";
+      var color = s.id.indexOf("fn:") === 0 ? "var(--support)" : "var(--accent-bright)";
       return '<span style="width:' + (100 * s.minutes / total) + '%;background:' + color + '"></span>';
     }).join("");
   }
@@ -479,7 +479,7 @@
     var minutes = part ? part.minutes : 0;
     var n = part ? part.items.length : 0;
     var pct = ((s.size - 1) / 9) * 100;
-    var stripe = s.id.indexOf("fn:") === 0 ? "var(--support)" : "var(--accent-fill)";
+    var stripe = s.id.indexOf("fn:") === 0 ? "var(--support)" : "var(--accent-bright)";
     var people = recipe.people.filter(function (p) { return p.section === s.id; });
     var chips = people.slice(0, 8).map(chipHtml).join("");
     var more = people.length > 8 ? '<span class="lede">+' + (people.length - 8) + ' more</span>' : "";

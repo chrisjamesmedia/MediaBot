@@ -141,17 +141,17 @@ The edition file uses the same item fields the preview already renders (`id`, `t
 
 ## Colors
 
-The page sets these as CSS variables, with a light set and a dark set. Coral is the one accent (the primary button). Grove is the supporting color (Field Notes, success). Paper and ink are the warm neutrals. Note and alert are the semantic colors (a waiting edition, a remove control).
+The page sets these as CSS variables, with a light set and a dark set. Sky is the Tufts blue (`#3E8EDE`) used for sliders, section edges, and the logo corner. The primary button and text use a darker shade (`#2A6EB8`) so white type on the button, and the blue on the paper, both clear WCAG AA. `#3E8EDE` with white text is about 3.4:1, short of 4.5:1, so it is not the button fill. Navy is the supporting color (Field Notes, a connected account). Paper and ink are the warm neutrals. Alert is the only red, and only for remove controls.
 
-| Role   | Light     | Dark      |
-| ------ | --------- | --------- |
-| Paper  | `#f3eee6` | `#14110f` |
-| Card   | `#fffdf8` | `#221c18` |
-| Ink    | `#1c1612` | `#f6f1ea` |
-| Muted  | `#5e564c` | `#cbbbaa` |
-| Coral  | `#c4321f` | `#ff7a66` fill, `#ffb0a1` text |
-| Grove  | `#0e5c4c` | `#9ee0d2` |
-| Note   | `#1d4e89` | `#b7d0f7` |
-| Alert  | `#9f1239` | `#ffb8c0` |
+| Role    | Light     | Dark      |
+| ------- | --------- | --------- |
+| Paper   | `#f3eee6` | `#14110f` |
+| Card    | `#fffdf8` | `#221c18` |
+| Ink     | `#1c1612` | `#f6f1ea` |
+| Muted   | `#5e564c` | `#cbbbaa` |
+| Sky     | `#3E8EDE` | `#3E8EDE` |
+| Button  | `#2A6EB8` | `#2A6EB8` |
+| Navy    | `#1B4664` | `#B7D4EE` |
+| Alert   | `#9f1239` | `#ffb8c0` |
 
-Type is Inter for controls and Newsreader for titles and the paper, both files already in `site/assets/fonts/`. Spacing is an 8px scale. The mark is the inline SVG in the header (a page, a coral corner, a green ribbon). No external images, no trackers.
+Type is Inter for controls and Newsreader for titles and the paper, both files already in `site/assets/fonts/`. Spacing is an 8px scale. The mark is the inline SVG in the header (a page, a sky-blue corner, a navy ribbon). No external images, no trackers.
