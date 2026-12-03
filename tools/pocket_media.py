@@ -23,7 +23,7 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 PAPERS, SITE = ROOT / "papers", ROOT / "site"
 POCKET = SITE / "pocket"
-LEGACY_FN = {"making", "nature", "books", "lighter"}
+LEGACY_FN = {"making", "nature", "books", "lighter", "feed"}
 
 # One-liners that add something the title does not already say. Field Notes lanes
 # prefer the blurb in creator_pool.json when that file has one.
@@ -201,7 +201,7 @@ def catalog():
     suggest_rows = {}
 
     def remember(sid, item):
-        if sid in by_id or sid == "your-feed":
+        if sid in by_id or sid in ("everyone-else", "your-feed"):
             suggest_rows.setdefault(sid, []).append(item)
 
     fn_pool_path = PAPERS / "field-notes" / "sources" / "creator_pool.json"
@@ -216,7 +216,7 @@ def catalog():
             add(item.get("handle"), sid, item.get("name") or "", kind=item.get("kind") or "voice", blurb=item.get("blurb") or "")
             remember(sid, item)
             if item.get("lane") == "feed":
-                remember("your-feed", item)
+                remember("everyone-else", item)
     ss_pool_path = PAPERS / "signal-seeker" / "sources" / "creator_pool.json"
     if ss_pool_path.exists():
         ss_pool = json.loads(ss_pool_path.read_text())
@@ -259,7 +259,7 @@ def catalog():
                     break
         return out[:8]
 
-    suggestions = {"your-feed": suggest_handles("your-feed")}
+    suggestions = {"everyone-else": suggest_handles("everyone-else")}
     for s in sections:
         suggestions[s["id"]] = suggest_handles(s["id"])
 
@@ -500,7 +500,8 @@ def check():
     assert "nature and science" not in nature["blurb"].lower()
     assert "books and ideas" not in ideas["blurb"].lower()
     assert len(cat["suggestions"].get("fn:faith") or []) >= 2
-    assert len(cat["suggestions"].get("your-feed") or []) >= 2
+    assert "fn:feed" not in ids
+    assert len(cat["suggestions"].get("everyone-else") or []) >= 2
     assert "prayer" in [k.rstrip("*") for k in faith["keywords"]] or any(k.startswith("pray") for k in faith["keywords"])
     latest = json.loads((POCKET / "editions" / "latest.json").read_text())
     assert latest["kind"] == "morning" and latest["source_built_at"]

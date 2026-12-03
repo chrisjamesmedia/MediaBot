@@ -1,0 +1,594 @@
+{
+ "format": "mediabot-pocket-starters/1",
+ "_about": "Public starter topics. Handles were looked up on X (name matched) or copied from the creator pools. elonmusk is the named public account. No follow list. Comedy posts in the feed are the real posts already in the morning editions, credited to those accounts.",
+ "topics": [
+  {
+   "id": "starter:elon-musk",
+   "title": "Elon Musk",
+   "sources": [
+    {
+     "handle": "elonmusk",
+     "name": "Elon Musk"
+    }
+   ]
+  },
+  {
+   "id": "starter:standup",
+   "title": "Stand-up Comedians",
+   "sources": [
+    {
+     "handle": "JerrySeinfeld",
+     "name": "Jerry Seinfeld"
+    },
+    {
+     "handle": "kumailn",
+     "name": "Kumail Nanjiani"
+    },
+    {
+     "handle": "JimGaffigan",
+     "name": "Jim Gaffigan"
+    },
+    {
+     "handle": "billburr",
+     "name": "Bill Burr"
+    },
+    {
+     "handle": "natebargatze",
+     "name": "Nate Bargatze"
+    },
+    {
+     "handle": "Trevornoah",
+     "name": "Trevor Noah"
+    },
+    {
+     "handle": "aliwong",
+     "name": "Ali Wong"
+    },
+    {
+     "handle": "chrisrock",
+     "name": "Chris Rock"
+    }
+   ]
+  },
+  {
+   "id": "starter:one-liners",
+   "title": "Funny Tweets",
+   "sources": [
+    {
+     "handle": "ConanOBrien",
+     "name": "Conan O'Brien"
+    },
+    {
+     "handle": "dril",
+     "name": "wint"
+    },
+    {
+     "handle": "robdelaney",
+     "name": "rob delaney"
+    },
+    {
+     "handle": "AlbertBrooks",
+     "name": "Albert Brooks"
+    },
+    {
+     "handle": "pattonoswalt",
+     "name": "Patton Oswalt"
+    }
+   ]
+  },
+  {
+   "id": "starter:memes",
+   "title": "Memes",
+   "sources": [
+    {
+     "handle": "9GAG",
+     "name": "9GAG"
+    },
+    {
+     "handle": "dog_rates",
+     "name": "WeRateDogs"
+    },
+    {
+     "handle": "Garfield",
+     "name": "Garfield"
+    },
+    {
+     "handle": "xkcd",
+     "name": "Randall Munroe"
+    },
+    {
+     "handle": "PBFcomics",
+     "name": "PBF Comics"
+    }
+   ]
+  },
+  {
+   "id": "starter:sketch",
+   "title": "Sketch & Parody",
+   "sources": [
+    {
+     "handle": "nbcsnl",
+     "name": "Saturday Night Live"
+    },
+    {
+     "handle": "montypython",
+     "name": "Monty Python"
+    },
+    {
+     "handle": "thelonelyisland",
+     "name": "The Lonely Island"
+    },
+    {
+     "handle": "alyankovic",
+     "name": "Al Yankovic"
+    },
+    {
+     "handle": "colbertlateshow",
+     "name": "The Late Show"
+    }
+   ]
+  },
+  {
+   "id": "starter:dad-jokes",
+   "title": "Dad Jokes",
+   "sources": [
+    {
+     "handle": "Dadsaysjokes",
+     "name": "Dad Jokes"
+    },
+    {
+     "handle": "WholesomeMeme",
+     "name": "WholesomeMemes"
+    },
+    {
+     "handle": "dog_rates",
+     "name": "WeRateDogs"
+    }
+   ]
+  },
+  {
+   "id": "starter:satire",
+   "title": "Satire",
+   "sources": [
+    {
+     "handle": "TheOnion",
+     "name": "The Onion"
+    },
+    {
+     "handle": "TheBabylonBee",
+     "name": "The Babylon Bee"
+    },
+    {
+     "handle": "Reductress",
+     "name": "Reductress"
+    },
+    {
+     "handle": "ClickHole",
+     "name": "ClickHole"
+    }
+   ]
+  },
+  {
+   "id": "starter:nature",
+   "title": "Nature",
+   "sources": [
+    {
+     "handle": "veritasium",
+     "name": "Veritasium"
+    },
+    {
+     "handle": "3blue1brown",
+     "name": "Grant Sanderson"
+    },
+    {
+     "handle": "minutephysics",
+     "name": "Henry Reich"
+    },
+    {
+     "handle": "SciShow",
+     "name": "SciShow"
+    },
+    {
+     "handle": "BillNye",
+     "name": "Bill Nye"
+    },
+    {
+     "handle": "NASA",
+     "name": "NASA"
+    }
+   ]
+  },
+  {
+   "id": "starter:space",
+   "title": "Space",
+   "sources": [
+    {
+     "handle": "NASA",
+     "name": "NASA"
+    },
+    {
+     "handle": "Space_Station",
+     "name": "International Space Station"
+    },
+    {
+     "handle": "Cmdr_Hadfield",
+     "name": "Chris Hadfield"
+    },
+    {
+     "handle": "Astro_Mike",
+     "name": "Mike Massimino"
+    },
+    {
+     "handle": "Astro_Doug",
+     "name": "Doug Hurley"
+    }
+   ]
+  },
+  {
+   "id": "starter:ideas",
+   "title": "Ideas",
+   "sources": [
+    {
+     "handle": "dailystoic",
+     "name": "Daily Stoic"
+    },
+    {
+     "handle": "farnamstreet",
+     "name": "Farnam Street"
+    },
+    {
+     "handle": "SPressfield",
+     "name": "Steven Pressfield"
+    },
+    {
+     "handle": "aeonmag",
+     "name": "Aeon Magazine"
+    },
+    {
+     "handle": "matthaig1",
+     "name": "Matt Haig"
+    }
+   ]
+  },
+  {
+   "id": "starter:biblical",
+   "title": "Biblical",
+   "sources": [
+    {
+     "handle": "Pontifex",
+     "name": "Pope Leo XIV"
+    },
+    {
+     "handle": "louiegiglio",
+     "name": "Louie Giglio"
+    },
+    {
+     "handle": "CSLewisDaily",
+     "name": "C. S. Lewis"
+    },
+    {
+     "handle": "RCSproul",
+     "name": "R.C. Sproul"
+    },
+    {
+     "handle": "lecrae",
+     "name": "Lecrae"
+    },
+    {
+     "handle": "christomlin",
+     "name": "Chris Tomlin"
+    }
+   ]
+  },
+  {
+   "id": "starter:light",
+   "title": "Light",
+   "sources": [
+    {
+     "handle": "alyankovic",
+     "name": "Al Yankovic"
+    },
+    {
+     "handle": "JerrySeinfeld",
+     "name": "Jerry Seinfeld"
+    },
+    {
+     "handle": "kumailn",
+     "name": "Kumail Nanjiani"
+    },
+    {
+     "handle": "xkcd",
+     "name": "Randall Munroe"
+    },
+    {
+     "handle": "montypython",
+     "name": "Monty Python"
+    }
+   ]
+  },
+  {
+   "id": "starter:people",
+   "title": "People",
+   "sources": [
+    {
+     "handle": "levarburton",
+     "name": "LeVar Burton"
+    },
+    {
+     "handle": "tomhanks",
+     "name": "Tom Hanks"
+    },
+    {
+     "handle": "DollyParton",
+     "name": "Dolly Parton"
+    },
+    {
+     "handle": "KenBurns",
+     "name": "Ken Burns"
+    },
+    {
+     "handle": "Radiolab",
+     "name": "Radiolab"
+    }
+   ]
+  },
+  {
+   "id": "starter:stories",
+   "title": "Stories",
+   "sources": [
+    {
+     "handle": "ThisAmerLife",
+     "name": "This American Life"
+    },
+    {
+     "handle": "Radiolab",
+     "name": "Radiolab"
+    },
+    {
+     "handle": "KenBurns",
+     "name": "Ken Burns"
+    },
+    {
+     "handle": "goodnewsnetwork",
+     "name": "Good News Network"
+    }
+   ]
+  },
+  {
+   "id": "starter:craft",
+   "title": "Craft",
+   "sources": [
+    {
+     "handle": "jessicahische",
+     "name": "Jessica Hische"
+    },
+    {
+     "handle": "make",
+     "name": "Make:"
+    },
+    {
+     "handle": "instructables",
+     "name": "Instructables"
+    },
+    {
+     "handle": "adafruit",
+     "name": "adafruit industries"
+    },
+    {
+     "handle": "BobVila",
+     "name": "BobVila.com"
+    }
+   ]
+  },
+  {
+   "id": "starter:cooking",
+   "title": "Cooking",
+   "sources": [
+    {
+     "handle": "jamieoliver",
+     "name": "Jamie Oliver"
+    },
+    {
+     "handle": "Nigella_Lawson",
+     "name": "Nigella Lawson"
+    },
+    {
+     "handle": "seriouseats",
+     "name": "Serious Eats"
+    }
+   ]
+  },
+  {
+   "id": "starter:design",
+   "title": "Design",
+   "sources": [
+    {
+     "handle": "jessicahische",
+     "name": "Jessica Hische"
+    },
+    {
+     "handle": "make",
+     "name": "Make:"
+    },
+    {
+     "handle": "adafruit",
+     "name": "adafruit industries"
+    },
+    {
+     "handle": "instructables",
+     "name": "Instructables"
+    }
+   ]
+  },
+  {
+   "id": "starter:voices",
+   "title": "Voices",
+   "sources": [
+    {
+     "handle": "tferriss",
+     "name": "Tim Ferriss"
+    },
+    {
+     "handle": "visakanv",
+     "name": "Visakan Veerasamy"
+    },
+    {
+     "handle": "StevenBartlett",
+     "name": "Steven Bartlett"
+    },
+    {
+     "handle": "waitbutwhy",
+     "name": "Tim Urban"
+    },
+    {
+     "handle": "jasonfried",
+     "name": "Jason Fried"
+    }
+   ]
+  },
+  {
+   "id": "starter:tech",
+   "title": "Tech",
+   "sources": [
+    {
+     "handle": "karpathy",
+     "name": "Andrej Karpathy"
+    },
+    {
+     "handle": "ylecun",
+     "name": "Yann LeCun"
+    },
+    {
+     "handle": "JeffDean",
+     "name": "Jeff Dean"
+    },
+    {
+     "handle": "fchollet",
+     "name": "François Chollet"
+    },
+    {
+     "handle": "emollick",
+     "name": "Ethan Mollick"
+    },
+    {
+     "handle": "AndrewYNg",
+     "name": "Andrew Ng"
+    }
+   ]
+  },
+  {
+   "id": "starter:investing",
+   "title": "Investing",
+   "sources": [
+    {
+     "handle": "morganhousel",
+     "name": "Morgan Housel"
+    },
+    {
+     "handle": "awealthofcs",
+     "name": "Ben Carlson"
+    },
+    {
+     "handle": "BrianFeroldi",
+     "name": "Brian Feroldi"
+    },
+    {
+     "handle": "dollarsanddata",
+     "name": "Nick Maggiulli"
+    },
+    {
+     "handle": "patrick_oshag",
+     "name": "Patrick OShaughnessy"
+    }
+   ]
+  },
+  {
+   "id": "starter:reading",
+   "title": "Reading",
+   "sources": [
+    {
+     "handle": "farnamstreet",
+     "name": "Farnam Street"
+    },
+    {
+     "handle": "aeonmag",
+     "name": "Aeon Magazine"
+    },
+    {
+     "handle": "openculture",
+     "name": "Open Culture"
+    },
+    {
+     "handle": "dailystoic",
+     "name": "Daily Stoic"
+    },
+    {
+     "handle": "ThisIsSethsBlog",
+     "name": "Seth Godin"
+    }
+   ]
+  },
+  {
+   "id": "starter:health",
+   "title": "Health",
+   "sources": [
+    {
+     "handle": "DrAndyGalpin",
+     "name": "Andy Galpin, PhD"
+    },
+    {
+     "handle": "hubermanlab",
+     "name": "Andrew D. Huberman, Ph.D."
+    },
+    {
+     "handle": "veritasium",
+     "name": "Veritasium"
+    },
+    {
+     "handle": "SciShow",
+     "name": "SciShow"
+    }
+   ]
+  },
+  {
+   "id": "starter:math",
+   "title": "Math",
+   "sources": [
+    {
+     "handle": "3blue1brown",
+     "name": "Grant Sanderson"
+    },
+    {
+     "handle": "minutephysics",
+     "name": "Henry Reich"
+    },
+    {
+     "handle": "veritasium",
+     "name": "Veritasium"
+    }
+   ]
+  },
+  {
+   "id": "starter:parks",
+   "title": "Parks",
+   "sources": [
+    {
+     "handle": "NatlParkService",
+     "name": "National Park Service"
+    },
+    {
+     "handle": "AudubonMag",
+     "name": "Audubon Magazine"
+    },
+    {
+     "handle": "NatGeoPhotos",
+     "name": "Nat Geo Photography"
+    },
+    {
+     "handle": "WWF",
+     "name": "WWF"
+    }
+   ]
+  }
+ ]
+}

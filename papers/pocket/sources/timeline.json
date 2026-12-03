@@ -1,0 +1,6 @@
+{
+  "format": "mediabot-pocket-timeline/1",
+  "_about": "Public posts from the reader's X home timeline (GET /2/users/:id/timelines/reverse_chronological). The morning routine writes this. PocketMedia never calls X. No follow list, no private fields: only the post fields below. posts is empty until that build.",
+  "fetched_at": null,
+  "posts": []
+}
