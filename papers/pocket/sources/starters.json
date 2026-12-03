@@ -1,6 +1,6 @@
 {
  "format": "mediabot-pocket-starters/1",
- "_about": "Public starter topics for PocketMedia. Handles are copied from papers/*/sources/creator_pool.json, which were looked up read-only on X, except elonmusk, the public account named for the default Elon Musk topic. No follow list. Do not add a handle that is not in those pools or not the named elonmusk account.",
+ "_about": "Public starter topics. Handles were looked up on X (name matched) or copied from the creator pools. elonmusk is the named public account. No follow list. Comedy posts in the feed are the real posts already in the morning editions, credited to those accounts.",
  "topics": [
   {
    "id": "starter:elon-musk",
@@ -9,6 +9,162 @@
     {
      "handle": "elonmusk",
      "name": "Elon Musk"
+    }
+   ]
+  },
+  {
+   "id": "starter:standup",
+   "title": "Stand-up Comedians",
+   "sources": [
+    {
+     "handle": "JerrySeinfeld",
+     "name": "Jerry Seinfeld"
+    },
+    {
+     "handle": "kumailn",
+     "name": "Kumail Nanjiani"
+    },
+    {
+     "handle": "JimGaffigan",
+     "name": "Jim Gaffigan"
+    },
+    {
+     "handle": "billburr",
+     "name": "Bill Burr"
+    },
+    {
+     "handle": "natebargatze",
+     "name": "Nate Bargatze"
+    },
+    {
+     "handle": "Trevornoah",
+     "name": "Trevor Noah"
+    },
+    {
+     "handle": "aliwong",
+     "name": "Ali Wong"
+    },
+    {
+     "handle": "chrisrock",
+     "name": "Chris Rock"
+    }
+   ]
+  },
+  {
+   "id": "starter:one-liners",
+   "title": "Funny Tweets",
+   "sources": [
+    {
+     "handle": "ConanOBrien",
+     "name": "Conan O'Brien"
+    },
+    {
+     "handle": "dril",
+     "name": "wint"
+    },
+    {
+     "handle": "robdelaney",
+     "name": "rob delaney"
+    },
+    {
+     "handle": "AlbertBrooks",
+     "name": "Albert Brooks"
+    },
+    {
+     "handle": "pattonoswalt",
+     "name": "Patton Oswalt"
+    }
+   ]
+  },
+  {
+   "id": "starter:memes",
+   "title": "Memes",
+   "sources": [
+    {
+     "handle": "9GAG",
+     "name": "9GAG"
+    },
+    {
+     "handle": "dog_rates",
+     "name": "WeRateDogs"
+    },
+    {
+     "handle": "Garfield",
+     "name": "Garfield"
+    },
+    {
+     "handle": "xkcd",
+     "name": "Randall Munroe"
+    },
+    {
+     "handle": "PBFcomics",
+     "name": "PBF Comics"
+    }
+   ]
+  },
+  {
+   "id": "starter:sketch",
+   "title": "Sketch & Parody",
+   "sources": [
+    {
+     "handle": "nbcsnl",
+     "name": "Saturday Night Live"
+    },
+    {
+     "handle": "montypython",
+     "name": "Monty Python"
+    },
+    {
+     "handle": "thelonelyisland",
+     "name": "The Lonely Island"
+    },
+    {
+     "handle": "alyankovic",
+     "name": "Al Yankovic"
+    },
+    {
+     "handle": "colbertlateshow",
+     "name": "The Late Show"
+    }
+   ]
+  },
+  {
+   "id": "starter:dad-jokes",
+   "title": "Dad Jokes",
+   "sources": [
+    {
+     "handle": "Dadsaysjokes",
+     "name": "Dad Jokes"
+    },
+    {
+     "handle": "WholesomeMeme",
+     "name": "WholesomeMemes"
+    },
+    {
+     "handle": "dog_rates",
+     "name": "WeRateDogs"
+    }
+   ]
+  },
+  {
+   "id": "starter:satire",
+   "title": "Satire",
+   "sources": [
+    {
+     "handle": "TheOnion",
+     "name": "The Onion"
+    },
+    {
+     "handle": "TheBabylonBee",
+     "name": "The Babylon Bee"
+    },
+    {
+     "handle": "Reductress",
+     "name": "Reductress"
+    },
+    {
+     "handle": "ClickHole",
+     "name": "ClickHole"
     }
    ]
   },

@@ -157,16 +157,20 @@ The edition uses the same item fields the feed already renders (`id`, `type`, `t
 
 ## Themes and the mark
 
-The header button switches day and night. Night is Midnight. Day is Cream, the same electric violet on warm paper, deepened so text and buttons clear WCAG AA on that paper. With no saved choice, the page follows the system: light is Cream, anything else is Midnight. Edit still lists the other themes. A saved choice lives in `mediabot.pocket.ui.v1`. Red is only the remove control. Sky blue is not an accent.
+The header button switches day and night. Night is Midnight. Day is Cream, the same teal family on warm paper (`#0F6E73`), deep enough that text and buttons clear WCAG AA. Midnight uses `#2FB7B0` for the mark and links, with near-black type on the teal buttons. With no saved choice, the page follows the system: light is Cream, anything else is Midnight. Edit still lists the other themes. A saved choice lives in `mediabot.pocket.ui.v1`. Red is only the remove control.
+
+Topic controls are heading-sized, with a small corner radius and an underline. People are round avatar pills. Each topic and each person has a switch in Edit that mutes them without deleting them. New topic is a free-text field: any name, and any handle as a source. The suggested topic updates as the handle is typed.
+
+A new mix also includes Stand-up Comedians and Dad Jokes. The other comedy topics (Funny Tweets, Memes, Sketch & Parody, Satire) are in the starter list. Every handle was confirmed on X. Posts in the feed stay the real credited morning-edition posts. The page does not write jokes.
 
 | Theme | Feel | Paper | Card | Ink | Accent |
 | ----- | ---- | ----- | ---- | --- | ------ |
-| Midnight | Ink field, electric violet | `#0C0E14` | `#151924` | `#F5F7FB` | `#624CF2` button, `#C4B6FF` mark and links |
-| Cream | Daytime paper, same violet | `#F6F1E6` | `#FFFCF7` | `#1C1730` | `#5A46E0` |
+| Midnight | Ink field, deep teal | `#0C0E14` | `#151924` | `#F5F7FB` | `#2FB7B0` with near-black type on buttons |
+| Cream | Daytime paper, deeper teal | `#F6F1E6` | `#FFFCF7` | `#1C1730` | `#0F6E73` |
 | Editorial | Warm magazine, deep emerald | `#F4EFE6` | `#FFFCF6` | `#1A1714` | `#0C6B52` |
 | Gradient | Light field, violet into teal | `#F7F5F2` | `#FFFFFF` | `#16141C` | `#6D28D9` to `#0F766E` |
 | Contrast | Black field, tangerine | `#000000` | `#141414` | `#FFFFFF` | `#FF8C32` with near-black type |
 
-The mark in the header and the favicon is the two-arm swirl: two equal strokes, one rotated 180 degrees from the other, in the electric violet. The other drawn marks, a spiral inside a rounded pocket and two droplets, stay in the options and are not the live mark. No image files.
+The mark in the header and the favicon is the two-arm swirl: two equal strokes, one rotated 180 degrees from the other, in the teal. The other drawn marks, a spiral inside a rounded pocket and two droplets, stay in the options and are not the live mark. No image files.
 
 Type is Inter for the controls and Newsreader for the posts, both already in `site/assets/fonts/`. Spacing is an 8px scale.

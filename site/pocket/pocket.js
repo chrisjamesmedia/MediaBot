@@ -228,7 +228,7 @@
       seen[it.id] = 1;
       pool.push(it);
     }
-    ctx.recipe.people.filter(function (p) { return p.section === meta.id; }).forEach(function (p) {
+    ctx.recipe.people.filter(function (p) { return p.section === meta.id && p.on !== false; }).forEach(function (p) {
       var ids = (ctx.content.byHandle[p.handle.toLowerCase()] || []).slice();
       ids.sort(function (a, b) {
         var A = ctx.content.items[a], B = ctx.content.items[b];
@@ -243,7 +243,7 @@
   function feedPosts(minutes, used, ctx, maxItems) {
     var claimed = claimedMap(ctx.recipe);
     var want = {}, pool = [], seen = {};
-    ctx.recipe.people.forEach(function (p) { if (p.section === "everyone-else") want[p.handle.toLowerCase()] = 1; });
+    ctx.recipe.people.forEach(function (p) { if (p.section === "everyone-else" && p.on !== false) want[p.handle.toLowerCase()] = 1; });
     (ctx.follows || []).forEach(function (f) { if (!claimed[f.handle.toLowerCase()]) want[f.handle.toLowerCase()] = 1; });
     Object.keys(want).forEach(function (h) {
       (ctx.content.byHandle[h] || []).forEach(function (id) {
@@ -258,9 +258,10 @@
   }
   function compose(ctx) {
     rebalance(ctx);
-    var mins = allocate(ctx.recipe.minutes, ctx.recipe.sections.map(function (s) { return s.size; }));
+    var mins = allocate(ctx.recipe.minutes, ctx.recipe.sections.map(function (s) { return s.on === false ? 0 : s.size; }));
     var used = {}, parts = [], rest = null;
     ctx.recipe.sections.forEach(function (s, i) {
+      if (s.on === false) return;
       var meta = sectionMeta(s.id, ctx.catalog);
       if (s.id === "for-you") { parts.push({ id: "for-you", title: "For You", paperName: "", blurb: forYouBlurb(), minutes: mins[i], items: [] }); return; }
       if (s.id === "everyone-else") { rest = { minutes: mins[i], size: s.size }; return; }
@@ -298,6 +299,7 @@
         if (!title) return;
         row.title = title;
       }
+      row.on = s.on !== false;
       seen[id] = 1;
       sections.push(row);
     });
@@ -314,7 +316,7 @@
       var sec = mapSection(p.section);
       if (!ids[sec] && !customIdOk(sec)) sec = "everyone-else";
       if (!sections.some(function (s) { return s.id === sec; })) sec = "everyone-else";
-      people.push({ handle: h, section: sec, pin: keepPin ? !!p.pin : true });
+      people.push({ handle: h, section: sec, pin: keepPin ? !!p.pin : true, on: p.on !== false });
     });
     return { format: "mediabot-pocket-recipe/1", minutes: minutes, updated: "", x: { connected: false, handle: "" }, sections: sections, people: people };
   }
@@ -325,9 +327,10 @@
       sections: recipe.sections.map(function (s) {
         var row = { id: s.id, size: s.size };
         if (s.title && customIdOk(s.id)) row.title = s.title;
+        row.on = s.on !== false;
         return row;
       }),
-      people: recipe.people.map(function (p) { return { handle: p.handle, section: p.section }; })
+      people: recipe.people.map(function (p) { return { handle: p.handle, section: p.section, on: p.on !== false }; })
     };
   }
 
@@ -341,8 +344,22 @@
   var content = root.POCKET_CONTENT;
   var recipe, ui, state, toastTimer, pollTimer, drag;
 
+  function sourcesOf(id) {
+    var t = starterById(id);
+    return ((t && t.sources) || []).map(function (s) { return { handle: s.handle, section: id, pin: true, on: true }; });
+  }
   function blankRecipe() {
-    return { format: "mediabot-pocket-recipe/1", minutes: 12, updated: "", x: { connected: false, handle: "" }, sections: [{ id: "for-you", size: 4 }, { id: "starter:elon-musk", size: 4, title: "Elon Musk" }, { id: "everyone-else", size: 4 }], people: [{ handle: "elonmusk", section: "starter:elon-musk", pin: true }] };
+    return {
+      format: "mediabot-pocket-recipe/1", minutes: 12, updated: "", x: { connected: false, handle: "" },
+      sections: [
+        { id: "for-you", size: 4, on: true },
+        { id: "starter:elon-musk", size: 4, title: "Elon Musk", on: true },
+        { id: "starter:standup", size: 4, title: "Stand-up Comedians", on: true },
+        { id: "starter:dad-jokes", size: 4, title: "Dad Jokes", on: true },
+        { id: "everyone-else", size: 4, on: true }
+      ],
+      people: [{ handle: "elonmusk", section: "starter:elon-musk", pin: true, on: true }].concat(sourcesOf("starter:standup")).concat(sourcesOf("starter:dad-jokes"))
+    };
   }
   function loadRecipe() {
     var o = null;
@@ -502,9 +519,14 @@
       return '<span style="width:' + (100 * s.minutes / total) + '%;background:' + color + '"></span>';
     }).join("");
   }
+  function switchHtml(attr, id, on, label) {
+    return '<button type="button" class="switch" data-toggle-' + attr + '="' + esc(id) + '" aria-pressed="' + (on ? "true" : "false") + '" aria-label="' + (on ? "Mute " : "Show ") + esc(label) + '"><i></i></button>';
+  }
   function chipHtml(p) {
     var name = displayName(p.handle);
-    return '<span class="chip"><button type="button" class="chip-name" data-person="' + esc(p.handle) + '"><span class="avatar ' + toneClass(p.handle) + '">' + esc(initials(name, p.handle)) + '</span>' + esc(name) + '</button>' +
+    var on = p.on !== false;
+    return '<span class="source-pill' + (on ? "" : " is-off") + '">' + switchHtml("source", p.handle, on, name) +
+      '<button type="button" class="chip-name" data-person="' + esc(p.handle) + '"><span class="avatar">' + esc(initials(name, p.handle)) + '</span>' + esc(name) + '</button>' +
       '<button type="button" class="chip-x" data-remove-person="' + esc(p.handle) + '" aria-label="Remove ' + esc(name) + '">×</button></span>';
   }
   function sectionCard(s, plan) {
@@ -528,13 +550,15 @@
     var grip = (s.id === "everyone-else" || s.id === "for-you") ? "" : '<button type="button" class="grip" data-drag="' + esc(s.id) + '" aria-label="Drag to reorder ' + esc(meta.title) + '"><svg width="16" height="22" viewBox="0 0 16 22" aria-hidden="true"><circle cx="5" cy="4" r="1.4" fill="currentColor"/><circle cx="11" cy="4" r="1.4" fill="currentColor"/><circle cx="5" cy="11" r="1.4" fill="currentColor"/><circle cx="11" cy="11" r="1.4" fill="currentColor"/><circle cx="5" cy="18" r="1.4" fill="currentColor"/><circle cx="11" cy="18" r="1.4" fill="currentColor"/></svg></button>';
     var blurb = s.id === "for-you" ? forYouBlurb() : usefulBlurb(meta);
     var suggests = s.id === "for-you" ? '<p class="empty">Fills in on the next build. No posts until then.</p>' : (people.length ? "" : suggestHtml(s.id));
-    return '<article class="card section" data-sec="' + esc(s.id) + '" style="--stripe:' + stripe + '"><header class="section-h">' + grip +
+    var topicOn = s.on !== false;
+    return '<article class="card section' + (topicOn ? "" : " is-off") + '" data-sec="' + esc(s.id) + '" style="--stripe:' + stripe + '"><header class="section-h">' + grip +
+      switchHtml("topic", s.id, topicOn, meta.title) +
       '<div class="section-id"><h2>' + esc(meta.title) + '</h2></div>' + tools + '</header>' +
       (blurb ? '<p class="blurb">' + esc(blurb) + "</p>" : "") +
       '<div class="size-row"><label class="size"><span class="vh">How much ' + esc(meta.title) + ' shows in the feed</span>' +
       '<input type="range" min="1" max="10" step="1" value="' + s.size + '" data-size="' + esc(s.id) + '" style="--pct:' + pct + '%" aria-label="How much ' + esc(meta.title) + ' shows in the feed" aria-valuetext="Share ' + s.size + ', ' + minutes + ' minutes, ' + n + ' in the feed"></label>' +
       '<p class="meta"><b data-min>' + minutes + ' min</b> · <b data-pieces>' + n + unit + '</b></p></div>' +
-      (chips ? '<div class="chips">' + chips + more + '</div>' : suggests) + '</article>';
+      (chips ? '<div class="source-row">' + chips + more + '</div>' : suggests) + '</article>';
   }
   function forYouBlurb(ed) {
     var iso = ed && ed.for_you_at;
@@ -562,9 +586,9 @@
       picks.push(h);
     });
     if (!picks.length) return '<p class="empty">No suggestions in this pool yet.</p>';
-    return '<div class="suggest">' + picks.map(function (h) {
+    return '<div class="source-row">' + picks.map(function (h) {
       var name = displayName(h);
-      return '<button type="button" class="sug" data-suggest="' + esc(h) + '" data-into="' + esc(sectionId) + '">+ ' + esc(name) + "</button>";
+      return '<button type="button" class="source-pill" data-suggest="' + esc(h) + '" data-into="' + esc(sectionId) + '"><span class="avatar">' + esc(initials(name, h)) + "</span>" + esc(name) + "</button>";
     }).join("") + "</div>";
   }
   function makingHtml() {
@@ -614,15 +638,16 @@
   }
   function suggestBlock() {
     var topics = (root.POCKET_STARTERS && root.POCKET_STARTERS.topics) || [];
+    var comedy = { "starter:standup": 1, "starter:one-liners": 1, "starter:memes": 1, "starter:sketch": 1, "starter:dad-jokes": 1, "starter:satire": 1 };
     var rows = topics.map(function (t) {
       var on = hasTopic(t.id);
       var sources = (t.sources || []).map(function (src) {
-        var added = !!findPerson(src.handle);
-        return '<button type="button" class="sug" data-add-source="' + esc(src.handle) + '" data-into="' + esc(t.id) + '" data-title="' + esc(t.title) + '">' +
-          (added ? "Added" : "+") + " " + esc(src.name || src.handle) + " · " + esc(t.title) + "</button>";
+        var name = src.name || src.handle;
+        return '<button type="button" class="source-pill" data-add-source="' + esc(src.handle) + '" data-into="' + esc(t.id) + '" data-title="' + esc(t.title) + '">' +
+          '<span class="avatar">' + esc(initials(name, src.handle)) + "</span>" + esc(name) + "</button>";
       }).join("");
-      return '<div class="starter"><button type="button" class="sug sug-topic" data-add-topic="' + esc(t.id) + '" data-title="' + esc(t.title) + '">' +
-        (on ? "Added" : "+") + " " + esc(t.title) + '</button><div class="suggest">' + sources + "</div></div>";
+      return '<div class="starter"' + (comedy[t.id] ? ' data-region="comedy"' : "") + '><button type="button" class="topic-add' + (on ? " on" : "") + '" data-add-topic="' + esc(t.id) + '" data-title="' + esc(t.title) + '">' +
+        esc(t.title) + '</button><div class="source-row">' + sources + "</div></div>";
     }).join("");
     var key = xaiKey();
     var keyBox = key
@@ -637,11 +662,12 @@
       asked = '<p class="ask-note">Suggestions to check. Handles can be wrong.</p>' + ui.askTopics.map(function (t) {
         var id = "custom:" + slugId(t.title);
         var handles = (t.handles || []).map(function (src) {
-          return '<button type="button" class="sug" data-add-source="' + esc(src.handle) + '" data-into="' + esc(id) + '" data-title="' + esc(t.title) + '">+ ' +
-            esc(src.name || src.handle) + " · " + esc(t.title) + "</button>";
+          var name = src.name || src.handle;
+          return '<button type="button" class="source-pill" data-add-source="' + esc(src.handle) + '" data-into="' + esc(id) + '" data-title="' + esc(t.title) + '">' +
+            '<span class="avatar">' + esc(initials(name, src.handle)) + "</span>" + esc(name) + "</button>";
         }).join("");
-        return '<div class="starter"><button type="button" class="sug sug-topic" data-add-topic="' + esc(id) + '" data-title="' + esc(t.title) + '">+ ' + esc(t.title) +
-          '</button><div class="suggest">' + handles + "</div></div>";
+        return '<div class="starter"><button type="button" class="topic-add" data-add-topic="' + esc(id) + '" data-title="' + esc(t.title) + '">' + esc(t.title) +
+          '</button><div class="source-row">' + handles + "</div></div>";
       }).join("");
     }
     return '<section class="suggest-block" data-region="suggestions"><h3>Suggestions</h3><p class="ask-note">One tap adds a topic. One tap adds a source into the topic named on the chip.</p>' +
@@ -649,6 +675,32 @@
       '<input id="ask-q" class="search" placeholder="A topic or a person" value="' + esc(ui.askQuery || "") + '" autocomplete="off">' +
       '<p><button type="button" class="btn btn-primary" data-action="ask-ai"' + (ui.askBusy ? " disabled" : "") + ">Ask AI</button></p>" +
       asked + "</section>";
+  }
+  function topicChoices() {
+    return recipe.sections.map(function (s) {
+      return '<option value="' + esc(s.id) + '" data-title="' + esc(sectionMeta(s.id, catalog).title) + '">' + esc(sectionMeta(s.id, catalog).title) + "</option>";
+    }).join("");
+  }
+  function newTopicForm() {
+    return '<section class="new-topic" data-region="new-topic"><h3>New topic</h3><p class="ask-note">Any name can be a topic. Any handle can be a source.</p>' +
+      '<input id="new-topic" class="search" placeholder="Name the topic" autocomplete="off">' +
+      '<p><button type="button" class="btn btn-primary" data-action="create-topic">Add topic</button></p>' +
+      '<label class="ask-note" for="new-handle">Add a source</label>' +
+      '<input id="new-handle" class="search" placeholder="@handle" autocomplete="off">' +
+      '<p class="ask-note" id="source-suggest">Suggested topic appears as you type a handle.</p>' +
+      '<select id="new-into" class="search">' + topicChoices() + '</select>' +
+      '<p><button type="button" class="btn btn-ghost" data-action="create-source">Add source</button></p></section>';
+  }
+  function topicForHandle(handle) {
+    handle = String(handle || "").replace(/^@/, "").toLowerCase();
+    var topics = (root.POCKET_STARTERS && root.POCKET_STARTERS.topics) || [];
+    for (var i = 0; i < topics.length; i++) {
+      var srcs = topics[i].sources || [];
+      for (var j = 0; j < srcs.length; j++) if (String(srcs[j].handle).toLowerCase() === handle) return { id: topics[i].id, title: topics[i].title };
+    }
+    if (!handleOk(handle)) return { id: "everyone-else", title: "Everyone else" };
+    var c = classify(handle, { allowAdd: false }, liveCtx());
+    return { id: c.id, title: sectionMeta(c.id, catalog).title };
   }
   function slugId(title) {
     var s = String(title || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 32);
@@ -659,8 +711,8 @@
     var tools = '<p class="row-actions"><button type="button" class="btn btn-ghost" data-action="add-section">Add a topic</button><button type="button" class="btn btn-ghost" data-action="add-people">Add people</button></p>' +
       '<p class="row-actions"><button type="button" class="btn btn-quiet" data-action="export">Export recipe</button><button type="button" class="btn btn-quiet" data-action="import-recipe">Import recipe</button></p>' +
       '<p class="lede">The recipe file is topics, sizes, and handles. It is not your follow list, and it is not your xAI key.</p>';
-    return sheetFrame("Edit", suggestBlock() + '<p class="lede">For You stays first. Everyone else stays at the end. Each slider is how much of that topic shows in the feed.</p>' +
-      themePicker() + lengthCard(plan) + tools + sections + connectBlock());
+    return sheetFrame("Edit", newTopicForm() + '<p class="lede">For You stays first. Everyone else stays at the end. Each slider is how much of that topic shows in the feed. A switch mutes a topic or a person without deleting them.</p>' +
+      sections + suggestBlock() + themePicker() + lengthCard(plan) + tools + connectBlock());
   }
   function themePicker() {
     return '<div class="theme-pick" role="radiogroup" aria-label="Theme">' + THEMES.map(function (id) {
@@ -682,6 +734,7 @@
   function tabIds() {
     var top = [], mid = [], tail = [];
     recipe.sections.forEach(function (s) {
+      if (s.on === false) return;
       if (s.id === "for-you") top.push(s.id);
       else if (s.id === "everyone-else") tail.push(s.id);
       else mid.push(s.id);
@@ -1231,9 +1284,23 @@
   }
   function onClick(e) {
     if (suppressClick) { suppressClick = false; return; }
-    var t = e.target.closest("[data-action], [data-add-section], [data-add], [data-suggest], [data-add-topic], [data-add-source], [data-remove-section], [data-remove-person], [data-up], [data-down], [data-person], [data-filter], [data-topic], [data-theme-set]");
+    var t = e.target.closest("[data-action], [data-add-section], [data-add], [data-suggest], [data-add-topic], [data-add-source], [data-toggle-topic], [data-toggle-source], [data-remove-section], [data-remove-person], [data-up], [data-down], [data-person], [data-filter], [data-topic], [data-theme-set]");
     if (!t) return;
     var action = t.getAttribute("data-action");
+    if (t.hasAttribute("data-toggle-topic")) {
+      var tid = t.getAttribute("data-toggle-topic");
+      recipe.sections.forEach(function (s) { if (s.id === tid) s.on = s.on === false; });
+      saveRecipe();
+      render();
+      return;
+    }
+    if (t.hasAttribute("data-toggle-source")) {
+      var sh = t.getAttribute("data-toggle-source").toLowerCase();
+      recipe.people.forEach(function (p) { if (p.handle.toLowerCase() === sh) p.on = p.on === false; });
+      saveRecipe();
+      render();
+      return;
+    }
     if (t.hasAttribute("data-add-topic")) { addTopicOnly(t.getAttribute("data-add-topic"), t.getAttribute("data-title")); return; }
     if (t.hasAttribute("data-add-source")) { addSourceTo(t.getAttribute("data-add-source"), t.getAttribute("data-into"), t.getAttribute("data-title")); return; }
     if (t.hasAttribute("data-add-section")) { addSection(t.getAttribute("data-add-section")); return; }
@@ -1297,6 +1364,28 @@
       return;
     }
     if (action === "ask-ai") { askAi(); return; }
+    if (action === "create-topic") {
+      var nameEl = document.getElementById("new-topic");
+      var name = cleanTitle(nameEl && nameEl.value);
+      if (!name) { toast("Name the topic first."); return; }
+      var nid = "custom:" + slugId(name);
+      var n = 2;
+      while (hasTopic(nid)) { nid = "custom:" + slugId(name).slice(0, 28) + "-" + n; n++; }
+      addTopicOnly(nid, name);
+      return;
+    }
+    if (action === "create-source") {
+      var handleEl = document.getElementById("new-handle");
+      var handle = String(handleEl && handleEl.value || "").replace(/^@/, "").trim();
+      if (!handleOk(handle)) { toast("That handle doesn't look right."); return; }
+      var sel = document.getElementById("new-into");
+      var into = sel && sel.value;
+      var opt = sel && sel.selectedOptions && sel.selectedOptions[0];
+      var title = opt ? (opt.getAttribute("data-title") || opt.textContent) : "";
+      if (!into) { var guess = topicForHandle(handle); into = guess.id; title = guess.title; }
+      addSourceTo(handle, into, title);
+      return;
+    }
     if (action === "show-mix") { ui.reading = "preview"; render({ top: true }); return; }
     if (action === "disconnect") { recipe.x.connected = false; saveRecipe(); render(); toast("Disconnected. The follows list is still on this phone."); return; }
     if (action === "forget") {
@@ -1398,6 +1487,25 @@
     document.addEventListener("pointerup", onPointerUp);
     document.addEventListener("input", function (e) {
       if (e.target.id === "q") { ui.query = e.target.value; applyPeopleFilter(); return; }
+      if (e.target.id === "new-handle") {
+        var sug = topicForHandle(e.target.value);
+        var note = document.getElementById("source-suggest");
+        if (note) note.textContent = handleOk(String(e.target.value || "").replace(/^@/, "")) ? "Suggested topic: " + sug.title : "Suggested topic appears as you type a handle.";
+        var sel = document.getElementById("new-into");
+        if (sel && sug.id) {
+          var found = false, i;
+          for (i = 0; i < sel.options.length; i++) if (sel.options[i].value === sug.id) { sel.selectedIndex = i; found = true; }
+          if (!found) {
+            var opt = document.createElement("option");
+            opt.value = sug.id;
+            opt.setAttribute("data-title", sug.title);
+            opt.textContent = "Adds " + sug.title;
+            sel.insertBefore(opt, sel.firstChild);
+            sel.selectedIndex = 0;
+          }
+        }
+        return;
+      }
       if (e.target.id === "length") { recipe.minutes = clamp(e.target.value, 5, 30); paintPlan(); return; }
       if (e.target.getAttribute("data-size")) {
         recipe.sections.forEach(function (s) { if (s.id === e.target.getAttribute("data-size")) s.size = clamp(e.target.value, 1, 10); });
