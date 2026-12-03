@@ -2,7 +2,7 @@
 
 PocketMedia is the phone feed at `/pocket/` (`site/pocket/`). The name is one word. The page is static. It does not call the X API, and it never will. There is no paid X API in this project. Who Chris follows stays in this browser. The build stores public posts only.
 
-The default view is one scrolling feed. All is selected. Cards from For You, each topic, and Everyone else are interleaved, and every card carries a small topic chip. A row of tabs sits under the name: All, then For You, then each topic, then Everyone else. Tapping a tab shows only that topic. Long posts are shown in full.
+The default view is one scrolling feed. All is selected. Cards from For You, each topic, and Everyone else are interleaved. A row of tabs sits under the name: All, then For You, then each topic, then Everyone else. Tapping a tab shows only that topic. The cards themselves do not repeat the topic. Long posts are shown in full.
 
 Edit opens the mix: add or remove a topic, add people (they file themselves into one topic), the overall length, and a slider per topic. A bigger slider gives that topic more of the feed. For You stays first and cannot be removed. Everyone else stays at the end and cannot be removed. Make one now stays on the feed.
 
@@ -151,17 +151,16 @@ The edition uses the same item fields the feed already renders (`id`, `type`, `t
 
 ## Themes and the mark
 
-`data-theme` on the page root picks a whole palette: paper, card, ink, muted text, accent, accent-soft, and eight topic-chip pairs. Editorial is the default. The header button cycles the four. Edit has the named set. The choice is saved in `mediabot.pocket.ui.v1`. Text and button labels clear WCAG AA. Red is only the remove control. Sky blue is not an accent.
+The header button switches day and night. Night is Midnight. Day is Cream, the same electric violet on warm paper, deepened so text and buttons clear WCAG AA on that paper. With no saved choice, the page follows the system: light is Cream, anything else is Midnight. Edit still lists the other themes. A saved choice lives in `mediabot.pocket.ui.v1`. Red is only the remove control. Sky blue is not an accent.
 
 | Theme | Feel | Paper | Card | Ink | Accent |
 | ----- | ---- | ----- | ---- | --- | ------ |
+| Midnight | Ink field, electric violet | `#0C0E14` | `#151924` | `#F5F7FB` | `#624CF2` button, `#C4B6FF` mark and links |
+| Cream | Daytime paper, same violet | `#F6F1E6` | `#FFFCF7` | `#1C1730` | `#5A46E0` |
 | Editorial | Warm magazine, deep emerald | `#F4EFE6` | `#FFFCF6` | `#1A1714` | `#0C6B52` |
-| Midnight | Ink field, electric violet | `#0C0E14` | `#151924` | `#F5F7FB` | `#624CF2` button, `#C4B6FF` text |
 | Gradient | Light field, violet into teal | `#F7F5F2` | `#FFFFFF` | `#16141C` | `#6D28D9` to `#0F766E` |
 | Contrast | Black field, tangerine | `#000000` | `#141414` | `#FFFFFF` | `#FF8C32` with near-black type |
 
-Topic chips use their own pair from that theme, so a mixed feed stays scannable. For You is always chip 0. Everyone else is always chip 7.
-
-The mark in the header is a spiral drawn inside a rounded pocket, so the frame keeps it from reading as a numeral. Two other hand-drawn marks sit beside it for a later pick: a balanced two-arm swirl, and two droplets meeting. No image files. The favicon is the pocket spiral in editorial emerald.
+The mark in the header and the favicon is the two-arm swirl: two equal strokes, one rotated 180 degrees from the other, in the electric violet. The other drawn marks, a spiral inside a rounded pocket and two droplets, stay in the options and are not the live mark. No image files.
 
 Type is Inter for the controls and Newsreader for the posts, both already in `site/assets/fonts/`. Spacing is an 8px scale.

@@ -333,8 +333,8 @@
   function loadUi() {
     var o = {};
     try { o = JSON.parse(localStorage.getItem(UI_KEY) || "{}") || {}; } catch (e) {}
-    var themes = { editorial: 1, ink: 1, gradient: 1, contrast: 1 };
-    return { theme: themes[o.theme] ? o.theme : "editorial", onboard: 4, waiting: o.waiting || null, sheet: "", query: "", filter: "all", reading: "preview", topic: typeof o.topic === "string" ? o.topic : "all", returnTo: "" };
+    var themes = { editorial: 1, ink: 1, cream: 1, gradient: 1, contrast: 1 };
+    return { theme: themes[o.theme] ? o.theme : "", onboard: 4, waiting: o.waiting || null, sheet: "", query: "", filter: "all", reading: "preview", topic: typeof o.topic === "string" ? o.topic : "all", returnTo: "" };
   }
   function saveUi() {
     try { localStorage.setItem(UI_KEY, JSON.stringify({ theme: ui.theme, onboard: 4, waiting: ui.waiting, topic: ui.topic || "all" })); } catch (e) {}
@@ -392,34 +392,41 @@
   function freshLine() { return phrase("Updated", sourceBuilt()); }
   function madeLine() { return phrase("Last made:", madeAt()); }
 
-  var THEMES = ["editorial", "ink", "gradient", "contrast"];
-  var THEME_LABEL = { editorial: "Editorial", ink: "Midnight", gradient: "Gradient", contrast: "Contrast" };
-  var THEME_BAR = { editorial: "#F4EFE6", ink: "#0C0E14", gradient: "#F7F5F2", contrast: "#000000" };
+  var THEMES = ["ink", "cream", "editorial", "gradient", "contrast"];
+  var THEME_LABEL = { ink: "Midnight", cream: "Cream", editorial: "Editorial", gradient: "Gradient", contrast: "Contrast" };
+  var THEME_BAR = { ink: "#0C0E14", cream: "#F6F1E6", editorial: "#F4EFE6", gradient: "#F7F5F2", contrast: "#000000" };
   function mark() {
     var grad = ui && ui.theme === "gradient";
     var stroke = grad ? "url(#pocket-grad)" : "currentColor";
     var defs = grad ? '<defs><linearGradient id="pocket-grad" x1="4" y1="4" x2="28" y2="28" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6D28D9"/><stop offset="1" stop-color="#0F766E"/></linearGradient></defs>' : "";
     return '<svg class="mark" viewBox="0 0 32 32" aria-hidden="true">' + defs +
-      '<g fill="none" stroke="' + stroke + '" stroke-width="2" stroke-linecap="round">' +
-      '<rect x="2.8" y="2.8" width="26.4" height="26.4" rx="9"/>' +
-      '<path d="M16 17.2c1.6-.2 2.6-1.8 2-3.2-1-1.8-3.4-1.6-4.2.2-1 2.2.4 4.6 2.8 5.2 3 .8 6-1.2 6.6-4.2.8-3.6-1.6-7.2-5.4-8-4.4-.8-8.6 2-9.2 6.4"/>' +
+      '<g fill="none" stroke="' + stroke + '" stroke-width="2.35" stroke-linecap="round">' +
+      '<path d="M24.6 8.2c4.2 5.2 2.4 12.4-3.4 15.4-4.4 2.2-9-.2-9.8-4.6-.6-3.4 2.2-6.2 5.4-5.4"/>' +
+      '<path d="M7.4 23.8C3.2 18.6 5 11.4 10.8 8.4 15.2 6.2 19.8 8.6 20.6 13 21.2 16.4 18.4 19.2 15.2 18.4"/>' +
       "</g></svg>";
   }
   function themeIcon() {
-    return '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 4.5a7.5 7.5 0 0 1 0 15z" fill="currentColor"/></svg>';
+    var night = currentTheme() === "ink";
+    return night
+      ? '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19" stroke="currentColor" stroke-width="2" fill="none"/></svg>'
+      : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 14.5A6.5 6.5 0 0 1 9.5 4 7 7 0 1 0 16 14.5z" fill="none" stroke="currentColor" stroke-width="2"/></svg>';
   }
-  function currentTheme() { return THEMES.indexOf(ui.theme) >= 0 ? ui.theme : "editorial"; }
+  function systemTheme() {
+    try { if (matchMedia("(prefers-color-scheme: light)").matches) return "cream"; } catch (e) {}
+    return "ink";
+  }
+  function currentTheme() { return THEMES.indexOf(ui.theme) >= 0 ? ui.theme : systemTheme(); }
   function applyTheme() {
-    ui.theme = currentTheme();
-    document.documentElement.setAttribute("data-theme", ui.theme);
+    var theme = currentTheme();
+    document.documentElement.setAttribute("data-theme", theme);
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", THEME_BAR[ui.theme]);
+    if (meta) meta.setAttribute("content", THEME_BAR[theme] || "#0C0E14");
   }
   function mast(extra) {
     return '<header class="mast"><div class="topbar"><a class="brand" href="./">' + mark() +
       '<span class="word">PocketMedia</span></a>' +
       (extra || "") +
-      '<button type="button" class="iconbtn" data-action="theme" aria-label="Theme, ' + THEME_LABEL[currentTheme()] + '. Show the next theme.">' + themeIcon() + '</button></div></header>';
+      '<button type="button" class="iconbtn" data-action="theme" aria-label="' + (currentTheme() === "ink" ? "Day mode" : "Night mode") + '">' + themeIcon() + '</button></div></header>';
   }
   function followBits() {
     var n = followList().length;
@@ -603,19 +610,18 @@
     return out;
   }
   function postCard(row, plan) {
-    var chip = '<button type="button" class="topic-chip ' + toneClass(row.topicId) + '" data-topic="' + esc(row.topicId) + '">' + esc(row.topicTitle || sectionMeta(row.topicId, catalog).title) + "</button>";
     if (row.placeholder) {
-      return '<article class="post" data-region="for-you-placeholder"><header class="post-top"><span class="avatar tone-0" aria-hidden="true">FY</span><div class="post-who"><strong>For You</strong><span class="byline">From people you follow</span></div>' + chip + "</header>" +
+      return '<article class="post" data-region="for-you-placeholder"><header class="post-top"><span class="avatar" aria-hidden="true">FY</span><div class="post-who"><strong>For You</strong><span class="byline">From people you follow</span></div></header>' +
         '<p class="post-label">' + esc(forYouBlurb(plan)) + '</p><p class="empty">Fills in on the next build. No posts until then.</p></article>';
     }
     var it = row.item;
     var name = it.author || (it.handle ? "@" + it.handle : sectionMeta(row.topicId, catalog).title);
-    var bits = ['<header class="post-top"><span class="avatar ' + toneClass(row.topicId) + '" aria-hidden="true">' + esc(initials(it.author, it.handle || row.topicTitle)) + '</span><div class="post-who"><strong>' + esc(name) + "</strong>"];
+    var bits = ['<header class="post-top"><span class="avatar" aria-hidden="true">' + esc(initials(it.author, it.handle || row.topicTitle)) + '</span><div class="post-who"><strong>' + esc(name) + "</strong>"];
     var meta = [];
     if (it.handle) meta.push("@" + it.handle);
     var sd = shortDate(it.date);
     if (sd) meta.push(sd);
-    bits.push('<span class="byline">' + esc(meta.join(" · ")) + "</span></div>" + chip + "</header>");
+    bits.push('<span class="byline">' + esc(meta.join(" · ")) + "</span></div></header>");
     if (it.title && it.type !== "post") bits.push("<h3>" + esc(it.title) + "</h3>");
     var src = mediaSrc(it);
     if (src) bits.push('<figure><img src="' + esc(src) + '" alt="' + esc(it.imageAlt || "") + '">' + (it.credit ? "<figcaption>" + esc(it.credit) + "</figcaption>" : "") + "</figure>");
@@ -655,7 +661,7 @@
       '<span class="word">PocketMedia</span></a><div class="mast-actions">' +
       '<button type="button" class="btn btn-quiet" data-action="make-now">Make one now</button>' +
       '<button type="button" class="btn btn-ghost" data-action="edit">Edit</button>' +
-      '<button type="button" class="iconbtn" data-action="theme" aria-label="Theme, ' + THEME_LABEL[currentTheme()] + '. Show the next theme.">' + themeIcon() + "</button></div></div>" +
+      '<button type="button" class="iconbtn" data-action="theme" aria-label="' + (currentTheme() === "ink" ? "Day mode" : "Night mode") + '">' + themeIcon() + "</button></div></div>" +
       tabsHtml() + '</header>' + makingHtml() +
       '<p class="fresh" data-fresh>' + esc(freshLine()) + "</p>" + made + caption +
       '<div class="stream" data-region="stream">' + cards + empty + "</div></div>";
@@ -1085,8 +1091,7 @@
       return;
     }
     if (action === "theme") {
-      var ti = THEMES.indexOf(currentTheme());
-      ui.theme = THEMES[(ti + 1) % THEMES.length];
+      ui.theme = currentTheme() === "ink" ? "cream" : "ink";
       saveUi();
       applyTheme();
       render();
@@ -1194,6 +1199,11 @@
     ui = loadUi();
     state = { latest: null, madeEdition: null, plan: null };
     applyTheme();
+    try {
+      matchMedia("(prefers-color-scheme: light)").addEventListener("change", function () {
+        if (!ui.theme) { applyTheme(); render(); }
+      });
+    } catch (e) {}
     document.addEventListener("click", onClick);
     document.addEventListener("pointerdown", onPointerDown);
     document.addEventListener("pointermove", onPointerMove);
