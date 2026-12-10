@@ -1,0 +1,420 @@
+{
+ "schema": 1,
+ "paper": "field-notes",
+ "date": "2026-12-10",
+ "coverage": "Covering roughly Nov 26–Dec 10, 2026, from his X feed and the accounts this paper follows. Compiled Thursday morning, ET.",
+ "sections": [
+  {
+   "id": "feed",
+   "items": [
+    {
+     "type": "post",
+     "id": "slow-2130693204114891013",
+     "author": "Joe Hudson",
+     "handle": "FU_joehudson",
+     "text": "I notice most people are terrified of disappointing others. Which results in people-pleasing (and disappointing yourself).\n\nI often like to say: \"Don't take my disappointment away from me.\"\n\nDisappointment is an amazing emotion. It crystallizes, clarifies, and shows you what isn't working. It can be a beautiful experience when you do not resist it.\n\nIf you can, notice all the ways you are grateful for the disappointments of your life.\n\nWhat would make you want to take this away from someone else?",
+     "url": "https://x.com/FU_joehudson/status/2130693204114891013",
+     "date": "2026-12-09T15:57:00Z",
+     "group": "feed"
+    },
+    {
+     "type": "post",
+     "id": "slow-2130563561239826925",
+     "author": "Naval",
+     "handle": "naval",
+     "text": "Life tests you constantly, and you can’t cram for the exam.",
+     "url": "https://x.com/naval/status/2130563561239826925",
+     "date": "2026-12-09T07:21:51Z",
+     "group": "feed"
+    },
+    {
+     "type": "post",
+     "id": "slow-2130273435221717417",
+     "author": "Simon Sarris",
+     "handle": "simonsarris",
+     "text": "Imagine taming fire 400,000 years ago and random animals start going \"...truce?\"",
+     "url": "https://x.com/simonsarris/status/2130273435221717417",
+     "date": "2026-12-08T12:09:00Z",
+     "group": "feed",
+     "image": {
+      "file": "images/slow-2130273435221717417.jpg",
+      "credit": "Photo: @simonsarris",
+      "alt": "Photo from @simonsarris’s post",
+      "w": 960,
+      "h": 1200,
+      "kind": "photo",
+      "auto": true,
+      "print_file": "images/slow-2130273435221717417-print.jpg"
+     }
+    },
+    {
+     "type": "post",
+     "id": "slow-2130633583685407180",
+     "author": "Desiring God",
+     "handle": "desiringGod",
+     "text": "What if the thing you’re most afraid to do is the very thing God wants to use to set you free?\n\nFor years, John Piper couldn’t speak in front of people without being overwhelmed by fear. Then, at age twenty, he said yes to a terrifying opportunity to pray in front of five hundred students.\n\nThat risk changed everything.\n\nSometimes, freedom comes through a risk.\n\nGod often uses risk-taking to set people free from long-standing fruitlessness.\n\nMessage: “Take a Risk for Life and Fruitfulness”",
+     "url": "https://x.com/desiringGod/status/2130633583685407180",
+     "date": "2026-12-09T12:00:06Z",
+     "group": "feed"
+    },
+    {
+     "type": "post",
+     "id": "slow-2130839124034928684",
+     "author": "Charlie D. Becker",
+     "handle": "charliedbecker",
+     "text": "When people order books from us online, we have to pull them off the shelf and fulfill them ourselves. We call this “pulling orders,” and this is a new series where I highlight the books I come across when I pull orders.",
+     "url": "https://x.com/charliedbecker/status/2130839124034928684",
+     "date": "2026-12-10T01:36:50Z",
+     "group": "feed"
+    },
+    {
+     "type": "post",
+     "id": "slow-2129205398175432977",
+     "author": "Chris Williamson",
+     "handle": "ChrisWillx",
+     "text": "Really, you can’t enjoy any of this if you don’t have peace.\n\n“Your daily goal should be ‘how relaxed can I be while doing everything that needs to be done?’\n\nQuality of life will improve 10x.” - @NoahRyanCo",
+     "url": "https://x.com/ChrisWillx/status/2129205398175432977",
+     "date": "2026-12-05T13:25:00Z",
+     "group": "feed"
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "items": [
+    {
+     "type": "post",
+     "id": "slow-2128129672198148103",
+     "author": "Dr. Rhonda Patrick",
+     "handle": "foundmyfitness",
+     "text": "One minute of vigorous activity is associated with mortality benefits comparable to roughly 4 minutes of moderate activity or 53 minutes of light activity.\n\nFor cardiovascular mortality, the differences are even larger - about 8 minutes of moderate activity or 73 minutes of light activity for every vigorous minute.\n\nThe best exercise is still something you’ll do consistently. Some movement is always better than none.\n\nBut intensity deserves attention. Running, cycling, swimming, playing tennis... find something you enjoy that gets you breathing hard. Those vigorous minutes may be doing more for your health than you realize.\n\nFrom my recent appearance on Star Talk radio with @neiltyson!",
+     "url": "https://x.com/foundmyfitness/status/2128129672198148103",
+     "date": "2026-12-02T14:10:27Z",
+     "group": "science"
+    },
+    {
+     "type": "post",
+     "id": "slow-2128471216369303813",
+     "author": "Neil deGrasse Tyson",
+     "handle": "neiltyson",
+     "text": "Just an FYI:\n\nToday, Dec 3, 2026, @NASA's Europa Clipper, launched in 2024 en route to Jupiter’s icy moon Europa in search for Life, returns within 2,000 mi (3,200 km) of Earth’s surface for a 2nd gravity assist, endowing it with enough kinetic energy to reach Jupiter by 2030.",
+     "url": "https://x.com/neiltyson/status/2128471216369303813",
+     "date": "2026-12-03T12:47:37Z",
+     "group": "science",
+     "image": {
+      "file": "images/slow-2128471216369303813.jpg",
+      "credit": "Photo: @neiltyson",
+      "alt": "Photo from @neiltyson’s post",
+      "w": 960,
+      "h": 845,
+      "kind": "photo",
+      "auto": true,
+      "print_file": "images/slow-2128471216369303813-print.jpg"
+     }
+    },
+    {
+     "type": "post",
+     "id": "slow-2130973925555237046",
+     "author": "European Space Agency",
+     "handle": "esa",
+     "text": "Two spacecraft, one planet, one big moment 🛰️🛰️🌑\n\nLast night, our MPO and @JAXA_en's Mio [@ISAS_JAXA_EN] successfully parted ways after eight years side by side.\n\n@BepiColombo is now the first mission to orbit Mercury with two spacecraft at the same time.",
+     "url": "https://x.com/esa/status/2130973925555237046",
+     "date": "2026-12-10T10:32:30Z",
+     "group": "science"
+    },
+    {
+     "type": "post",
+     "id": "slow-2130958203298914596",
+     "author": "Smithsonian Magazine",
+     "handle": "SmithsonianMag",
+     "text": "Astronomers searching for exoplanets—worlds beyond our solar system—accidentally uncovered something much stranger. The team stumbled upon an odd triple-star system located merely 28 light-years from Earth.",
+     "url": "https://x.com/SmithsonianMag/status/2130958203298914596",
+     "date": "2026-12-10T09:30:01Z",
+     "group": "science"
+    }
+   ]
+  },
+  {
+   "id": "ideas",
+   "items": [
+    {
+     "type": "post",
+     "id": "slow-2130633055375102395",
+     "author": "Shane Parrish",
+     "handle": "shaneparrish",
+     "text": "Thirty days into working at Apple, Ron Johnson told Steve Jobs how many notes he'd taken at Apple's secret Top 100 meeting.\n\nHe went to the restroom, came back, and his notebook was gone...\n\n“Steve Jobs had an annual meeting called the 'Top 100,' where he’d bring the hundred people he wanted. If the company were going under, the people he’d put in a boat with him and take him to the next company. And the ones he trusted.\"\n\n“I was sitting in there and he kicked off the meeting for about three hours, giving his update on where the company’s going for the next period of time. And I’m back there writing notes and all these things I’ve never heard of.\"\n\n“At break, I see Steve and he goes, 'How’s it going?'\nI said, 'I’m just drinking from a firehose. I can’t tell you how many notes I’ve taken.'”\n\n“And he looked at me puzzled and walked away. And I said, “Oh, okay.” I went to the restroom. I go back to my chair and my notebook’s gone.”\n\n“And Steve gets up to start the next portion of the meeting. He said, 'Just FYI, I should have done this before a housekeeping note. You are the hundred smartest people at Apple. If you have to take notes, you shouldn’t be here.'”\n\n“...  it taught me about Steve, but it taught me about the importance of secrecy. I think his biggest fear is that people would write things down and have a record because everything to him, confidentiality was so important.”",
+     "url": "https://x.com/shaneparrish/status/2130633055375102395",
+     "date": "2026-12-09T11:58:00Z",
+     "group": "ideas"
+    },
+    {
+     "type": "post",
+     "id": "slow-2130663811258720278",
+     "author": "Robert Greene",
+     "handle": "RobertGreene",
+     "text": "If you are observing someone you naturally dislike, or who reminds you of someone unpleasant in your past, you will tend to see almost any cue as unfriendly or hostile.\n\nYou will do the opposite for people you like. In these exercises you must strive to subtract your personal preferences and prejudices about people.",
+     "url": "https://x.com/RobertGreene/status/2130663811258720278",
+     "date": "2026-12-09T14:00:13Z",
+     "group": "ideas"
+    },
+    {
+     "type": "post",
+     "id": "slow-2130409692954505633",
+     "author": "Adam Eric Robbert",
+     "handle": "AE_Robbert",
+     "text": "“In intuition, the artist can follow the rhythms of natural form. Since these rhythms are iterative, repetition is an important theme in Ravaisson’s reflections on nature and art. Repetition creates identity; however, identity in nature (and in good art) is never strictly identical. What repeats itself is not a specific form, but rather an inclination or desire. Thus, forms are constantly changing and metamorphic, even as their desire—toward the good, or God—is the same.”\n\n— Simone Kotva, Victor Emma-Adamah, and Clare Carlisle",
+     "url": "https://x.com/AE_Robbert/status/2130409692954505633",
+     "date": "2026-12-08T21:10:26Z",
+     "group": "ideas"
+    },
+    {
+     "type": "post",
+     "id": "slow-2130904604745314647",
+     "author": "Charlie D. Becker",
+     "handle": "charliedbecker",
+     "text": "Books I’m trying to finish in the next ~3 weeks! I have a bad habit of reading like half a dozen books at a time.",
+     "url": "https://x.com/charliedbecker/status/2130904604745314647",
+     "date": "2026-12-10T05:57:02Z",
+     "group": "ideas",
+     "image": {
+      "file": "images/slow-2130904604745314647.jpg",
+      "credit": "Photo: @charliedbecker",
+      "alt": "Photo from @charliedbecker’s post",
+      "w": 960,
+      "h": 720,
+      "kind": "photo",
+      "auto": true,
+      "print_file": "images/slow-2130904604745314647-print.jpg"
+     }
+    },
+    {
+     "type": "post",
+     "id": "slow-2130663783878275213",
+     "author": "Ryan Holiday",
+     "handle": "RyanHoliday",
+     "text": "What do we want more of in life?\n\nMore presence\nMore clarity\nMore insight\nMore truth\nMore stillness",
+     "url": "https://x.com/RyanHoliday/status/2130663783878275213",
+     "date": "2026-12-09T14:00:06Z",
+     "group": "ideas"
+    }
+   ]
+  },
+  {
+   "id": "faith",
+   "items": [
+    {
+     "type": "passage",
+     "id": "fn-bible-1-thessalonians-5-16-18",
+     "text": "Rejoice evermore. Pray without ceasing. In every thing give thanks: for this is the will of God in Christ Jesus concerning you.",
+     "author": "The Bible",
+     "work": "1 Thessalonians 5:16–18",
+     "translation": "KJV",
+     "kind": "scripture",
+     "group": "faith"
+    },
+    {
+     "type": "passage",
+     "id": "fn-bible-rom-5-3",
+     "text": "And not only so, but we glory in tribulations also: knowing that tribulation worketh patience; And patience, experience; and experience, hope: And hope maketh not ashamed; because the love of God is shed abroad in our hearts by the Holy Ghost which is given unto us.",
+     "author": "The Bible",
+     "work": "Romans 5:3–5",
+     "translation": "KJV",
+     "kind": "scripture",
+     "group": "faith"
+    },
+    {
+     "type": "post",
+     "id": "slow-2130681176360702060",
+     "author": "Timothy Keller (1950-2023)",
+     "handle": "timkellernyc",
+     "text": "This great article by Philip Gorski- \"Where Do Morals Come From\"- shows that secular theories cannot account for ethical life. I.e.- no one really believes their moral values are socially constructed or produced by evolution--even if they claim it.\n\nGorski sums up the article: We cannot escape ethical life (feeling unavoidable that some things are wrong regardless of people's socially constructed or evolved feelings)--but within the 2-3 secular frameworks offered to us for understanding ethics, we cant find peace either.",
+     "url": "https://x.com/timkellernyc/status/2130681176360702060",
+     "date": "2026-12-09T15:09:13Z",
+     "group": "faith"
+    },
+    {
+     "type": "post",
+     "id": "slow-2130648737605173472",
+     "author": "Chuck Swindoll",
+     "handle": "chuckswindoll",
+     "text": "Waiting is not wasted time. It's where prayer grows up.\n\nAnybody can pray for thirty seconds. Praying through a long December, a long year, a long decade of asking for the same person by name, that's a different kind of faith. Israel waited four hundred years between the last prophet and the first Christmas, and God was never once late.\n\nWho are you still praying for by name?",
+     "url": "https://x.com/chuckswindoll/status/2130648737605173472",
+     "date": "2026-12-09T13:00:19Z",
+     "group": "faith",
+     "image": {
+      "file": "images/slow-2130648737605173472.jpg",
+      "credit": "Photo: @chuckswindoll",
+      "alt": "Photo from @chuckswindoll’s post",
+      "w": 960,
+      "h": 1200,
+      "kind": "photo",
+      "auto": true
+     }
+    },
+    {
+     "type": "post",
+     "id": "slow-2130709128167162165",
+     "author": "Desiring God",
+     "handle": "desiringGod",
+     "text": "“‘The Lord is my portion,’ says my soul, ‘therefore I will hope in him.’” —Lamentations 3:24",
+     "url": "https://x.com/desiringGod/status/2130709128167162165",
+     "date": "2026-12-09T17:00:17Z",
+     "group": "faith"
+    },
+    {
+     "type": "post",
+     "id": "slow-2128926909811634298",
+     "author": "The Gospel Coalition",
+     "handle": "TGC",
+     "text": "Everyone agrees that the center of the Christian faith is the person of Jesus—who is known through the text of the Gospels. Few questions then are more important than whether these Gospels can be trusted.\n\nCraig Keener has written a new book that should be read widely that shows how trustworthy the gospels are.",
+     "url": "https://x.com/TGC/status/2128926909811634298",
+     "date": "2026-12-04T18:58:23Z",
+     "group": "faith"
+    },
+    {
+     "type": "post",
+     "id": "slow-2130660404711866688",
+     "author": "Ligonier Ministries",
+     "handle": "Ligonier",
+     "text": "“To despise doctrine is to despise the Word of God.” —@RCSproul\n\nFrom ‘Five Things Every Christian Needs to Grow’",
+     "url": "https://x.com/Ligonier/status/2130660404711866688",
+     "date": "2026-12-09T13:46:40Z",
+     "group": "faith",
+     "image": {
+      "file": "images/slow-2130660404711866688.jpg",
+      "credit": "Photo: @Ligonier",
+      "alt": "Photo from @Ligonier’s post",
+      "w": 960,
+      "h": 1200,
+      "kind": "photo",
+      "auto": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "items": [
+    {
+     "type": "post",
+     "id": "slow-2130815836965241094",
+     "author": "David Senra",
+     "handle": "davidsenra",
+     "text": "“The human brain was not meant to take in 10,000 opinions every day about every possible subject.”\n\nAlex Spiro says the same thing applies when you tell a story:\n\n“I watch people give opening statements and they'll tell a story and they'll be 14 proper names. I can't even keep track of 14 names of people I know.”\n\n“What are the fewest amount of characters that you can introduce into the story?\"\n\n\"What are ways to give the person listening devices so that they remember them? For example, it's Samantha, the candlestick maker.”\n\n“And once there's that spirit to the story, then people want to dig in, then people want to focus and they want to understand the details.”",
+     "url": "https://x.com/davidsenra/status/2130815836965241094",
+     "date": "2026-12-10T00:04:18Z",
+     "group": "people"
+    },
+    {
+     "type": "post",
+     "id": "slow-2130346196405297493",
+     "author": "Library of Congress",
+     "handle": "librarycongress",
+     "text": "The Library is home to the papers of industrial designers Ray & Charles Eames, most famous for their midcentury furniture. Ahead of Christmas Card Day (Dec. 9), enjoy the stylish cards they saved from friends, which are part of the collection. The \"conversation pit\" Santa (top left) is a highlight!",
+     "url": "https://x.com/librarycongress/status/2130346196405297493",
+     "date": "2026-12-08T16:58:07Z",
+     "group": "people",
+     "image": {
+      "file": "images/slow-2130346196405297493.jpg",
+      "credit": "Photo: @librarycongress",
+      "alt": "Photo from @librarycongress’s post",
+      "w": 960,
+      "h": 1200,
+      "kind": "photo",
+      "auto": true
+     }
+    },
+    {
+     "type": "post",
+     "id": "slow-2130959707435123011",
+     "author": "Massimo",
+     "handle": "Rainmaker1973",
+     "text": "A laser bouncing in spinning mirrors creates chaos and teaches scientists how to improve navigation, secure communications, and study the universe.",
+     "url": "https://x.com/Rainmaker1973/status/2130959707435123011",
+     "date": "2026-12-10T09:36:00Z",
+     "group": "people"
+    },
+    {
+     "type": "post",
+     "id": "slow-2129993061887271257",
+     "author": "Library of Congress",
+     "handle": "librarycongress",
+     "text": "The late Navajo Code Talker Thomas Begay recorded this oral history for the Library's Veterans History Project in 2013. In it, he discusses enlisting when he was likely just 16 (due to his exact birth date not being recorded) and his hope to become an aerial gunner instead of a Code Talker. 🧵",
+     "url": "https://x.com/librarycongress/status/2129993061887271257",
+     "date": "2026-12-07T17:34:53Z",
+     "group": "people"
+    }
+   ]
+  },
+  {
+   "id": "craft",
+   "items": [
+    {
+     "type": "post",
+     "id": "slow-2130700395651399907",
+     "author": "smitten kitchen",
+     "handle": "smittenkitchen",
+     "text": "Brown bugar, brown butter, a little whiff of vanilla bean paste and exactly the right amount of sea salt make these the most fragrant and delicious yet unassuming cookies I know how to make, and one of my all-time favorites. Let’s make them immediately.",
+     "url": "https://x.com/smittenkitchen/status/2130700395651399907",
+     "date": "2026-12-09T16:25:35Z",
+     "group": "craft",
+     "image": {
+      "file": "images/slow-2130700395651399907.jpg",
+      "credit": "Photo: @smittenkitchen",
+      "alt": "Photo from @smittenkitchen’s post",
+      "w": 960,
+      "h": 640,
+      "kind": "photo",
+      "auto": true
+     }
+    },
+    {
+     "type": "post",
+     "id": "slow-2130982830843088968",
+     "author": "1howyoudoin🐭",
+     "handle": "1howudoin",
+     "text": "RT @FAFOFarmsTX: Here is a resource of farms & ranches to AVOID if you don't want to support Halal.\n\nKnow your farm. Know your food. Vote e…",
+     "url": "https://x.com/1howudoin/status/2130982830843088968",
+     "date": "2026-12-10T11:07:53Z",
+     "group": "craft"
+    },
+    {
+     "type": "post",
+     "id": "slow-2129667965930918211",
+     "author": "Simon Sarris",
+     "handle": "simonsarris",
+     "text": "They don't, that's the thing. We are social creatures.\n\nYou can change someone's life significantly, for the better, forever, just by asking the right question.",
+     "url": "https://x.com/simonsarris/status/2129667965930918211",
+     "date": "2026-12-06T20:03:05Z",
+     "group": "craft"
+    }
+   ]
+  },
+  {
+   "id": "humor",
+   "items": [
+    {
+     "type": "post",
+     "id": "slow-2130980868110123372",
+     "author": "Massimo",
+     "handle": "Rainmaker1973",
+     "text": "This is Shiba-san, the legendary Shiba Inu who worked at Suzuki Tobacco Shop in Tokyo.\n\nHe'd slide open the window to greet customers, accept pets, and even show off cucumbers. Drew visitors worldwide until retiring in 2015.",
+     "url": "https://x.com/Rainmaker1973/status/2130980868110123372",
+     "date": "2026-12-10T11:00:05Z",
+     "group": "humor"
+    }
+   ]
+  }
+ ],
+ "joke": {
+  "type": "joke",
+  "id": "joke-twain-2",
+  "text": "Always do right. This will gratify some people, and astonish the rest.",
+  "author": "Mark Twain",
+  "where": "To the Young People's Society, Greenpoint Presbyterian Church, Brooklyn (16 February 1901)",
+  "source_url": "https://en.wikiquote.org/wiki/Mark_Twain",
+  "source": "To the Young People's Society, Greenpoint Presbyterian Church, Brooklyn (16 February 1901), Mark Twain"
+ },
+ "words": 1628,
+ "description": "A calm 7-minute read: Your Feed, Nature, Ideas, Biblical, People, Craft, Light. Ends with a real, credited joke."
+}

@@ -1,24 +1,24 @@
 {
  "format": "mediabot-pocket-latest/1",
- "id": "morning-2026-12-02",
+ "id": "morning-2026-12-10",
  "kind": "morning",
- "made": "2026-12-02T17:18:03-05:00",
- "source_built_at": "2026-12-02T17:18:03-05:00",
+ "made": "2026-12-10T07:16:00-05:00",
+ "source_built_at": "2026-12-10T07:16:00-05:00",
  "file": null,
  "papers": [
   {
    "paper": "field-notes",
    "name": "Field Notes",
-   "date": "2026-12-02",
-   "built_at": "2026-12-02T17:18:03-05:00",
-   "read_min": 6
+   "date": "2026-12-10",
+   "built_at": "2026-12-10T07:16:00-05:00",
+   "read_min": 7
   },
   {
    "paper": "signal-seeker",
    "name": "Signal Seeker",
-   "date": "2026-12-02",
-   "built_at": "2026-12-02T07:17:25-05:00",
-   "read_min": 12
+   "date": "2026-12-10",
+   "built_at": "2026-12-10T07:15:54-05:00",
+   "read_min": 13
   }
  ]
 }

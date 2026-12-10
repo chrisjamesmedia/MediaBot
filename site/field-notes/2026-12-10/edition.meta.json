@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-10",
+ "date_long": "Thursday, December 10, 2026",
+ "lead": "Joe Hudson on X",
+ "pages": {
+  "print": 4,
+  "digital": 25
+ },
+ "pdfs": {
+  "print": "field-notes-2026-12-10-print.pdf",
+  "digital": "field-notes-2026-12-10-digital.pdf",
+  "email": "field-notes-2026-12-10-email.html"
+ },
+ "sections": [
+  "Your Feed",
+  "Nature",
+  "Ideas",
+  "Biblical",
+  "People",
+  "Craft",
+  "Light"
+ ],
+ "recipe": null,
+ "words": 1628,
+ "read_min": 7,
+ "built_at": "2026-12-10T07:16:00-05:00"
+}
