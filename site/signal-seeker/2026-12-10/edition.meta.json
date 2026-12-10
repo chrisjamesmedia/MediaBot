@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-10",
+ "date_long": "Thursday, December 10, 2026",
+ "lead": "Nvidia's delayed 10-Q lands: revenue up 103%, and Jensen Huang takes a $1 salary",
+ "pages": {
+  "print": 10,
+  "digital": 55
+ },
+ "pdfs": {
+  "print": "signal-seeker-2026-12-10-print.pdf",
+  "digital": "signal-seeker-2026-12-10-digital.pdf"
+ },
+ "sections": [
+  "Front Page",
+  "Top of your feed",
+  "From Your X",
+  "The GOATs",
+  "Investments",
+  "Tech & AI",
+  "Evergreen",
+  "The Passage",
+  "Games"
+ ],
+ "recipe": null,
+ "words": 3041,
+ "read_min": 13,
+ "built_at": "2026-12-10T07:15:54-05:00"
+}

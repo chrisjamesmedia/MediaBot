@@ -1,0 +1,1190 @@
+{
+ "schema": 1,
+ "paper": "signal-seeker",
+ "date": "2026-12-10",
+ "coverage": "Covering roughly Dec 9–10, 2026, from his X lists, home timeline and saved posts. Compiled Thursday morning, ET.",
+ "sections": [
+  {
+   "id": "front",
+   "items": [
+    {
+     "type": "story",
+     "id": "nvda-10q",
+     "headline": "Nvidia's delayed 10-Q lands: revenue up 103%, and Jensen Huang takes a $1 salary",
+     "summary": "Nvidia's quarterly filing finally arrived, showing $115.8 billion in quarterly revenue, up 103% year over year, and $518 billion in future commitments, including $32 billion in neocloud service commitments. Jensen Huang agreed to a $1 salary with no cash bonus through fiscal 2028 and no new stock awards in the March 2027 round. Investors on his feed read the filing two ways: relief that there was no restatement, and a closer look at how Nvidia's neocloud backstops actually work.",
+     "short": "Nvidia's filing shows revenue up 103% to $115.8B; Huang takes a $1 salary through fiscal 2028.",
+     "sources": [
+      {
+       "name": "@MrMikeInvesting",
+       "url": "https://x.com/MrMikeInvesting/status/2130789294700716254"
+      },
+      {
+       "name": "@ren_stocks",
+       "url": "https://x.com/ren_stocks/status/2130849141957767667"
+      },
+      {
+       "name": "@ren_stocks",
+       "url": "https://x.com/ren_stocks/status/2130860213246800158"
+      }
+     ],
+     "topic": [
+      "ai",
+      "markets"
+     ],
+     "image": {
+      "file": "images/nvda-10q.jpg",
+      "credit": "Photo: @MrMikeInvesting",
+      "alt": "Photo from @MrMikeInvesting’s post (first of 2)",
+      "w": 1200,
+      "h": 756,
+      "kind": "photo",
+      "auto": true,
+      "print_file": "images/nvda-10q-print.jpg",
+      "lead": true
+     }
+    },
+    {
+     "type": "post",
+     "id": "x-2130804803068711210",
+     "author": "Ren",
+     "handle": "ren_stocks",
+     "text": "$NBIS $IREN $CRWV\n\nSweet baby Jesus… did Nvidia just say the neoclouds can walk on their own?\n\nHere's the deal from the 10-Q. \n\nNvidia agrees to rent capacity from the neoclouds, but if someone else offers them a better price, they're allowed to drop Nvidia and sell to that customer instead.\n\nAnd people are offering better prices. \n\nNebius started 2026 at around $12M per megawatt and is now signing deals above $20M, with short-term ones going for $40M+. IREN is seeing the same thing, with about $22M on long contracts and $40M on short ones.\n\nSo Nvidia is basically the safety net that nobody NEEDS to use, because the market keeps paying more.\n\nWhen a neocloud walks, Nvidia owes less and still gets a cut of the revenue.\n\nMEGA BULLISH",
+     "url": "https://x.com/ren_stocks/status/2130804803068711210",
+     "date": "2026-12-09T23:20:28Z"
+    },
+    {
+     "type": "post",
+     "id": "x-2130916465251389903",
+     "author": "Oguz Erkan",
+     "handle": "oguzerkan",
+     "text": "Jevons Paradox is not fading, it’s pretty much alive.\n\nToken prices collapsed by 84% ytd, consumption increased 52x, total spending increased 8.4x.\n\nThis is Jevons at its best. https://t.co/YDDoRcxu2X",
+     "url": "https://x.com/oguzerkan/status/2130916465251389903",
+     "date": "2026-12-10T06:44:10Z",
+     "image": {
+      "file": "images/x-2130916465251389903.jpg",
+      "credit": "Photo: @oguzerkan",
+      "alt": "Photo from @oguzerkan’s post",
+      "w": 960,
+      "h": 540,
+      "kind": "photo",
+      "auto": true,
+      "print_file": "images/x-2130916465251389903-print.jpg"
+     }
+    },
+    {
+     "type": "post",
+     "id": "x-2129710296076026308",
+     "author": "Gavin Baker",
+     "handle": "GavinSBaker",
+     "text": "Training spend is going to accelerate given these loss curves even if the cost of the final pretraining run asymptotes to zero.\n\nThe expense is not in the final run, it’s in all of the experimentation and ablation to get there. Experiments drive AI progress and experiments are compute intensive. RSI is going to amplify all of this by massively amplifying the number of experiments that labs can/should run.\n\nThe ROI on training is going up and spend is following.\n\nHence Elon seeing rental prices for large coherent GPU clusters increase rapidly.",
+     "url": "https://x.com/GavinSBaker/status/2129710296076026308",
+     "date": "2026-12-06T22:51:17Z"
+    }
+   ]
+  },
+  {
+   "id": "feed",
+   "items": [
+    {
+     "type": "post",
+     "id": "feed-2130751219031564391",
+     "author": "GREG ISENBERG",
+     "handle": "gregisenberg",
+     "text": "If you're reading this, you're early.\n\nClaude just launched something called Explore, and I think it's the start of a new type of app store. \n\nYou find a small app someone made, press \"make your own\" and ask Claude to change it.\n\nEvery company on a Team or Enterprise plan gets its own private version. One of them, Klaviyo, made more than 7,000 of these apps this year.\n\nThat tells me the demand is already there, and what's missing is good apps to copy.\n\nYou can't sell apps on it yet, so I think the money is in services. …",
+     "url": "https://x.com/gregisenberg/status/2130751219031564391",
+     "date": "2026-12-09T19:47:32Z"
+    },
+    {
+     "type": "post",
+     "id": "feed-2130839124034928684",
+     "author": "Charlie D. Becker",
+     "handle": "charliedbecker",
+     "text": "When people order books from us online, we have to pull them off the shelf and fulfill them ourselves. We call this “pulling orders,” and this is a new series where I highlight the books I come across when I pull orders. https://t.co/MMxdHlY0lc",
+     "url": "https://x.com/charliedbecker/status/2130839124034928684",
+     "date": "2026-12-10T01:36:50Z"
+    },
+    {
+     "type": "post",
+     "id": "feed-2130846898147713328",
+     "author": "SemiAnalysis",
+     "handle": "SemiAnalysis_",
+     "text": "Why is NAND more vulnerable than DRAM in this downcycle? We see three reasons: one on the demand side and two on the supply side.\n\nFirst, DRAM is essential for accelerators and servers to run. On the other hand, incremental NAND demand, including KV cache offloading and new storage tiers, is about improving efficiency and concurrency rather than keeping systems running. We consider these important growth drivers indeed, but when budgets get tight, customers will likely prioritize DRAM spend over NAND. (1/4)🧵",
+     "url": "https://x.com/SemiAnalysis_/status/2130846898147713328",
+     "date": "2026-12-10T02:07:44Z",
+     "image_url": "https://pbs.twimg.com/media/HZJJ9lmW0AAgvym.jpg",
+     "image_alt": "",
+     "image": {
+      "file": "images/feed-2130846898147713328.jpg",
+      "credit": "Photo: @SemiAnalysis_",
+      "alt": "Photo from @SemiAnalysis_’s post",
+      "w": 960,
+      "h": 540,
+      "kind": "photo",
+      "auto": true
+     }
+    },
+    {
+     "type": "post",
+     "id": "feed-2130758059941052663",
+     "author": "Nick Gray",
+     "handle": "nickgraynews",
+     "text": "I can't believe I have to write a primer on the Cloudflare smear campaign, but here you go\n\nfirst: there is no Cloudflare hack. There is no Cloudflare system outage. You are witnessing the tail end of a coordinated disinformation effort by crypto people who are extremely angry at the Cloudflare CEO\n\nI was offline mostly yesterday for my birthday and was caught off guard by all the posts skewering Cloudflare on my timeline this morning\n\nI have a lot of Cloudflare stock. I like the company and I believe in the future of the agentic Internet …",
+     "url": "https://x.com/nickgraynews/status/2130758059941052663",
+     "date": "2026-12-09T20:14:43Z",
+     "image_url": "https://pbs.twimg.com/media/HZHz4IZXcAA4dFq.jpg",
+     "image_alt": ""
+    },
+    {
+     "type": "post",
+     "id": "feed-2130842100057207059",
+     "author": "Irrational Analysis",
+     "handle": "insane_analyst",
+     "text": "Sir, what does this say about neoclouds? I heard from a reliable source that Cruso raised Nvidia GPU prices and there is in fact no GPU glut. https://t.co/Fut6X5lWA1",
+     "url": "https://x.com/insane_analyst/status/2130842100057207059",
+     "date": "2026-12-10T01:48:40Z"
+    },
+    {
+     "type": "post",
+     "id": "feed-2130872470387523832",
+     "author": "Gaetano",
+     "handle": "Gaetano2026",
+     "text": "$FFIV is a company that should be on your radar\n\n2 primary reasons:\n\n1- it is a cash-rich \"AI crowding-out\" compounder temporarily dislocated by DRAM-driven gross-margin compression\n\n2- it is a front door PQC hardware-refresh play that lets enterprises wrap aging legacy backends in quantum-safe encryption on new gateways without immediately ripping out their core servers.\n\nNot a recc to buy\n\nBut yes a recc to dig in more\n\nIve written a few articles about it, exploring both of these themes/angles",
+     "url": "https://x.com/Gaetano2026/status/2130872470387523832",
+     "date": "2026-12-10T03:49:21Z",
+     "image_url": "https://pbs.twimg.com/media/HZJhN_5bUAA1TSa.jpg",
+     "image_alt": ""
+    },
+    {
+     "type": "post",
+     "id": "feed-2130892860400849203",
+     "author": "The Humanoid Hub",
+     "handle": "TheHumanoidHub",
+     "text": "The way a robot's brain is architected is going through a big shift, now that LLMs are good enough at reasoning and planning to run the robot's \"thinking.\"\n\nBut asking that same LLM to also drive the arm directly is slow and clumsy, because LLMs reason in discrete tokens, not in high-frequency motor control.\n\nSo Sudo AI splits the job. Their \"Foundation Skills\" are a specialized closed-loop layer that holds the reusable building blocks for physical execution. …",
+     "url": "https://x.com/TheHumanoidHub/status/2130892860400849203",
+     "date": "2026-12-10T05:10:22Z"
+    },
+    {
+     "type": "post",
+     "id": "feed-2130979144028844509",
+     "author": "Zephyr",
+     "handle": "zephyr_z9",
+     "text": "Fab 4 &amp; Fab 5 completion by 2028\nDomestic WFE content 60%-70%\n\nFab 6 &amp; Fab 7 completion by 2030\nDomestic WFE content 80%-90%\nAll 4 fabs will manufacture both DRAM and NAND (50k WPM each) https://t.co/AuX6wtvjA4",
+     "url": "https://x.com/zephyr_z9/status/2130979144028844509",
+     "date": "2026-12-10T10:53:14Z"
+    }
+   ]
+  },
+  {
+   "id": "x",
+   "items": [
+    {
+     "type": "post",
+     "id": "x-2130613772804829570",
+     "author": "Paul Graham",
+     "handle": "paulg",
+     "text": "When people ask for advice, the more obvious the answer is, the more likely it's something they don't want to hear. Eat less and exercise more. He's just not that into you. Don't start a startup at 15.",
+     "url": "https://x.com/paulg/status/2130613772804829570",
+     "date": "2026-12-09T10:41:22Z"
+    },
+    {
+     "type": "post",
+     "id": "x-2130665348483665927",
+     "author": "Paul Graham",
+     "handle": "paulg",
+     "text": "It's usually a mistake to avoid using new technology. But it's not a mistake to avoid letting AI do your writing for you. That case is different.",
+     "url": "https://x.com/paulg/status/2130665348483665927",
+     "date": "2026-12-09T14:06:19Z"
+    },
+    {
+     "type": "post",
+     "id": "x-2130563561239826925",
+     "author": "Naval",
+     "handle": "naval",
+     "text": "Life tests you constantly, and you can’t cram for the exam.",
+     "url": "https://x.com/naval/status/2130563561239826925",
+     "date": "2026-12-09T07:21:51Z"
+    },
+    {
+     "type": "post",
+     "id": "x-2130693204114891013",
+     "author": "Joe Hudson",
+     "handle": "FU_joehudson",
+     "text": "I notice most people are terrified of disappointing others. Which results in people-pleasing (and disappointing yourself).\n\nI often like to say: \"Don't take my disappointment away from me.\"\n\nDisappointment is an amazing emotion. It crystallizes, clarifies, and shows you what isn't working. It can be a beautiful experience when you do not resist it.\n\nIf you can, notice all the ways you are grateful for the disappointments of your life.\n\nWhat would make you want to take this away from someone else?",
+     "url": "https://x.com/FU_joehudson/status/2130693204114891013",
+     "date": "2026-12-09T15:57:00Z"
+    },
+    {
+     "type": "post",
+     "id": "x-2130633055375102395",
+     "author": "Shane Parrish",
+     "handle": "shaneparrish",
+     "text": "Thirty days into working at Apple, Ron Johnson told Steve Jobs how many notes he'd taken at Apple's secret Top 100 meeting. \n\nHe went to the restroom, came back, and his notebook was gone... \n\n“Steve Jobs had an annual meeting called the 'Top 100,' where he’d bring the hundred",
+     "url": "https://x.com/shaneparrish/status/2130633055375102395",
+     "date": "2026-12-09T11:58:00Z"
+    },
+    {
+     "type": "post",
+     "id": "x-2130760141066862867",
+     "author": "David Senra",
+     "handle": "davidsenra",
+     "text": "Alex Spiro on the biggest lesson he learned from working closely with Tom Brady:\n\n“The body is your engine, and you only have one. Spend more time focusing on you, your body, your mind, and it will actually make you a better performer.” https://t.co/OZrSqlEd4l",
+     "url": "https://x.com/davidsenra/status/2130760141066862867",
+     "date": "2026-12-09T20:22:59Z"
+    },
+    {
+     "type": "post",
+     "id": "x-2130739266615652592",
+     "author": "Robert Greene",
+     "handle": "RobertGreene",
+     "text": "Our continual connection to social media makes us prone to new forms of viral emotional effects. These are not media designed for calm reflection. With their constant presence, we have less and less mental space to step back and think.",
+     "url": "https://x.com/RobertGreene/status/2130739266615652592",
+     "date": "2026-12-09T19:00:03Z"
+    }
+   ]
+  },
+  {
+   "id": "goats",
+   "items": [
+    {
+     "type": "post",
+     "id": "x-2130841997556720071",
+     "author": "Serenity",
+     "handle": "aleabitoreddit",
+     "text": "$AAOI at TMT conference:\n\n- “In my 30 years at AOI, I have not seen a chasm in terms of the viewpoint of the investment community relative to our industry\n\nThere's a giant disconnect there… the last 10 days, I've sat down with customers who are saying, \"Build, build. We need more.\" And I come to a conference and they say, \"Wow, why are you guys building?\" \n\nSo, it's going to be interesting how that plays out. Sentiment will have to converge, right? Sooner or later.”\n\n- “I think the situation with DSPs is not a situation of sort of global overall shortage.”\n\n“We had an example in the Q4, where one of our customers changed their demand. they decided to pull 1.6T in earlier”\n\n- “The agreements do have take-or-pay provisions” for the recent hyperscaler agreements\n\n- “The newer architectures that are being utilized… It is about 10x the number of optics”\n\n- “we'll see significant revenue, I think, in early 2028” (for CPO/NPO)\n\n- “The production quantity probably lags by two or three months behind that capacity number.”\n\n- “let us say you 10x the number of lasers, and then some of that goes to a laser that is 6x as big, it is an enormous amount of additional capacity”\n\nI don’t think $AAOI quite understands its capital allocation and financing with endless ATMs that’s infuriated investors.\n\nThat being said, underlying operational demand is always insane with AOI and photonics.\n\nAlways nice to understand more nuances and perspectives from these types of conference Q&As.",
+     "url": "https://x.com/aleabitoreddit/status/2130841997556720071",
+     "date": "2026-12-10T01:48:16Z",
+     "image": {
+      "file": "images/x-2130841997556720071.jpg",
+      "credit": "Photo: @aleabitoreddit",
+      "alt": "Photo from @aleabitoreddit’s post (first of 2)",
+      "w": 960,
+      "h": 753,
+      "kind": "photo",
+      "auto": true
+     }
+    },
+    {
+     "type": "post",
+     "id": "x-2129694349881745894",
+     "author": "Gavin Baker",
+     "handle": "GavinSBaker",
+     "text": "Hyperscale aggregate revenue growth has accelerated from 39% in Q1 to 54% in Q3 while the % growth contribution from OAI/Anthropic has fallen from 74% to 54% over the same time frame per thoughtful post from @OtherSider59 \n\nHyperscalers should 1) continue accelerating and 2) steadily become less dependent on OAI/Anthropic as AI demand continues to broaden out beyond the two labs. Healthy development although may take the market a while to focus less myopically on OpenAI/Anthropic.\n\nOpenAI decelerating b/c of share loss to Anthropic, Gemini and open-source is not relevant for AI overall.  And strangely, what does matter for the overall AI trade re: OpenAI, is Anthropic’s valuation.\n\nWhen Anthropic was valued at $1 trillion, OpenAI was not financeable at $1.25 trillion given it is smaller, growing slower and less capital efficient. Now that Anthropic is up 50% and worth over $2 trillion it is easier to finance OpenAI.",
+     "url": "https://x.com/GavinSBaker/status/2129694349881745894",
+     "date": "2026-12-06T21:47:55Z"
+    },
+    {
+     "type": "post",
+     "id": "x-2130059597729718641",
+     "author": "Paradis",
+     "handle": "ParadisLabs",
+     "text": "Semiconductors are outperformed by Watches in 2026\n\nHundreds of billions in AI capex just to be outdone by Swatch and Rolex!\n\nI find it all pretty poetic",
+     "url": "https://x.com/ParadisLabs/status/2130059597729718641",
+     "date": "2026-12-07T21:59:17Z",
+     "image": {
+      "file": "images/x-2130059597729718641.jpg",
+      "credit": "Photo: @ParadisLabs",
+      "alt": "Photo from @ParadisLabs’s post (first of 2)",
+      "w": 960,
+      "h": 1049,
+      "kind": "photo",
+      "auto": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "investments",
+   "items": [
+    {
+     "type": "post",
+     "id": "x-2130890108681232787",
+     "author": "Ren",
+     "handle": "ren_stocks",
+     "text": "$IREN $NBIS\n\nToday's AH are tanking and I think I've found the culprit, Nscale.\n\nI think what's happening with Nscale makes it a lot easier to see that demand alone isn't enough. To sell AI compute you also need power, a building, and the money to put GPUs in it, and if any of those is missing, the demand doesn't help you.\n\nNscale just hit pause on its big Monarch data center in West Virginia, the one it's building for Anthropic. They're calling it temporary while they sort out financing, which they expect to close in Q1 2027.\n\nWhat gets me is that the demand is right there. Anthropic signed a $44.6B deal for that capacity back in August, and Google and Microsoft were reportedly trying to get the same deal. Nscale just doesn't have the money to build it.\n\nThey lost $1.69B in nine months on about $300M of revenue, and they still need $30B+ to finish Monarch. On top of that, the Nvidia backstop they were counting on got delayed, the IPO got pushed, they're paying invoices late, and the $1.65B Anyscale acquisition is off.\n\nFunny enough, Nvidia warned about exactly this in the 10-Q it filed today, saying some neocloud partners have run into capital-raising and construction delays. And Nvidia's support only kicks in once the neocloud has the financing and the building done, so it doesn't help much when you're still on the building phase.\n\nAnthropic can walk away if Nscale misses financing or schedule, and if that happens the compute just goes to someone who can actually build it. \n\nMy bet is the neoclouds that own their land and power and get customers to prepay the GPUs, like IREN and Nebius.\n\nSo no, AI demand isn't falling apart. What's happening is that the guys who borrowed too much are getting exposed first.\n\nIf anything, this is bullish for whoever is actually ready to supply AI compute. Anthropic still needs that capacity, so the companies that can deliver it get to negotiate prices a lot closer to spot and get the customer to prepay the GPUs.\n\nRight now short-term deals are going for around $40M per megawatt, almost double the ~$22M on five-year contracts.\n\nBullish $NBIS $IREN",
+     "url": "https://x.com/ren_stocks/status/2130890108681232787",
+     "date": "2026-12-10T04:59:26Z",
+     "group": "Neoclouds & financing",
+     "image": {
+      "file": "images/x-2130890108681232787.jpg",
+      "credit": "Photo: @ren_stocks",
+      "alt": "Photo from @ren_stocks’s post",
+      "w": 960,
+      "h": 1270,
+      "kind": "photo",
+      "auto": true
+     }
+    },
+    {
+     "type": "post",
+     "id": "x-2130958212128035320",
+     "author": "Oguz Erkan",
+     "handle": "oguzerkan",
+     "text": "$NVDA currently backstops only $32 billion of neocloud commitments.\n\nWithout $NVDA backstops, Wall Street isn’t giving a dime to neoclouds and $NVDA already said it’ll be even more selective going forward.\n\nMany small-scale neoclouds will go bankrupt in the next few years.",
+     "url": "https://x.com/oguzerkan/status/2130958212128035320",
+     "date": "2026-12-10T09:30:03Z",
+     "group": "Neoclouds & financing"
+    },
+    {
+     "type": "post",
+     "id": "x-2130980073545101358",
+     "author": "M. V. Cunha",
+     "handle": "mvcinvesting",
+     "text": "This was literally last month.\n\nHe’s right that certain poorly managed neoclouds will struggle to secure financing. No one is denying that.\n\nBut there’s a big difference between making a legitimate point about financing risks and framing it in a misleading way that fuels broader market fears.\n\nTypical behavior from Elon Musk.",
+     "url": "https://x.com/mvcinvesting/status/2130980073545101358",
+     "date": "2026-12-10T10:56:55Z",
+     "group": "Neoclouds & financing",
+     "image": {
+      "file": "images/x-2130980073545101358.jpg",
+      "credit": "Photo: @mvcinvesting",
+      "alt": "Photo from @mvcinvesting’s post",
+      "w": 960,
+      "h": 848,
+      "kind": "photo",
+      "auto": true
+     }
+    },
+    {
+     "type": "post",
+     "id": "x-2130085192387940411",
+     "author": "Serenity",
+     "handle": "aleabitoreddit",
+     "text": "Just to add random color: \n\n- DRAM ($MU / $SKHY): Samsung: Q4 2026 DRAM contract prices by approximately 20% QoQ (ET News). \n\nHBM and server DRAM -> largest increases, DDR4 slight decline reportedly (consistent with previous exceptions)\n\n- HDD, $WDC CEO at UBS:  \"what we're seeing is a demand, a pull coming from our customers... arrangements up to calendar year 2031.\"\n\nDemand visibility is now extending into 2030s for HDD, \"spot prices within a market which is higher than the LTA pricing that we have\". Opportunities for ASP hikes there. \n\n- MLCCs (Samsung Electro-Mechanics, Murata, etc): \"Yageo (2327) and Walsin Technology (2492), have gradually raised quotations for general-purpose MLCCs.\"\n\n- 0603-size MLCCs (motherboards and power circuits) reportedly increased 50%-70% Q/Q, \n- 0402-size MLCCs (consumer devices) increased by 30–50% Q/Q\n\n\"Customers urgently seeking components may have to offer several times the original price\" - UDN\n\nMLCCs go brrr basically \n\n- ABF: everyone knows $AMD, $NVDA, $MRVL, and others going out and trying to secure capacity. 10-15% sequential price hikes expected each quarter from Q4 2026 through Q4 2027 from some analyst notes. \n\n- NAND: some interpretation is recent easing looks more driven by GPU procurement timing constraints + DRAM shortages ->  inventory selling on spot from China (eg. to cover prepayments). \n\nRather than actual demand collapsing. Some channel checks like Phison expects an upward tick in demand again once other equipment becomes available. \n\nI'd personally learn toward Phison nuanced view vs. other forecasts of oversupply. \n\n- CPUs:  $AMD at UBS (expects server CPU revenue to double in 2027 from previous 80% projections)\n\n$INTC CFO at UBS on CPU supply (Supply conditions remain tight through H1 2027, with further improvement in 2028.) Expects server CPU ASP per core to increase slightly again in 2027. \n\n_\n\nTLDR: very asynchronous pricing/demand cycles and scarcity, despite the market increasingly trading AI supply chains as one basket. \n\nI think nuances will be more pronounced as more earnings come out so I'm just chilling",
+     "url": "https://x.com/aleabitoreddit/status/2130085192387940411",
+     "date": "2026-12-07T23:40:59Z",
+     "group": "Memory & optics"
+    },
+    {
+     "type": "post",
+     "id": "x-2130848668886745219",
+     "author": "Jukan @ SEMICON JAPAN",
+     "handle": "jukan05",
+     "text": "Some thoughts on AVGO earnings...\n\nBefore talking about Broadcom, what we need to recognize is that it rivals Nvidia for the best tech in the industry, and on top of that, its biggest customer is Anthropic, the only profitable AI company right now.\n\nSo no matter how much Nvidia talks up 2028, plenty of investors can't help but be skeptical about its 2028 outlook (because of things like neocloud financing issues). When Broadcom talks about 2028 with Anthropic as its biggest customer, though, it carries a completely different weight.\n\nBroadcom has virtually no neocloud customers, right? Ironically, Jensen Huang's freak-out over TPUs ended up making Broadcom all the healthier.\n\nTaiwan keeps pumping MediaTek, but MediaTek still falls short of Broadcom's tech. Even though Google keeps looking for other design partners (trying to bring in MRVL and AMD), Broadcom will still be the exclusive partner for Anthropic-bound TPUs.\n\nStaying positive on the Anthropic camp.",
+     "url": "https://x.com/jukan05/status/2130848668886745219",
+     "date": "2026-12-10T02:14:46Z",
+     "group": "Broadcom"
+    },
+    {
+     "type": "post",
+     "id": "x-2130791843616981089",
+     "author": "Bourbon Capital",
+     "handle": "BourbonCap",
+     "text": "$AVGO just announced a new $20 billion buyback",
+     "url": "https://x.com/BourbonCap/status/2130791843616981089",
+     "date": "2026-12-09T22:28:58Z",
+     "group": "Broadcom"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "items": [
+    {
+     "type": "post",
+     "id": "x-2130839788190413061",
+     "author": "Fireside Alpha",
+     "handle": "firesidealpha",
+     "text": "Satya Nadella reveals only 11 developers are building Copilot Cowork, and Microsoft wants every team to look like it\n\n\"When you look at something like the Cowork team, it's 11 developers that are building Copilot Cowork.\"\n\n\"If you look at the number of tokens they use, that's a pretty extraordinary number. And it's not just the tokens. In fact, the number of vCores each of them uses for the year is also an extraordinary number.\"\n\n\"They're super productive, super empowered. They're excited about their jobs. And so our goal is that we want to create every team to look like the Cowork team.\"",
+     "url": "https://x.com/firesidealpha/status/2130839788190413061",
+     "date": "2026-12-10T01:39:29Z"
+    },
+    {
+     "type": "post",
+     "id": "x-2130790798488994004",
+     "author": "Anthropic",
+     "handle": "AnthropicAI",
+     "text": "In our new Alignment Science blog post, we present several lines of evidence that pretraining data can contribute to model misalignment. \n\nWe recommend that AI developers filter high-risk data out of pretraining:",
+     "url": "https://x.com/AnthropicAI/status/2130790798488994004",
+     "date": "2026-12-09T22:24:49Z"
+    },
+    {
+     "type": "post",
+     "id": "x-2130973832496435651",
+     "author": "Fireside Alpha",
+     "handle": "firesidealpha",
+     "text": "SpaceX wins 7-2 approval for its Arizona data center\n\nCochise County's Planning and Zoning Commission approved SpaceX's data center near the Apache Generating Station on US 191 on Wednesday night, 7-2.\n\nSpaceX agreed to net zero water use for the whole project, backed by documented, verifiable offsets, and to no evaporative spray or misting cooling on site. A financial guarantee for decommissioning is part of the approved conditions.\n\nLocal leaders backed the project. Benson Mayor Joe Conrad told the commission it would bring \"roughly 1,000 permanent positions,\" and Willcox's community development director called it \"a colossus economic opportunity\" for the county. The county's sheriff, schools superintendent and treasurer sent a joint letter in support.\n\nCommissioner Robert Montgomery explained his yes vote: \"I don't think that SpaceX is coming to town to blow $50 billion and then run off somewhere.\"",
+     "url": "https://x.com/firesidealpha/status/2130973832496435651",
+     "date": "2026-12-10T10:32:07Z"
+    },
+    {
+     "type": "post",
+     "id": "x-2130864550853644370",
+     "author": "Zephyr",
+     "handle": "zephyr_z9",
+     "text": "Accelerating R&D will be the next big revenue driver for labs\nLabs will be directly deploying their FDEs to work with customers https://t.co/gotPcAdVph",
+     "url": "https://x.com/zephyr_z9/status/2130864550853644370",
+     "date": "2026-12-10T03:17:53Z",
+     "image": {
+      "file": "images/x-2130864550853644370.jpg",
+      "credit": "Photo: @zephyr_z9",
+      "alt": "Photo from @zephyr_z9’s post (first of 2)",
+      "w": 960,
+      "h": 450,
+      "kind": "photo",
+      "auto": true
+     }
+    },
+    {
+     "type": "post",
+     "id": "x-2130763985330815438",
+     "author": "Noble Machines",
+     "handle": "NobleMachines",
+     "text": "America’s first open, general-purpose robot platform built for industrial work is here. 🙌 Meet the next generation of Moby.\n\nIndustrial automation has long meant months of programming for a single task, on closed platforms that leave customers limited control. Moby lets customers show the work instead of programming it, accelerating time to value. With open access to data and skills, customers build their physical AI advantage.\n\nCustomers have access to Moby's full-stack capabilities:\n\n➡️ Mission orchestration\n➡️ Whole-body control\n➡️ Learned skills\n\nInvestors see the customer demand for a capable robot designed for industrial work. @UPPartnersVC and @spc have continued their support, joined by new strategic investors #SDF, #Panasonic Kurashi Visionary Fund, #RICOH Innovation Fund and #Shimizu, one of Japan’s leading construction firms. \n\nThank you to our partners @ADLINK_IoT, @NVIDIARobotics and @SchaefflerGroup for helping bring Moby to the job sites.\n\nReady to see next-gen Moby in action? Tell us about your toughest task: https://t.co/CKnjxHA2uU. If you’re heading to #CES2027, let's meet (link in thread 🧵 below).",
+     "url": "https://x.com/NobleMachines/status/2130763985330815438",
+     "date": "2026-12-09T20:38:16Z"
+    }
+   ]
+  },
+  {
+   "id": "evergreen",
+   "items": [
+    {
+     "type": "evergreen",
+     "id": "ev-danielisdizzy-neocloud-bear-case",
+     "kind": "Post",
+     "title": "Five bearish narratives on the neoclouds, taken one by one",
+     "author": "Daniel",
+     "handle": "danielisdizzy",
+     "date": "2026-12-09",
+     "url": "https://x.com/danielisdizzy/status/2130781984951611899",
+     "summary": "A long post that takes the five main bear arguments against Nebius, CoreWeave and IREN in turn, starting with the claim that debt markets are closed to them. It argues that GPU-backed loans, customer prepayments and financing against owned data centers are different from unsecured bonds, and points to an oversubscribed $4.3B CoreWeave loan. It reads as a bull's case, but the financing map is useful on a week when Nscale paused a build over funding."
+    }
+   ]
+  },
+  {
+   "id": "passage",
+   "items": [
+    {
+     "type": "passage",
+     "id": "bible-matt-6-26",
+     "text": "Behold the fowls of the air: for they sow not, neither do they reap, nor gather into barns; yet your heavenly Father feedeth them. Are ye not much better than they? Which of you by taking thought can add one cubit unto his stature? And why take ye thought for raiment? Consider the lilies of the field, how they grow; they toil not, neither do they spin: And yet I say unto you, That even Solomon in all his glory was not arrayed like one of these.",
+     "author": "The Bible",
+     "kind": "scripture",
+     "work": "Matthew 6:26–29",
+     "source_url": "https://www.biblegateway.com/passage/?search=Matthew+6%3A26-29&version=KJV",
+     "sources": [
+      {
+       "name": "biblegateway.com",
+       "url": "https://www.biblegateway.com/passage/?search=Matthew+6%3A26-29&version=KJV"
+      }
+     ],
+     "translation": "KJV",
+     "label": "Scripture"
+    }
+   ]
+  },
+  {
+   "id": "games",
+   "items": [
+    {
+     "type": "mathq",
+     "id": "mathq-2026-12-10",
+     "title": "Mental Math",
+     "problems": [
+      {
+       "q": "20 × 4",
+       "a": "80",
+       "how": "20 × 4 = 20 × 4 + 0 × 4 = 80"
+      },
+      {
+       "q": "65% of 600",
+       "a": "390",
+       "how": "10% is 60, so 65% = 6 × 60 + half of 60 = 390"
+      },
+      {
+       "q": "Fermi: if you drink 2 litres of water a day, roughly how many litres in 70 years?",
+       "a": "about 51,000 litres",
+       "how": "2 × 365 × 70 = 51,100"
+      }
+     ]
+    },
+    {
+     "type": "wason",
+     "id": "wason-2026-12-10",
+     "title": "Four Cards",
+     "rule": "If a card has a vowel on one side, it has an even number on the other.",
+     "cards": [
+      "A",
+      "9",
+      "2",
+      "R"
+     ],
+     "answer": "A and 9",
+     "explanation": "A could hide something that breaks the rule; 9 breaks it if the other side turns out to be A. 2 can't break it (the rule never says only those cards have it), and R isn't covered by the rule at all. Most people pick the card that matches the rule's second half instead of the one that could falsify it."
+    },
+    {
+     "type": "crossword",
+     "id": "crossword-2026-12-10",
+     "title": "Mini Crossword",
+     "size": 5,
+     "cells": [
+      [
+       {
+        "b": true
+       },
+       {
+        "n": 1
+       },
+       {
+        "n": 2
+       },
+       {
+        "n": 3
+       },
+       {
+        "b": true
+       }
+      ],
+      [
+       {
+        "n": 4
+       },
+       {
+        "n": null
+       },
+       {
+        "n": null
+       },
+       {
+        "n": null
+       },
+       {
+        "n": 5
+       }
+      ],
+      [
+       {
+        "n": 6
+       },
+       {
+        "n": null
+       },
+       {
+        "n": null
+       },
+       {
+        "n": null
+       },
+       {
+        "n": null
+       }
+      ],
+      [
+       {
+        "n": 7
+       },
+       {
+        "n": null
+       },
+       {
+        "n": null
+       },
+       {
+        "n": null
+       },
+       {
+        "n": null
+       }
+      ],
+      [
+       {
+        "b": true
+       },
+       {
+        "n": 8
+       },
+       {
+        "n": null
+       },
+       {
+        "n": null
+       },
+       {
+        "b": true
+       }
+      ]
+     ],
+     "clues": {
+      "across": [
+       {
+        "n": 1,
+        "clue": "Informal terms for a mother",
+        "len": 3,
+        "answer": "MOM"
+       },
+       {
+        "n": 4,
+        "clue": "The act of passing something along from one person or group to another",
+        "len": 5,
+        "answer": "RELAY"
+       },
+       {
+        "n": 6,
+        "clue": "Come into existence; take on form or shape",
+        "len": 5,
+        "answer": "ARISE"
+       },
+       {
+        "n": 7,
+        "clue": "The person in a rank around whom the others wheel and maneuver",
+        "len": 5,
+        "answer": "PIVOT"
+       },
+       {
+        "n": 8,
+        "clue": "Being one more than nine",
+        "len": 3,
+        "answer": "TEN"
+       }
+      ],
+      "down": [
+       {
+        "n": 1,
+        "clue": "Any admirable quality or attribute",
+        "len": 5,
+        "answer": "MERIT"
+       },
+       {
+        "n": 2,
+        "clue": "A yellow-green color of low brightness and saturation",
+        "len": 5,
+        "answer": "OLIVE"
+       },
+       {
+        "n": 3,
+        "clue": "A craftsman who works with stone or brick",
+        "len": 5,
+        "answer": "MASON"
+       },
+       {
+        "n": 4,
+        "clue": "A reproach for some lapse or misdeed",
+        "len": 3,
+        "answer": "RAP"
+       },
+       {
+        "n": 5,
+        "clue": "Up to the present time",
+        "len": 3,
+        "answer": "YET"
+       }
+      ]
+     },
+     "solution": [
+      "#MOM#",
+      "RELAY",
+      "ARISE",
+      "PIVOT",
+      "#TEN#"
+     ]
+    },
+    {
+     "type": "riddle",
+     "id": "riddle-2026-12-10",
+     "title": "Riddle",
+     "q": "What has hands but cannot clap?",
+     "a": "A clock."
+    }
+   ]
+  }
+ ],
+ "funny_candidates": [
+  {
+   "type": "post",
+   "id": "funny-2130712465373900900",
+   "author": "1howyoudoin🐭",
+   "handle": "1howudoin",
+   "text": "RT @nickshirleyy: Welcome to another BILLION dollar delayed train system in California:\n- 8 years in the making for 2.25 miles\n- Original c…",
+   "url": "https://x.com/1howudoin/status/2130712465373900900",
+   "date": "2026-12-09T17:13:33Z",
+   "score": 9.66
+  },
+  {
+   "type": "post",
+   "id": "funny-2130720444898767259",
+   "author": "Roger",
+   "handle": "rdd147",
+   "text": "RT @Gunblaze1969: Are you broke this Christmas? https://t.co/P9HvXpWET2",
+   "url": "https://x.com/rdd147/status/2130720444898767259",
+   "date": "2026-12-09T17:45:15Z",
+   "score": 8.66
+  },
+  {
+   "type": "post",
+   "id": "funny-2130838521459974192",
+   "author": "Eric Needle",
+   "handle": "longbowsg",
+   "text": "RT @RonDeSantis: Overdue but welcome change.",
+   "url": "https://x.com/longbowsg/status/2130838521459974192",
+   "date": "2026-12-10T01:34:27Z",
+   "score": 8.26
+  },
+  {
+   "type": "post",
+   "id": "funny-2130715256464806337",
+   "author": "Muse",
+   "handle": "Muse",
+   "text": "where should i put the mistletoe https://t.co/7ukBCQYC9r",
+   "url": "https://x.com/Muse/status/2130715256464806337",
+   "date": "2026-12-09T17:24:38Z",
+   "score": 7.84
+  },
+  {
+   "type": "post",
+   "id": "funny-2130898939402756417",
+   "author": "Jukan @ SEMICON JAPAN",
+   "handle": "jukan05",
+   "text": "&gt;&gt; TSMC November Revenue\n\n• November revenue: NT$561.91 billion (+63.5% YoY, -4.3% MoM)",
+   "url": "https://x.com/jukan05/status/2130898939402756417",
+   "date": "2026-12-10T05:34:31Z",
+   "score": 7.08
+  },
+  {
+   "type": "post",
+   "id": "funny-2130886840903438795",
+   "author": "MDH man",
+   "handle": "mholman12",
+   "text": "RT @JennPatriot777: Are you watching the headlines. Everything is being exposed‼️\n\nPedophiles are TEACHING our CHILDREN and have been for Y…",
+   "url": "https://x.com/mholman12/status/2130886840903438795",
+   "date": "2026-12-10T04:46:27Z",
+   "score": 6.95
+  },
+  {
+   "type": "post",
+   "id": "funny-2130757498273419680",
+   "author": "CrowdHealth",
+   "handle": "crowdhealth",
+   "text": "The Crowds biggest bill so far: nearly $3m\n\nMeet Ava and Lily\n\nFrom NICU newborns to happy healthy sisters\n\n🧡🧡🧡 https://t.co/xLUi8WT8Fd",
+   "url": "https://x.com/crowdhealth/status/2130757498273419680",
+   "date": "2026-12-09T20:12:29Z",
+   "image_url": "https://pbs.twimg.com/media/HZH4j7AWAAAuqqd.jpg",
+   "image_alt": "",
+   "score": 6.24
+  },
+  {
+   "type": "post",
+   "id": "funny-2130766738858078287",
+   "author": "Wilbur",
+   "handle": "iluvpandas6969",
+   "text": "Men like this have been neutered &amp; cut from society via social shame\n\nAnd yet it’s precisely this masculine attitude and unapologetic charisma that will literally save the world from the feminist hellscape we currently live in\n\nAnd yes all men are like this - they’re just afraid https://t.co/1Y4DZ1CrkT",
+   "url": "https://x.com/iluvpandas6969/status/2130766738858078287",
+   "date": "2026-12-09T20:49:12Z",
+   "score": 6.2
+  },
+  {
+   "type": "post",
+   "id": "funny-2130833133855506436",
+   "author": "Charlie D. Becker",
+   "handle": "charliedbecker",
+   "text": "RT @cruelsardaukar: The year is 1715. The Sun-King is dead and the Jacobites are rising The yield on ten year debt of the world’s foremost…",
+   "url": "https://x.com/charliedbecker/status/2130833133855506436",
+   "date": "2026-12-10T01:13:02Z",
+   "score": 5.67
+  },
+  {
+   "type": "post",
+   "id": "funny-2130719377263870422",
+   "author": "Natalie Brunell ⚡️",
+   "handle": "natbrunell",
+   "text": "@PeterSchiff I was about to change my show to Gold Stories but alas it looks like Bitcoin is going to survive this? Unbelievable.",
+   "url": "https://x.com/natbrunell/status/2130719377263870422",
+   "date": "2026-12-09T17:41:01Z",
+   "score": 5.48
+  },
+  {
+   "type": "post",
+   "id": "funny-2130993817570734198",
+   "author": "Bill Ackman",
+   "handle": "BillAckman",
+   "text": "RT @spencerpratt: The very people telling you that billionaires took from you...are the actual people taking from you. \n\nJeff Bezos didn't…",
+   "url": "https://x.com/BillAckman/status/2130993817570734198",
+   "date": "2026-12-10T11:51:32Z",
+   "score": 5.44
+  },
+  {
+   "type": "post",
+   "id": "funny-2130759609745047831",
+   "author": "Stephen Pimentel",
+   "handle": "StephenPiment",
+   "text": "Many have forgotten how economically dominant Japan appeared in the early 1980’s, before the Plaza Accord took them down. One gets a sense of Japan’s influence in William Gibson’s Neuromancer (1984).",
+   "url": "https://x.com/StephenPiment/status/2130759609745047831",
+   "date": "2026-12-09T20:20:53Z",
+   "score": 5.37
+  },
+  {
+   "type": "post",
+   "id": "funny-2130825139554320398",
+   "author": "Nic Cruz Patane",
+   "handle": "niccruzpatane",
+   "text": "Tesla vs Waymo Texas fleet growth. Things went crazy once Cybercab launched in September.\n\nvia @robotaxitracker https://t.co/BmWcuZkVNp",
+   "url": "https://x.com/niccruzpatane/status/2130825139554320398",
+   "date": "2026-12-10T00:41:16Z",
+   "image_url": "https://pbs.twimg.com/media/HZI14hrXMAAzw0a.jpg",
+   "image_alt": "",
+   "score": 5.3
+  },
+  {
+   "type": "post",
+   "id": "funny-2130962482605039622",
+   "author": "Jim Cramer",
+   "handle": "jimcramer",
+   "text": "Remarkable. Hate him or like him, this move by @elonmusk is fantastic and must be embraced https://t.co/ffNtwNVkmU",
+   "url": "https://x.com/jimcramer/status/2130962482605039622",
+   "date": "2026-12-10T09:47:01Z",
+   "score": 5.3
+  },
+  {
+   "type": "post",
+   "id": "funny-2130715768287625304",
+   "author": "daniel brottman 🪷",
+   "handle": "danielbrottman",
+   "text": "hey my friend duff is on twitter now! he is already an insta pro with like a zillion followers over there. we met recently at a meditation retreat and i really admire him. recommend following :) https://t.co/J9ptMnEfJk",
+   "url": "https://x.com/danielbrottman/status/2130715768287625304",
+   "date": "2026-12-09T17:26:40Z",
+   "score": 5.27
+  },
+  {
+   "type": "post",
+   "id": "funny-2130756844901781518",
+   "author": "Naval",
+   "handle": "naval",
+   "text": "RT @mogarchy: Taxation is the practice of moving money from the best stewards of capital to the worst.",
+   "url": "https://x.com/naval/status/2130756844901781518",
+   "date": "2026-12-09T20:09:54Z",
+   "score": 5.25
+  },
+  {
+   "type": "post",
+   "id": "funny-2130938513436643452",
+   "author": "@ratlimit",
+   "handle": "ratlimit",
+   "text": "RT @lukechampine: You can tell by looking at someone's dishwasher whether they have modeled the sprayer trajectories in their head or if th…",
+   "url": "https://x.com/ratlimit/status/2130938513436643452",
+   "date": "2026-12-10T08:11:47Z",
+   "score": 5.22
+  },
+  {
+   "type": "post",
+   "id": "funny-2130712547573829802",
+   "author": "VV",
+   "handle": "visualizevalue",
+   "text": "\"Being busy with things you care about is the antidote to becoming preoccupied with things that don’t matter.\" - @scottbelsky https://t.co/ItH6oDd7IA",
+   "url": "https://x.com/visualizevalue/status/2130712547573829802",
+   "date": "2026-12-09T17:13:52Z",
+   "image_url": "https://pbs.twimg.com/media/HZHPvHnXQAA15jQ.png",
+   "image_alt": "",
+   "score": 5.19
+  },
+  {
+   "type": "post",
+   "id": "funny-2130748580352921850",
+   "author": "AKM",
+   "handle": "akm515",
+   "text": "Bye bye housing market 👋 \n\n(and crypto?) https://t.co/iMJMqfkCoR",
+   "url": "https://x.com/akm515/status/2130748580352921850",
+   "date": "2026-12-09T19:37:03Z",
+   "score": 5.18
+  },
+  {
+   "type": "post",
+   "id": "funny-2130786657851121899",
+   "author": "Kathi McMichael❤️🍊🇺🇸🐘",
+   "handle": "Daenae22",
+   "text": "RT @miles_commodore: If you missed the speech last night let me recap it for you. She said something to the effect of… I’ll get you my pret…",
+   "url": "https://x.com/Daenae22/status/2130786657851121899",
+   "date": "2026-12-09T22:08:21Z",
+   "score": 5.14
+  },
+  {
+   "type": "post",
+   "id": "funny-2130808502507507834",
+   "author": "Nate Endicott",
+   "handle": "EndicottInvests",
+   "text": "$NBIS x $NET: Why This Partnership Is a Big Deal for Nebius. https://t.co/i4wfwG5rnO",
+   "url": "https://x.com/EndicottInvests/status/2130808502507507834",
+   "date": "2026-12-09T23:35:10Z",
+   "score": 5.1
+  },
+  {
+   "type": "post",
+   "id": "funny-2130795948942975358",
+   "author": "middleclassparty",
+   "handle": "middle_class_us",
+   "text": "The American middle class financial checklist:\n\nSave for six months of unemployment.\n\nSave for a house.\n\nSave for retirement.\n\nSave for your children's education.\n\nSave for medical emergencies.\n\nPay off your student loans.\n\nDo all of this while your employer reserves the right to eliminate your primary source of income on a random Tuesday.\n\nOh, and make sure you're enjoying life along the way.",
+   "url": "https://x.com/middle_class_us/status/2130795948942975358",
+   "date": "2026-12-09T22:45:17Z",
+   "score": 5.07
+  },
+  {
+   "type": "post",
+   "id": "funny-2130799895703421064",
+   "author": "Ren",
+   "handle": "ren_stocks",
+   "text": "$NVDA\n\nDo you smell that? That smelly smell… https://t.co/z0AR5tbXKV",
+   "url": "https://x.com/ren_stocks/status/2130799895703421064",
+   "date": "2026-12-09T23:00:58Z",
+   "score": 5.05
+  },
+  {
+   "type": "post",
+   "id": "funny-2130902637432496621",
+   "author": "Molly O’Shea",
+   "handle": "MollySOShea",
+   "text": "RT @MollySOShea: BREAKING: Exa Raises $500M Series D at $7B Valuation Led by Menlo Ventures\n\n@ExaAILabs, the Al search engine behind Cursor…",
+   "url": "https://x.com/MollySOShea/status/2130902637432496621",
+   "date": "2026-12-10T05:49:13Z",
+   "score": 5.02
+  },
+  {
+   "type": "post",
+   "id": "funny-2130960619578835299",
+   "author": "İtz ₿ermuda 👑",
+   "handle": "ItzBermuda",
+   "text": "RT @0xf9beb4d9: This whole cryptography scare was to force bitcoin to change the signing algorithm because it doesn't have a backdoor.\n\nLet…",
+   "url": "https://x.com/ItzBermuda/status/2130960619578835299",
+   "date": "2026-12-10T09:39:37Z",
+   "score": 4.99
+  },
+  {
+   "type": "post",
+   "id": "funny-2130930558175969693",
+   "author": "Bennett's Phylactery",
+   "handle": "extradeadjcb",
+   "text": "Impossible to talk about \"repentance\" when it's literally the same job\n\nIt's not like Fox News girlies command a premium because they're such powerful storytellers - boomers pay to look at their tits &amp; imagine having sex with them https://t.co/2VVoRKjbkM",
+   "url": "https://x.com/extradeadjcb/status/2130930558175969693",
+   "date": "2026-12-10T07:40:10Z",
+   "score": 4.92
+  },
+  {
+   "type": "post",
+   "id": "funny-2130960295254450378",
+   "author": "Elon Musk",
+   "handle": "elonmusk",
+   "text": "We put a lot of effort into ensuring Robotaxi does not run over your pets https://t.co/hTw5ZJ2qXL",
+   "url": "https://x.com/elonmusk/status/2130960295254450378",
+   "date": "2026-12-10T09:38:20Z",
+   "score": 4.88
+  },
+  {
+   "type": "post",
+   "id": "funny-2130718268893585542",
+   "author": "Demis Hassabis",
+   "handle": "demishassabis",
+   "text": "RT @yacineMTB: Gemini neon is the first time I felt like I had less work to do because of LLMs rather than more",
+   "url": "https://x.com/demishassabis/status/2130718268893585542",
+   "date": "2026-12-09T17:36:36Z",
+   "score": 4.71
+  },
+  {
+   "type": "post",
+   "id": "funny-2130964304027582948",
+   "author": "ValueAnalyst",
+   "handle": "ValueAnalyst1",
+   "text": "RT @domdyer70: So what changed for you Elon @elonmusk  https://t.co/fzkzwOm5H2",
+   "url": "https://x.com/ValueAnalyst1/status/2130964304027582948",
+   "date": "2026-12-10T09:54:16Z",
+   "score": 4.66
+  },
+  {
+   "type": "post",
+   "id": "funny-2130890011931242667",
+   "author": "Wes Myers (itl)",
+   "handle": "realwesmyers",
+   "text": "Everything is going to be this. You can hate it. You can call the people building and funding it evil. But you cannot stop it. All you can do is block it from your life completely and commit to being among Those Who Remain. https://t.co/4hyH1TexeK",
+   "url": "https://x.com/realwesmyers/status/2130890011931242667",
+   "date": "2026-12-10T04:59:03Z",
+   "score": 4.62
+  },
+  {
+   "type": "post",
+   "id": "funny-2130803509566050580",
+   "author": "Ben Justman🍷",
+   "handle": "BenJustman",
+   "text": "I've been Debriefed. https://t.co/C4HgCGC9Cd",
+   "url": "https://x.com/BenJustman/status/2130803509566050580",
+   "date": "2026-12-09T23:15:19Z",
+   "image_url": "https://pbs.twimg.com/media/HZIif9hWYAA66wO.jpg",
+   "image_alt": "",
+   "score": 4.58
+  },
+  {
+   "type": "post",
+   "id": "funny-2130834903650468169",
+   "author": "Joseph Norman",
+   "handle": "normonics",
+   "text": "How people look in their profile picture vs on their livestream https://t.co/7csjF6uQhX",
+   "url": "https://x.com/normonics/status/2130834903650468169",
+   "date": "2026-12-10T01:20:04Z",
+   "image_url": "https://pbs.twimg.com/media/HZI_B4-XoAACaFf.jpg",
+   "image_alt": "",
+   "score": 4.57
+  },
+  {
+   "type": "post",
+   "id": "funny-2130714089186091330",
+   "author": "Andrew Lokenauth",
+   "handle": "FluentInFinance",
+   "text": "A $400,000 mortgage at 3% costs $1,686 a month.\n\nAt 7%, it costs $2,661 a month.\n\nThat's a 58% higher monthly payment for the same house.\n\nAfter 5 years at 7%, you'll have paid $160,000 and still owe $376,526.\n\nAnd that's before property taxes, insurance and maintenance. https://t.co/VQQjHZpj7i",
+   "url": "https://x.com/FluentInFinance/status/2130714089186091330",
+   "date": "2026-12-09T17:20:00Z",
+   "score": 4.53
+  },
+  {
+   "type": "post",
+   "id": "funny-2130718563069743341",
+   "author": "Campbell",
+   "handle": "abcampbell",
+   "text": "how do we feel about means testing sports gambling ? https://t.co/8jgOT1AIig",
+   "url": "https://x.com/abcampbell/status/2130718563069743341",
+   "date": "2026-12-09T17:37:46Z",
+   "score": 4.51
+  },
+  {
+   "type": "post",
+   "id": "funny-2130800424538325116",
+   "author": "Sigil Wen",
+   "handle": "0xSigil",
+   "text": "excited to welcome Eric to the @loyal team! https://t.co/U9edUwgyRI",
+   "url": "https://x.com/0xSigil/status/2130800424538325116",
+   "date": "2026-12-09T23:03:04Z",
+   "score": 4.44
+  },
+  {
+   "type": "post",
+   "id": "funny-2130754908962107733",
+   "author": "Nat Eliason",
+   "handle": "nateliason",
+   "text": "Incredible work Arjun 👏 https://t.co/qFDbWuWveB",
+   "url": "https://x.com/nateliason/status/2130754908962107733",
+   "date": "2026-12-09T20:02:12Z",
+   "score": 4.44
+  },
+  {
+   "type": "post",
+   "id": "funny-2130883145109221618",
+   "author": "Bg2 Pod",
+   "handle": "BG2Pod",
+   "text": "They just need an easy button to invest - this automatically gets every family into the game. 💰🇺🇸 https://t.co/aSWpFZC0LJ",
+   "url": "https://x.com/BG2Pod/status/2130883145109221618",
+   "date": "2026-12-10T04:31:46Z",
+   "score": 4.42
+  },
+  {
+   "type": "post",
+   "id": "funny-2130966744684740772",
+   "author": "Paul Millerd",
+   "handle": "p_millerd",
+   "text": "Yikes. Bring r/wallstreetbets back https://t.co/1tL2oFlHaf",
+   "url": "https://x.com/p_millerd/status/2130966744684740772",
+   "date": "2026-12-10T10:03:58Z",
+   "image_url": "https://pbs.twimg.com/media/HZK2031bwAAgp7D.jpg",
+   "image_alt": "",
+   "score": 4.18
+  },
+  {
+   "type": "post",
+   "id": "funny-2130716517339910475",
+   "author": "BTC Sessions 😎",
+   "handle": "BTCsessions",
+   "text": "Watching the crashouts is fun. https://t.co/UQa2lt3bat",
+   "url": "https://x.com/BTCsessions/status/2130716517339910475",
+   "date": "2026-12-09T17:29:39Z",
+   "score": 4.17
+  },
+  {
+   "type": "post",
+   "id": "funny-2130763590978469972",
+   "author": "Gaetano",
+   "handle": "Gaetano2026",
+   "text": "Quite the interesting move in $GLD today\n\nWhat do we think? https://t.co/iHtD0mCuPe",
+   "url": "https://x.com/Gaetano2026/status/2130763590978469972",
+   "date": "2026-12-09T20:36:42Z",
+   "score": 4.14
+  }
+ ],
+ "seconds": {
+  "items": [
+   {
+    "type": "post",
+    "id": "more-2130750896640323784",
+    "author": "Amazon Leo",
+    "handle": "AmazonLeo",
+    "text": "Next mission: Leo Falcon 4 (LF-04)\n\nLiftoff is set for Saturday, Dec. 19 at 3:53am ET from SLC-40 at Cape Canaveral Space Force Station, sending 24 Leo satellites to orbit on a @SpaceX Falcon 9 rocket.\n\nRead more: https://t.co/JWxNptU0JI https://t.co/5RYH17NT0c",
+    "url": "https://x.com/AmazonLeo/status/2130750896640323784",
+    "date": "2026-12-09T19:46:15Z",
+    "image_url": "https://pbs.twimg.com/media/HZHypVgWAAApbqz.jpg",
+    "image_alt": "A SpaceX Falcon 9 rocket lifts off from Cape Canaveral Space Force Station on Amazon’s KF-02 mission, trailing a bright plume of exhaust against a blue sky."
+   },
+   {
+    "type": "post",
+    "id": "more-2130838990442184927",
+    "author": "Ford Smith",
+    "handle": "fordsmith",
+    "text": "RT @Jason: 🚨 This is not a drill 🚨 \n\nWe need states to write their own AI laws and we must fight all federal mandates. \n\nBetter to lose a c…",
+    "url": "https://x.com/fordsmith/status/2130838990442184927",
+    "date": "2026-12-10T01:36:19Z"
+   },
+   {
+    "type": "post",
+    "id": "more-2130766555390812243",
+    "author": "Pavel Durov",
+    "handle": "durov",
+    "text": "AI lets you build an app in minutes.\n\nBut Apple can still take weeks/months to approve it.\n\nOn Telegram, you can launch and update Mini Apps instantly.\n\nUsers don't need to sign up. \n\nPayments and viral mechanics are already built in. https://t.co/ZvkCdsGTbX",
+    "url": "https://x.com/durov/status/2130766555390812243",
+    "date": "2026-12-09T20:48:29Z",
+    "image_url": "https://pbs.twimg.com/media/HZIA4aEaoAAF_YL.jpg",
+    "image_alt": ""
+   },
+   {
+    "type": "post",
+    "id": "more-2130805257701556555",
+    "author": "Daniel",
+    "handle": "danielisdizzy",
+    "text": "$CBRS is my favorite semiconductor stock to buy right now.\n\nThe market is massively underestimating the fast inference opportunity.\n\nBased on projected FY2028 revenues:\n\n• $CBRS: 3.44x P/S\n• $NVDA: 4.44x P/S\n• $AMD: 5.49x P/S\n\nCerebras trades at a 23% discount to Nvidia and a 37% discount to AMD, despite having far greater revenue growth potential than either.\n\nCerebras claims its chips deliver inference 13x faster than Nvidia's GPUs.\n\nFast inference will be one of the biggest growth markets in AI, and $CBRS will be its biggest beneficiary. …",
+    "url": "https://x.com/danielisdizzy/status/2130805257701556555",
+    "date": "2026-12-09T23:22:16Z",
+    "image_url": "https://pbs.twimg.com/media/HZIkDuAXUAA2Lm2.jpg",
+    "image_alt": ""
+   },
+   {
+    "type": "post",
+    "id": "more-2130719883520577554",
+    "author": "Riva",
+    "handle": "rivatez",
+    "text": "RT @nanransohoff: Intercept just launched a new Request for Proposals to better understand how different air cleaning technologies (like ai…",
+    "url": "https://x.com/rivatez/status/2130719883520577554",
+    "date": "2026-12-09T17:43:01Z"
+   },
+   {
+    "type": "post",
+    "id": "more-2130900798079184992",
+    "author": "christine",
+    "handle": "christineist",
+    "text": "RT @GoogleMagenta: Today we’re launching Magenta RealTime 3 (MRT3): a live accompaniment model that responds dynamically to your playing.…",
+    "url": "https://x.com/christineist/status/2130900798079184992",
+    "date": "2026-12-10T05:41:55Z"
+   },
+   {
+    "type": "post",
+    "id": "more-2130881929172201493",
+    "author": "Jim Liu",
+    "handle": "jiahanjimliu",
+    "text": "Nscale Monarch Site for $ANT Violates Environmental Violations\n\nThere's alot of post citing that Nscale is having trouble obtaining financing for their Monarch site for $ANT as an industry wide issue. This incident is a Nscale specific problem.\n\nNscale's Monarch Site using large reciprocating  engines. West Virgina Department of Envrionmental Protection has already cited that they would violate emissions limits for 5 measured pollutants (1, picture 1). …",
+    "url": "https://x.com/jiahanjimliu/status/2130881929172201493",
+    "date": "2026-12-10T04:26:56Z",
+    "image_url": "https://pbs.twimg.com/media/HZJoXcDa4AAPUBW.jpg",
+    "image_alt": ""
+   },
+   {
+    "type": "post",
+    "id": "more-2130793311766233305",
+    "author": "OpenClaw🦞",
+    "handle": "openclaw",
+    "text": "IT’S FINALLY HERE! 🦞\n\nYou can NOW use your Google AI Ultra subscription right inside OpenClaw (12.6+), officially supported by @GoogleDeepMind! https://t.co/Wi3nNb7wSi",
+    "url": "https://x.com/openclaw/status/2130793311766233305",
+    "date": "2026-12-09T22:34:48Z",
+    "image_url": "https://pbs.twimg.com/media/HZIWdbabwAAfuyf.jpg",
+    "image_alt": ""
+   }
+  ]
+ }
+}
