@@ -1,22 +1,22 @@
 {
  "format": "mediabot-latest/1",
  "paper": "field-notes",
- "date": "2026-12-11",
- "date_long": "Friday, December 11, 2026",
+ "date": "2026-12-12",
+ "date_long": "Saturday, December 12, 2026",
  "pages": {
   "print": 4,
-  "digital": 23
+  "digital": 20
  },
- "built_at": "2026-12-11T07:22:10-05:00",
- "words": 1837,
- "read_min": 8,
- "edition": "../2026-12-11/",
+ "built_at": "2026-12-12T07:23:46-05:00",
+ "words": 1340,
+ "read_min": 6,
+ "edition": "../2026-12-12/",
  "print_pdf": "print.pdf",
  "digital_pdf": "digital.pdf",
- "edition_print_pdf": "../2026-12-11/field-notes-2026-12-11-print.pdf",
+ "edition_print_pdf": "../2026-12-12/field-notes-2026-12-12-print.pdf",
  "email": "email.html",
  "absolute": {
-  "edition": "https://chrisjamesmedia.github.io/MediaBot/field-notes/2026-12-11/",
+  "edition": "https://chrisjamesmedia.github.io/MediaBot/field-notes/2026-12-12/",
   "print_pdf": "https://chrisjamesmedia.github.io/MediaBot/field-notes/latest/print.pdf",
   "digital_pdf": "https://chrisjamesmedia.github.io/MediaBot/field-notes/latest/digital.pdf"
  }

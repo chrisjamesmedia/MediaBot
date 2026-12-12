@@ -1,0 +1,393 @@
+{
+ "schema": 1,
+ "paper": "field-notes",
+ "date": "2026-12-12",
+ "sections": [
+  {
+   "id": "feed",
+   "items": [
+    {
+     "type": "post",
+     "id": "slow-2131419739704717522",
+     "author": "Joe Hudson",
+     "handle": "FU_joehudson",
+     "text": "Procrastination has 1% to do with how much time you have and 99% to do with the emotions you’re trying to avoid.\n\nYou tell yourself you “don’t have time” to catch up on finances.\n\nBut underneath, you're avoiding the anxiety you get when you open your bank account.",
+     "url": "https://x.com/FU_joehudson/status/2131419739704717522",
+     "date": "2026-12-11T16:04:00Z",
+     "group": "feed"
+    },
+    {
+     "type": "post",
+     "id": "slow-2131589878844674057",
+     "author": "Simon Sarris",
+     "handle": "simonsarris",
+     "text": "one of many reasons to show lots of affection to your spouse all the time is so that your children see it",
+     "url": "https://x.com/simonsarris/status/2131589878844674057",
+     "date": "2026-12-12T03:20:04Z",
+     "group": "feed"
+    },
+    {
+     "type": "post",
+     "id": "slow-2131597327291056190",
+     "author": "Pico Iyer",
+     "handle": "PicoIyer",
+     "text": "Our minds are essentially ceiling fans. They never stop instantly, but if you turn them off, slowly, they’ll slow down and slow down until at last the room is left in peace. That's why people believe in just sitting.",
+     "url": "https://x.com/PicoIyer/status/2131597327291056190",
+     "date": "2026-12-12T03:49:40Z",
+     "group": "feed"
+    },
+    {
+     "type": "post",
+     "id": "slow-2131474851819110524",
+     "author": "Chris Williamson",
+     "handle": "ChrisWillx",
+     "text": "“If you can’t be happy with a coffee, you won’t be happy with a yacht” — Naval Ravikant.",
+     "url": "https://x.com/ChrisWillx/status/2131474851819110524",
+     "date": "2026-12-11T19:43:00Z",
+     "group": "feed"
+    },
+    {
+     "type": "post",
+     "id": "slow-2131621097569444243",
+     "author": "Paul Millerd",
+     "handle": "p_millerd",
+     "text": "I think in this next chapter of my life, I definitely want to be more involved in mentoring and helping young people.\n\nWhile I’m pretty savvy in terms of navigating networks and institutions, I still don’t have a good feel for how I should actually make this happen\n\nI suspect there’s a huge opportunity in terms of matching people to opportunity. I guess the matching problem has always been hard but it feels like the whole world is increasingly illegible\n\nFrom the outside to many people, my path feels very risky. But also on this path you sort of get used to waiting around until interesting energy or paths emerge.  It’s weird and I think many more people are experiencing this.",
+     "url": "https://x.com/p_millerd/status/2131621097569444243",
+     "date": "2026-12-12T05:24:07Z",
+     "group": "feed"
+    },
+    {
+     "type": "post",
+     "id": "slow-2131625297204416662",
+     "author": "@ratlimit",
+     "handle": "ratlimit",
+     "text": "How did hats become cringe? An entire article of clothing, ubiquitous throughout history, now “too embarrassing” to wear.",
+     "url": "https://x.com/ratlimit/status/2131625297204416662",
+     "date": "2026-12-12T05:40:49Z",
+     "group": "feed"
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "items": [
+    {
+     "type": "post",
+     "id": "slow-2131106861067743671",
+     "author": "Dr. Rhonda Patrick",
+     "handle": "foundmyfitness",
+     "text": "I completed my first HYROX last week.\n\nEven after missing more than a month of training leading up to the race. The CrossFit I’ve been doing for the past couple of years gave me the foundation to show up and do it. I’m really proud of that.\n\nMy partner Hillary and I finished in 1 hour and 31 minutes, placing in the top third of women’s doubles.\n\nThe running, sled pull, and those final 100 wall balls were brutal... but it was so much fun.\n\nI want to keep being able to run, lift, carry, push, and pull as I age. That’s a big part of what draws me to HYROX and CrossFit. Having a competition to train for makes the training more fun and gives me a clear sense of what I need to work on next.\n\nI’m definitely doing another one.",
+     "url": "https://x.com/foundmyfitness/status/2131106861067743671",
+     "date": "2026-12-10T19:20:44Z",
+     "group": "science",
+     "image": {
+      "file": "images/slow-2131106861067743671.jpg",
+      "credit": "Photo: @foundmyfitness",
+      "alt": "Photo from @foundmyfitness’s post (first of 3)",
+      "w": 960,
+      "h": 642,
+      "kind": "photo",
+      "auto": true,
+      "print_file": "images/slow-2131106861067743671-print.jpg"
+     }
+    },
+    {
+     "type": "post",
+     "id": "slow-2131631254277628074",
+     "author": "New Scientist",
+     "handle": "newscientist",
+     "text": "Nobel prizewinning physicist Roger Penrose explains some of his bold ideas in an interview with New Scientist consultant Michael Brooks. One of these ideas is conformal cyclic cosmology, which suggests the big bang wasn't the beginning of the universe, but just one in an endless cycle of expansions, or \"aeons\".",
+     "url": "https://x.com/newscientist/status/2131631254277628074",
+     "date": "2026-12-12T06:04:29Z",
+     "group": "science"
+    },
+    {
+     "type": "post",
+     "id": "slow-2131524684940288308",
+     "author": "Smithsonian Magazine",
+     "handle": "SmithsonianMag",
+     "text": "While the centerpiece of the revamped gallery is a monumental, 4,300-year-old tomb, the museum is aiming to highlight the lives, relationships, desires and daily habits of everyday ancient Egyptians.",
+     "url": "https://x.com/SmithsonianMag/status/2131524684940288308",
+     "date": "2026-12-11T23:01:01Z",
+     "group": "science"
+    },
+    {
+     "type": "post",
+     "id": "slow-2131614020834656599",
+     "author": "Smithsonian Magazine",
+     "handle": "SmithsonianMag",
+     "text": "Scientists have never seen a cyclone—also called a hurricane or typhoon, depending on location—cross the Equator. But two of these swirling tropical storms, named Bertrand and Kaani, got awfully close to Earth’s midline in the Indian Ocean.",
+     "url": "https://x.com/SmithsonianMag/status/2131614020834656599",
+     "date": "2026-12-12T04:56:00Z",
+     "group": "science"
+    }
+   ]
+  },
+  {
+   "id": "ideas",
+   "items": [
+    {
+     "type": "post",
+     "id": "slow-2131464039717113952",
+     "author": "Robert Greene",
+     "handle": "RobertGreene",
+     "text": "Never be distracted by people’s glamorous portraits of themselves and their lives; search and dig for what really imprisons them.",
+     "url": "https://x.com/RobertGreene/status/2131464039717113952",
+     "date": "2026-12-11T19:00:02Z",
+     "group": "ideas"
+    },
+    {
+     "type": "post",
+     "id": "slow-2131486250913710085",
+     "author": "James Clear",
+     "handle": "JamesClear",
+     "text": "The difference between how I feel before my first set in the gym and how I feel after my first set is enormous.\n\nYou don't even need a full workout (or work session, etc.) to feel good again. You are 5 minutes away from putting your day on a completely different trajectory.",
+     "url": "https://x.com/JamesClear/status/2131486250913710085",
+     "date": "2026-12-11T20:28:17Z",
+     "group": "ideas"
+    },
+    {
+     "type": "post",
+     "id": "slow-2131516397906006161",
+     "author": "Paul Graham",
+     "handle": "paulg",
+     "text": "I've come to believe it's not merely harmless for a new startup to be dismissed by the clueless, but essential. In fact it's now a heuristic I sometimes use in generating ideas. What could you make that would be dismissed?",
+     "url": "https://x.com/paulg/status/2131516397906006161",
+     "date": "2026-12-11T22:28:05Z",
+     "group": "ideas"
+    },
+    {
+     "type": "post",
+     "id": "slow-2131469697300488623",
+     "author": "Paul Graham",
+     "handle": "paulg",
+     "text": "I talked to two people today about ideas that will change the world greatly for the better if they work. One was (and had to be) a startup, and one was (and had to be) a nonprofit. You really do need both.",
+     "url": "https://x.com/paulg/status/2131469697300488623",
+     "date": "2026-12-11T19:22:31Z",
+     "group": "ideas"
+    },
+    {
+     "type": "post",
+     "id": "slow-2131388663917375821",
+     "author": "Academy of American Poets",
+     "handle": "POETSorg",
+     "text": "12/11/26 “Late afternoon, crows spill\nover the edge of the forest”",
+     "url": "https://x.com/POETSorg/status/2131388663917375821",
+     "date": "2026-12-11T14:00:31Z",
+     "group": "ideas",
+     "image": {
+      "file": "images/slow-2131388663917375821.jpg",
+      "credit": "Photo: @POETSorg",
+      "alt": "\"Winter\" by Holly Karapetkova\nLate afternoon, crows spill\nover the edge of the forest\n \ntheir voices tangling\nthen pulling apart,\n \nthe birch tree’s bare twigs unwinding\nlike ribbons against the sky.\n \nListening, I learn to be alone\neven in a flock.",
+      "w": 960,
+      "h": 1200,
+      "kind": "photo",
+      "auto": true,
+      "print_file": "images/slow-2131388663917375821-print.jpg"
+     }
+    },
+    {
+     "type": "post",
+     "id": "slow-2131388787322454195",
+     "author": "Ryan Holiday",
+     "handle": "RyanHoliday",
+     "text": "When everyone else is scared and tempted, we will be virtuous",
+     "url": "https://x.com/RyanHoliday/status/2131388787322454195",
+     "date": "2026-12-11T14:01:00Z",
+     "group": "ideas"
+    }
+   ]
+  },
+  {
+   "id": "faith",
+   "items": [
+    {
+     "type": "passage",
+     "id": "fn-bible-colossians-3-12-15",
+     "text": "Put on therefore, as the elect of God, holy and beloved, bowels of mercies, kindness, humbleness of mind, meekness, longsuffering; Forbearing one another, and forgiving one another, if any man have a quarrel against any: even as Christ forgave you, so also do ye. And above all these things put on charity, which is the bond of perfectness. And let the peace of God rule in your hearts, to the which also ye are called in one body; and be ye thankful.",
+     "author": "The Bible",
+     "work": "Colossians 3:12–15",
+     "translation": "KJV",
+     "kind": "scripture",
+     "group": "faith"
+    },
+    {
+     "type": "passage",
+     "id": "fn-bible-habakkuk-3-17-18",
+     "text": "Although the fig tree shall not blossom, neither shall fruit be in the vines; the labour of the olive shall fail, and the fields shall yield no meat; the flock shall be cut off from the fold, and there shall be no herd in the stalls: Yet I will rejoice in the LORD, I will joy in the God of my salvation.",
+     "author": "The Bible",
+     "work": "Habakkuk 3:17–18",
+     "translation": "KJV",
+     "kind": "scripture",
+     "group": "faith"
+    },
+    {
+     "type": "post",
+     "id": "slow-2131407062903005644",
+     "author": "Bishop Robert Barron",
+     "handle": "BishopBarron",
+     "text": "Friends, hope has little to do with conventional optimism. \n\nAn optimist might think that God’s existence is irreconcilable with evil, but a person of hope never assents to such a naive proposition. \n\nTo hope, in the theological sense, is to know that God is the sovereign master of the universe and hence that the drama of both nature and history is, at the end of the day and despite all darkness, a divine comedy. \n\nWhen the great English mystic Julian of Norwich said “All will be well, all manner of things will be well,” she was not chirping optimistically about the disappearance of evil; she was exhibiting hope that God’s triumph is assured.",
+     "url": "https://x.com/BishopBarron/status/2131407062903005644",
+     "date": "2026-12-11T15:13:38Z",
+     "group": "faith"
+    },
+    {
+     "type": "post",
+     "id": "slow-2131433899926434193",
+     "author": "Desiring God",
+     "handle": "desiringGod",
+     "text": "“I will put my Spirit within you, and cause you to walk in my statutes and be careful to obey my rules.” —Ezekiel 36:27",
+     "url": "https://x.com/desiringGod/status/2131433899926434193",
+     "date": "2026-12-11T17:00:16Z",
+     "group": "faith"
+    },
+    {
+     "type": "post",
+     "id": "slow-2131373558026637664",
+     "author": "Ligonier Ministries",
+     "handle": "Ligonier",
+     "text": "“Faith is not something that is naturally exercised by a fallen human being.” —@RCSproul\n\nFrom ‘What is Faith?’",
+     "url": "https://x.com/Ligonier/status/2131373558026637664",
+     "date": "2026-12-11T13:00:29Z",
+     "group": "faith"
+    },
+    {
+     "type": "post",
+     "id": "slow-2131373509888667656",
+     "author": "Chuck Swindoll",
+     "handle": "chuckswindoll",
+     "text": "God is never late. He is also rarely early.\n\nThat gap is where most of our frustration lives. We want the promise and the timeline, and He only ever guarantees the first one. Eight hundred years passed between Isaiah's prediction and that cry in Bethlehem. Nobody would call it slow now.\n\n\"The Lord is not slow about His promise, as some count slowness.\" (2 Peter 3:9)",
+     "url": "https://x.com/chuckswindoll/status/2131373509888667656",
+     "date": "2026-12-11T13:00:18Z",
+     "group": "faith"
+    },
+    {
+     "type": "post",
+     "id": "slow-2131407169455083899",
+     "author": "Timothy Keller (1950-2023)",
+     "handle": "timkellernyc",
+     "text": "Our pleasure and our duty,\nThough opposite before;\nSince we have seen his beauty,\nAre joined to part no more:\n\nIt is our highest pleasure,\nNo less than duty’s call;\nTo love him beyond measure,\nAnd serve him with our all.\n\n- John Newton",
+     "url": "https://x.com/timkellernyc/status/2131407169455083899",
+     "date": "2026-12-11T15:14:03Z",
+     "group": "faith"
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "items": [
+    {
+     "type": "post",
+     "id": "slow-2131689012998082865",
+     "author": "Massimo",
+     "handle": "Rainmaker1973",
+     "text": "In linear regression, the observations (dots) are assumed to be the result of random deviations (strings) from an underlying relationship (stick). A simple but highly visual practical implementation of the \"line of best fit\"",
+     "url": "https://x.com/Rainmaker1973/status/2131689012998082865",
+     "date": "2026-12-12T09:54:00Z",
+     "group": "people",
+     "image": {
+      "file": "images/slow-2131689012998082865.jpg",
+      "credit": "Video still: @Rainmaker1973",
+      "alt": "Video still from @Rainmaker1973’s post",
+      "w": 884,
+      "h": 720,
+      "kind": "video",
+      "auto": true
+     }
+    },
+    {
+     "type": "post",
+     "id": "slow-2131705649721401626",
+     "author": "Massimo",
+     "handle": "Rainmaker1973",
+     "text": "Riyadh—meaning “gardens”—is Saudi Arabia’s capital, now home to ~8M people (up from just 27K in the 1930s).\n\nBuilt in the heart of the desert, it relies on desalination plants nearly 500 km away for its water supply.",
+     "url": "https://x.com/Rainmaker1973/status/2131705649721401626",
+     "date": "2026-12-12T11:00:06Z",
+     "group": "people"
+    }
+   ]
+  },
+  {
+   "id": "craft",
+   "items": [
+    {
+     "type": "post",
+     "id": "slow-2130409297855267056",
+     "author": "smitten kitchen",
+     "handle": "smittenkitchen",
+     "text": "An unholy, resistance-melting aroma of bubbling cheese wafting from a lightweight custard with a burnished, nearly crisp top — oh and cauliflower and caramelized onions tucked underneath too. Serve with a big green salad.",
+     "url": "https://x.com/smittenkitchen/status/2130409297855267056",
+     "date": "2026-12-08T21:08:52Z",
+     "group": "craft",
+     "image": {
+      "file": "images/slow-2130409297855267056.jpg",
+      "credit": "Photo: @smittenkitchen",
+      "alt": "Photo from @smittenkitchen’s post",
+      "w": 960,
+      "h": 637,
+      "kind": "photo",
+      "auto": true
+     }
+    },
+    {
+     "type": "post",
+     "id": "slow-2131434511955120186",
+     "author": "Design Milk",
+     "handle": "designmilk",
+     "text": "At Aman’s East Cape resort, Elastic Architects lets the Baja Peninsula lead the design. A restrained material palette keeps the landscape in focus.",
+     "url": "https://x.com/designmilk/status/2131434511955120186",
+     "date": "2026-12-11T17:02:42Z",
+     "group": "craft"
+    },
+    {
+     "type": "post",
+     "id": "slow-2131179605671498098",
+     "author": "Simon Sarris",
+     "handle": "simonsarris",
+     "text": "my office hours are OPEN\n\nWhat do you need feedback or advice on, what questions do you have, what secret trouble stirs thy breast",
+     "url": "https://x.com/simonsarris/status/2131179605671498098",
+     "date": "2026-12-11T00:09:48Z",
+     "group": "craft"
+    }
+   ]
+  },
+  {
+   "id": "humor",
+   "items": [
+    {
+     "type": "post",
+     "id": "slow-2131101741680566453",
+     "author": "Design Milk",
+     "handle": "designmilk",
+     "text": "Helle Mardahl brings her candy-colored world to Play-Doh in a monumental floral installation, making a strong case for play as a serious design language.",
+     "url": "https://x.com/designmilk/status/2131101741680566453",
+     "date": "2026-12-10T19:00:23Z",
+     "group": "humor"
+    },
+    {
+     "type": "post",
+     "id": "slow-2131511680181874921",
+     "author": "Dad Jokes",
+     "handle": "Dadsaysjokes",
+     "text": "The people aimlessly walking around in the parking lot, looking for their cars that they parked only ten minutes ago...\n\nYou are my people!",
+     "url": "https://x.com/Dadsaysjokes/status/2131511680181874921",
+     "date": "2026-12-11T22:09:20Z",
+     "group": "humor"
+    }
+   ]
+  }
+ ],
+ "joke": {
+  "type": "joke",
+  "id": "joke-post-2131511680181874921",
+  "text": "The people aimlessly walking around in the parking lot, looking for their cars that they parked only ten minutes ago...\n\nYou are my people!",
+  "author": "Dad Jokes",
+  "handle": "Dadsaysjokes",
+  "where": "on X, @Dadsaysjokes",
+  "source": "a post by @Dadsaysjokes",
+  "post_id": "2131511680181874921"
+ },
+ "coverage": "28 posts from 23 voices and 2 passages of Scripture and one credited joke, December 8 to December 12, 2026. About 6 minutes.",
+ "words": 1364,
+ "description": "A calm 6-minute read: Your Feed, Nature, Ideas, Biblical, People, Craft, Light. Ends with a real, credited joke."
+}
