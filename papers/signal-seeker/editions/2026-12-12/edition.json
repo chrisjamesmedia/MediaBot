@@ -1,0 +1,1174 @@
+{
+ "schema": 1,
+ "paper": "signal-seeker",
+ "date": "2026-12-12",
+ "coverage": "Covering roughly Dec 11–12, 2026, from his X lists, home timeline and saved posts. Compiled Saturday morning, ET.",
+ "sections": [
+  {
+   "id": "front",
+   "items": [
+    {
+     "type": "story",
+     "id": "openai-astra-day",
+     "headline": "OpenAI's GPT-6.3 Astra lands, and the feed is impressed",
+     "summary": "OpenAI's Tibo Sottiaux marked \"GPT-6.3 Astra day\" and says the model responds well to time limits: tell it you need something in two minutes, or that it can take 20 and polish. Builders piled in: Greg Isenberg had it invent and demo a soda brand, Alex Finn calls it the best model he has used, and Serenity says it is the best he has tried for financial research.",
+     "sources": [
+      {
+       "name": "@thsottiaux on X",
+       "url": "https://x.com/thsottiaux/status/2131602423676641488"
+      },
+      {
+       "name": "@thsottiaux on X",
+       "url": "https://x.com/thsottiaux/status/2131634402371518654"
+      },
+      {
+       "name": "@gregisenberg on X",
+       "url": "https://x.com/gregisenberg/status/2131501087408407006"
+      },
+      {
+       "name": "@aleabitoreddit on X",
+       "url": "https://x.com/aleabitoreddit/status/2131565766101307670"
+      }
+     ]
+    },
+    {
+     "type": "story",
+     "id": "openai-ipo-revenue",
+     "headline": "OpenAI eyes a first-half 2027 IPO as a report says enterprise revenue missed",
+     "summary": "Per posts citing Business Insider, OpenAI is targeting an IPO in the first half of 2027. The same evening, posts citing The Wall Street Journal and internal documents said revenue from major customers fell in November and enterprise product revenue missed its target by 42%. Zephyr quotes the Journal: price cuts earlier in the year slowed revenue growth.",
+     "sources": [
+      {
+       "name": "@jukan05 on X",
+       "url": "https://x.com/jukan05/status/2131512698559250778"
+      },
+      {
+       "name": "@jukan05 on X",
+       "url": "https://x.com/jukan05/status/2131533716837249419"
+      },
+      {
+       "name": "@zephyr_z9 on X",
+       "url": "https://x.com/zephyr_z9/status/2131644752919675278"
+      }
+     ]
+    },
+    {
+     "type": "post",
+     "id": "x-2131571723019735066",
+     "author": "Alexandr Wang",
+     "handle": "alexandr_wang",
+     "text": "ICYMI:\n\nthe GPT moment for brain modeling: universal brain model\n\nfrom the formidable MSL FAIR Brain &amp; AI team https://t.co/DLsHlieDup",
+     "url": "https://x.com/alexandr_wang/status/2131571723019735066",
+     "date": "2026-12-12T02:07:56Z",
+     "quoted": {
+      "author": "Jean-Rémi King",
+      "handle": "JeanRemiKing",
+      "text": "We're very happy to release Universal Brain Model 🧠\n\nA single foundation model to scale with human brain activity: trained on >100k hours of EEG, MEG, intracranial, fMRI & fNIRS recordings, it ranks first on every device of NeuralBench.\n\n🔍 Demo: https://t.co/R7UrObqSS2\n📄 Paper: https://t.co/ca7s3HIO46\n💻 Code: https://t.co/R194J7clqk\n🤗 Weights: https://t.co/cNB78cwwZj\n📊 Benchmark: https://t.co/NyzqznYBC8\n🧵Thread:👇",
+      "url": "https://x.com/JeanRemiKing/status/2130621090518974743"
+     }
+    }
+   ]
+  },
+  {
+   "id": "feed",
+   "items": [
+    {
+     "type": "post",
+     "id": "feed-2131531960262475960",
+     "author": "Paradis",
+     "handle": "ParadisLabs",
+     "text": "Recommended reading for the weekend:\n\n1. @jpmorgan — Outlook 2027: The Price of Progress\n2. @saranormous — AI is too important to leave to a few companies\n3. @jasonzweigwsj — Lessons From My Years of Conversation With Warren Buffett\n4. @jpmorgan — Patchmageddon: The race to patch software vulnerabilities before zero-day cyber-exploitations proliferate\n5. @KobeissiLetter — -$6 Trillion In 45 Days: Is This A \"Bubble\" Or An Opportunity?\n6. @satyanadella — The Two Frontiers of Intelligence\n\nHope everyone has a great weekend! 🙏",
+     "url": "https://x.com/ParadisLabs/status/2131531960262475960",
+     "date": "2026-12-11T23:29:55Z"
+    },
+    {
+     "type": "post",
+     "id": "feed-2131515925362786515",
+     "author": "DVB",
+     "handle": "DeepValueBagger",
+     "text": "I just kicked off an hour long coding task on Claude code. If you're just babysitting the whole thing on every task, then you're doing it wrong. You guys want to know the secret?\n\nYou need the skill to build a really big and complete plan, split into multiple chunks, and make sure you have unit test, integrated test, and live testing, review your own code, and validate all your results. …",
+     "url": "https://x.com/DeepValueBagger/status/2131515925362786515",
+     "date": "2026-12-11T22:26:12Z"
+    },
+    {
+     "type": "post",
+     "id": "feed-2131518540398428229",
+     "author": "Fireside Alpha",
+     "handle": "firesidealpha",
+     "text": "Jim Chanos reveals a major bank CEO told him AI added only about 1% to profits, against a trillion-dollar buildout\n\n\"I had a really interesting thing happen yesterday. I was at a luncheon with a major, major money center bank. They had their holiday lunch, and I was a guest. And the CEO quantified what AI was doing to their budget and to their P&L. And the numbers struck me as shockingly low.\"\n\n\"They were about 1% of his profits, was the rough back-of-the-envelope calculation. And he interestingly said that offsetting that was increased spending on cybersecurity due to AI threats.\" …",
+     "url": "https://x.com/firesidealpha/status/2131518540398428229",
+     "date": "2026-12-11T22:36:36Z"
+    },
+    {
+     "type": "post",
+     "id": "feed-2131636899504848927",
+     "author": "Austen Allred",
+     "handle": "Austen",
+     "text": "I’ve spent the past few months digging into the data being sold to the AI labs from every angle.\n\nHave never seen such poorly run businesses (with few exceptions.) Both operationally and data quality.\n\nAbsolute joke that these companies are doing as well as they are.\n\nCan’t last. https://t.co/B0t9ESOZ6z",
+     "url": "https://x.com/Austen/status/2131636899504848927",
+     "date": "2026-12-12T06:26:55Z",
+     "quoted": {
+      "author": "ellington",
+      "handle": "not_ellington",
+      "text": "The other issue w Mercor is the data is just so sketchy. So many people just use LLMs to accomplish the “human-data” tasks. Anyone buying these datasets is just buying Fable outputs (and the labs probably know this, hence why Mercor had to start selling to China) https://t.co/hNIF5kyylI",
+      "url": "https://x.com/not_ellington/status/2131589133193879892"
+     }
+    },
+    {
+     "type": "post",
+     "id": "feed-2131627931994845506",
+     "author": "Alex Finn",
+     "handle": "AlexFinn",
+     "text": "ChatGPT 6.3 Astra is simply the greatest AI model ever made\n\nIt's completely blown me away with its intelligence, eagerness, and how much of a joy it is to work with\n\nIn this video I cover EVERYTHING you need to know about getting the MOST out of this revolutionary model: https://t.co/FSECDtZWPv",
+     "url": "https://x.com/AlexFinn/status/2131627931994845506",
+     "date": "2026-12-12T05:51:17Z"
+    },
+    {
+     "type": "post",
+     "id": "feed-2131522069892374561",
+     "author": "SemiAnalysis",
+     "handle": "SemiAnalysis_",
+     "text": "Huawei showcased the OceanStor M900 at Huawei Connect 2026, branded as “Context Memory Storage”. It adds shared KV cache storage directly onto UnifiedBus, the same scale-up fabric as the Ascend NPUs and Kunpeng CPUs, for long-context and agentic inference. (1/3)🧵 https://t.co/WnlNj7GPLI",
+     "url": "https://x.com/SemiAnalysis_/status/2131522069892374561",
+     "date": "2026-12-11T22:50:37Z",
+     "image_url": "https://pbs.twimg.com/media/HZSwBufX0AAIbUp.jpg",
+     "image_alt": "",
+     "image": {
+      "file": "images/feed-2131522069892374561.jpg",
+      "credit": "Photo: @SemiAnalysis_",
+      "alt": "Photo from @SemiAnalysis_’s post",
+      "w": 960,
+      "h": 1280,
+      "kind": "photo",
+      "auto": true,
+      "print_file": "images/feed-2131522069892374561-print.jpg"
+     }
+    },
+    {
+     "type": "post",
+     "id": "feed-2131531447639195691",
+     "author": "Jukan",
+     "handle": "jukan05",
+     "text": "Honestly, do you think there are any meaningful barriers to switching from your current AI to a newer, better AI from another company? I’m not so sure there are.",
+     "url": "https://x.com/jukan05/status/2131531447639195691",
+     "date": "2026-12-11T23:27:53Z"
+    },
+    {
+     "type": "post",
+     "id": "feed-2131548149458354392",
+     "author": "Jim Liu",
+     "handle": "jiahanjimliu",
+     "text": "Previously Neoclouds were renting GPUs from banks aka financing the GPUs. Now they are renting from Nvidia. \n\nWe will watch the terms around end of life pricing if that is favorable but otherwise I don’t see how this impacts Neoclouds that don’t see to China. https://t.co/l7OvNOxfHD",
+     "url": "https://x.com/jiahanjimliu/status/2131548149458354392",
+     "date": "2026-12-12T00:34:15Z",
+     "quoted": {
+      "author": "Wall St Engine",
+      "handle": "wallstengine",
+      "text": "NVIDIA WILL RENT ITS AI CHIPS TO FOREIGN CUSTOMERS INSTEAD OF SELLING THEM, KEEPING OWNERSHIP SO IT CAN TRACK WHERE EVERY GPU IS\n\n$NVDA CEO JENSEN HUANG TELLS CONGRESS IT WOULD HAVE PREVENTED THE MEGASPEED CHIP DIVERSION",
+      "url": "https://x.com/wallstengine/status/2131098632363626796"
+     }
+    }
+   ]
+  },
+  {
+   "id": "x",
+   "items": [
+    {
+     "type": "post",
+     "id": "x-2131540696758964248",
+     "author": "David Senra",
+     "handle": "davidsenra",
+     "text": "OpenAI launched 11 years ago today. \n\nSam Altman on what the first day was like: \n\n11 or 12 of us showed up at  Greg Brockman's apartment.\n\nPeople look around the room and they're like, ‘Well, what do we do now?’ Someone says, ‘We should get a whiteboard.’\n\nThe  whiteboard comes. I look around again. What are we supposed to do now? And you just feel the energy in the room collapse.\n\nNone of us know what to do. It was not like building a product startup. It was not like, ‘Let's build this product and talk to customers.’ It's like, ‘Okay, we said we want to make AGI. Maybe we should write some papers? Okay, let's write some papers. Maybe we should think about some ideas? Okay, let's think about some ideas.’\n\nEverybody's got their moments of, ‘I have no idea what I'm doing.’ That was one of mine.’\n\nWe just launched this thing. None of us have any idea what we're going to do. So we did what we knew how to do, and eventually we figured out a lot of things didn't work.",
+     "url": "https://x.com/davidsenra/status/2131540696758964248",
+     "date": "2026-12-12T00:04:38Z"
+    },
+    {
+     "type": "post",
+     "id": "x-2131543199449837652",
+     "author": "Will Manidis",
+     "handle": "WillManidis",
+     "text": "the single greatest thing you can do to protect yourself from intelligence firm luxflation is simply cultivate taste that’s different than the blob https://t.co/gms6m9JJKk",
+     "url": "https://x.com/WillManidis/status/2131543199449837652",
+     "date": "2026-12-12T00:14:35Z",
+     "quoted": {
+      "author": "Matt Turck",
+      "handle": "mattturck",
+      "text": "New level of success in tech unlocked: are you even adorable https://t.co/lIRnTYoFZU",
+      "url": "https://x.com/mattturck/status/2131484834409111726"
+     }
+    },
+    {
+     "type": "post",
+     "id": "x-2131504806284214575",
+     "author": "a16z",
+     "handle": "a16z",
+     "text": "How much does it cost to put AI to work?\n\nPer million tokens, task by task:\n- Embedding text for search ~$0.05\n- Sorting and tagging data ~$0.10\n- Debugging code ~$0.12\n- Answering questions from documents ~$0.16\n- Resolving customer issues ~$0.19\n- Extracting data ~$0.23\n- Writing database queries ~$0.24\n- Making charts ~$0.24\n- Drafting text ~$0.25\n- Analyzing data ~$0.28\n- Evaluating outputs ~$0.32\n- Translating and localizing ~$0.32\n- Creative writing ~$0.34\n- Math and logic problems ~$1\n- Generating and editing images ~$3\n- Generating video ~$6\n\nThat spread is over 100x from top to bottom\n\nCharts of the Week: https://t.co/v0hKiKTSSk",
+     "url": "https://x.com/a16z/status/2131504806284214575",
+     "date": "2026-12-11T21:42:01Z",
+     "image": {
+      "file": "images/x-2131504806284214575.jpg",
+      "credit": "Photo: @a16z",
+      "alt": "Photo from @a16z’s post",
+      "w": 960,
+      "h": 930,
+      "kind": "photo",
+      "auto": true
+     }
+    },
+    {
+     "type": "post",
+     "id": "x-2131527487356285028",
+     "author": "Demis Hassabis",
+     "handle": "demishassabis",
+     "text": "Glasses have always felt like one of the most natural ways to experience Gemini - excited to see our intelligent eyewear out in the world. Congrats to all the teams &amp; partners!! 👓 https://t.co/yL8XUmKSVB",
+     "url": "https://x.com/demishassabis/status/2131527487356285028",
+     "date": "2026-12-11T23:12:09Z",
+     "quoted": {
+      "author": "Google Gemini",
+      "handle": "GeminiApp",
+      "text": "Hands-free help from Gemini, now in a pair of glasses. 👓\n\nIntelligent eyewear, made in partnership with @_GentleMonster_, @WarbyParker, and @SamsungMobile,  starts hitting shelves today.\n\nA few things to try first ↓",
+      "url": "https://x.com/GeminiApp/status/2131049150938845451"
+     }
+    },
+    {
+     "type": "post",
+     "id": "x-2131587047588876386",
+     "author": "Nic Cruz Patane",
+     "handle": "niccruzpatane",
+     "text": "Tesla’s Cybercab @Robotaxi fleet growth has been so impressive. \n\n• Number of Cybercabs at launch (Sept 3rd): 45\n\n• Number of Cybercabs today: 1,776\n\n39x growth in just 99 days. It’s game over. https://t.co/f5EfPsfq1q",
+     "url": "https://x.com/niccruzpatane/status/2131587047588876386",
+     "date": "2026-12-12T03:08:49Z"
+    },
+    {
+     "type": "post",
+     "id": "x-2131589878844674057",
+     "author": "Simon Sarris",
+     "handle": "simonsarris",
+     "text": "one of many reasons to show lots of affection to your spouse all the time is so that your children see it https://t.co/nU9gI7vguJ",
+     "url": "https://x.com/simonsarris/status/2131589878844674057",
+     "date": "2026-12-12T03:20:04Z",
+     "quoted": {
+      "author": "Brittany Hugoboom",
+      "handle": "BritHugoboom",
+      "text": "Everyone has opinions on parenting, but the one thing I’ve consistently observed is that having parents who are in love is one of the greatest life hacks a child can have.",
+      "url": "https://x.com/BritHugoboom/status/2131569452239946238"
+     }
+    }
+   ]
+  },
+  {
+   "id": "goats",
+   "items": [
+    {
+     "type": "post",
+     "id": "x-2131411653769974205",
+     "author": "Gavin Baker",
+     "handle": "GavinSBaker",
+     "text": "Open-source is profoundly American.\n\nFreedom of speech and freedom of religion are foundational to our country. Every American is free to choose their own values rather than having them mandated by the state or a handful of institutions. Americans can be Baptist, Catholic, Episcopalian, Muslim, Jewish, Buddhist, Hindu, Agnostic, Atheist and that is beautiful.\n\nOpen-source is the only way to make sure that Americans continue to enjoy this freedom.\n\nI do not want to live in a world where 2-3 companies get to choose which values are embedded in the AI models that increasingly shape our lives, culture, media, education and government. Everything about the world and America will be shaped by AI and we want a rich diversity of AIs that reflect the rich diversity of American values.\n\nI want a “Baker Family AI” that reflects our own family values for my daughter. Open-source is the only way this is possible. We need models we can inspect, fine-tune and run on our own terms.\n\nOpen source is fundamentally about freedom and is the only way to fight p(Orwell).\n\nAnd ironically, open-source is also the best way to keep America safe from cyberattacks: every major cybersecurity company supports open-source for this reason.",
+     "url": "https://x.com/GavinSBaker/status/2131411653769974205",
+     "date": "2026-12-11T15:31:52Z"
+    },
+    {
+     "type": "post",
+     "id": "x-2131707875428831390",
+     "author": "Serenity",
+     "handle": "aleabitoreddit",
+     "text": "Elon Musk has now stated that the probability of Artificial Superintelligence by 2028 is ~100%.\n\nUS hyperscalers from $GOOGL to $AMZN likely see a similar vision (maybe different timeframe) as well: \n\nSo I think the world will enter into the Golden Era of Bottlenecks as the richest companies in the world fight over the same limited components...\n\nthat start to converge across compute buildouts, space, physical AI, to medical discovery.",
+     "url": "https://x.com/aleabitoreddit/status/2131707875428831390",
+     "date": "2026-12-12T11:08:57Z",
+     "quoted": {
+      "author": "Serenity",
+      "handle": "aleabitoreddit",
+      "text": "Elon suggested memory prices are more durable than markets expect ($MU to $SKHY).\n\nIf we look at the actual procurement patterns:\n\n- Alibaba, Tencent and ByteDance, now pursuing Korean memory LTAs with Samsung / SK Hynix into 2035 (source: KeyBanc)\n- Google pursuing memory LTAs into 2035.\n- Existing hyperscaler LTAs into 2030 w/ Micron + Samsung Electronics, with price floors.  \n- Apple looking for multi-year DRAM agreement for 4-5Y with Samsung Electronics just last month\n\nIt doesn't look anyone is actually confident about future supply (and subsequent prices normalizing); Chinese big tech and Apple procurement patterns speak wonders here despite all the narratives flying around.\n\nRegardless, even if gross margins moderate, I'd expect duration of high earnings to matter more to memory makers on the longer horizon. \n\nValuations dropping tend to make their buybacks more impactful. \n\nElon: \"The PE ratios of memory makers suggest that [RAM price will fall] will happen, but the market is often wrong\"",
+      "url": "https://x.com/aleabitoreddit/status/2131183143814357063"
+     },
+     "image": {
+      "file": "images/x-2131707875428831390.jpg",
+      "credit": "Photo: @aleabitoreddit",
+      "alt": "Photo from @aleabitoreddit’s post",
+      "w": 960,
+      "h": 657,
+      "kind": "photo",
+      "auto": true
+     }
+    },
+    {
+     "type": "post",
+     "id": "x-2131365636894765068",
+     "author": "Paradis",
+     "handle": "ParadisLabs",
+     "text": "I am quite concerned for the Software industry.\n\nLarge multinational corporations (MNCs) that buy Software from companies like a Salesforce or a Workday are currently in their year-end renewal periods.\n\nBased on my conversations and feedback, it seems like CTOs are being \"forced\" to allocate a larger chunk of their IT budgets to building/buying lightweight AI-native solutions in-house...plus bolstering their cybersecurity.\n\nThis takes some of the pie away from Software spend which has traditionally been a major \"wallet emptier\" at MNCs.\n\nIn addition, it seems like hiring at various MNCs that I track is/will slow down further, with some even trimming excess fat off the edges.\nSurely this is another reason why the seat-based pricing model employed by Software companies is a negative to their long-term earnings outlook...\n\nIf their customers aren't growing headcount, then how can the Software companies sell more licenses?\n\nLastly, I'm not sure if Anthropic or OpenAI will sell a Salesforce alternative (for example), but this concern should also be factored in...especially if they can sell their own hypothetical software solutions for cheaper.\n\n***I think AI-native Software companies will thrive, but bloated beheamoths may very well see some earnings erosion in the coming quarters & years.",
+     "url": "https://x.com/ParadisLabs/status/2131365636894765068",
+     "date": "2026-12-11T12:29:01Z"
+    }
+   ]
+  },
+  {
+   "id": "investments",
+   "items": [
+    {
+     "type": "post",
+     "id": "x-2131654563707097341",
+     "author": "Daniel Romero",
+     "handle": "HyperTechInvest",
+     "text": "The fact that memory makers are not down more is very telling\n\nThink about it: a capital-light business like $NVDA is down 50%, yet $MU is down 40%\n\nIf we’re at peak earnings, you’d expect Micron to get crushed much harder\n\nHowever, not even the market really believes that\n\nThe reason is simple: facts are clashing with the narrative\n\nIf Micron went down much further, the amount of shares it could buy back with its 2026 and 2027 free cash flow would be insane\n\nWe’re talking about 25% of its market cap at today’s prices\n\nOver 30% if you include the net cash on its balance sheet\n\nNow imagine its valuation went down even further\n\nDo you think it makes any sense for Micron to be able to buy back 40–50% of its outstanding shares?\n\nIt doesn’t, and the market won’t allow it\n\nThe strength of 2027 earnings is so certain that, unless you price in heavy losses after 2027, it becomes very difficult to justify a significantly lower market cap\n\nAnd when you factor in LTAs, you’d need a massive shift in industry demand for that to happen\n\nAI needs memory, and more of it with each generation. It’s a central component in scaling both training and inference, and if it weren’t as crucial as it is, you can be sure AI companies wouldn’t be paying such premiums\n\nIn fact, memory is only becoming more important, and memory makers themselves are turning into advanced R&D labs, pushing the limits of their technologies and ushering in an era of product differentiation that will gradually erode the industry’s infamous commoditization\n\nRight now, the market doesn’t know what to do with memory\n\nMicron has been hovering around the same price level for over a month\n\nIf you ask me, it has already been sold off as much as it can be\n\nThe same applies to other memory makers\n\nOne of the clearest cases of a disconnect between price and fundamentals, brought to you by sentiment and narrative",
+     "url": "https://x.com/HyperTechInvest/status/2131654563707097341",
+     "date": "2026-12-12T07:37:06Z",
+     "image": {
+      "file": "images/x-2131654563707097341.jpg",
+      "credit": "Photo: @HyperTechInvest",
+      "alt": "Photo from @HyperTechInvest’s post",
+      "w": 960,
+      "h": 576,
+      "kind": "photo",
+      "auto": true
+     }
+    },
+    {
+     "type": "post",
+     "id": "x-2131581303535628693",
+     "author": "Fireside Alpha",
+     "handle": "firesidealpha",
+     "text": "Chamath says SpaceX is the only fully financed AI player, and when a neocloud blows up, Google and Nvidia are the backstop buying the capacity\n\n\"Look, Elon got into it back and forth on X, where people were saying, hey, you're just talking to your book. And he's like, look, I'm just stating the obvious, which is you have companies that have Niagara Falls of free cash flow who are seeing rising borrowing costs.\"\n\n\"And so if that's true, folks that are not Meta or Google are going to have to pay massively through their nose. And that's going to impact their ability to actually raise money, grow quickly, and then pay back all of this debt. And he's right. That's an accurate statement.\"\n\n\"So you've got to look at the folks that are fully financed here. SpaceX is fully financed. The Goog is fully financed. Amazon, Meta, and the neos are in a lot of trouble. But the neos touch everybody.\"\n\n\"And right now, when the neos get impaired abroad, at least, what's happening is there are two buyers. When a neo kind of, quote unquote, blows up, you know who buys the capacity? Google and Nvidia. They're the backstop. They're there in every single one, and they're just buying up all the compute.\"",
+     "url": "https://x.com/firesidealpha/status/2131581303535628693",
+     "date": "2026-12-12T02:46:00Z"
+    },
+    {
+     "type": "post",
+     "id": "x-2131679185202557079",
+     "author": "Babyfolio",
+     "handle": "babyfolio",
+     "text": "Neocloud sector is under fire.\n\nEveryone is getting shot at, people are saying they won't exist in 2028.\n\nWhat stance do you guys take on this?",
+     "url": "https://x.com/babyfolio/status/2131679185202557079",
+     "date": "2026-12-12T09:14:57Z"
+    },
+    {
+     "type": "post",
+     "id": "x-2131555113474859021",
+     "author": "Tevis",
+     "handle": "FunOfInvesting",
+     "text": "BREAKING: The Nasdaq-100 annual reconstitution is official.\n\n🟢 ADDED:\n• $ANT\n• $GM\n• $HLT\n• $KMB\n• $MDLN \n\n🔴 REMOVED:\n• $ALNY\n• $CRWV\n• $DXCM\n• $MCHP\n• $ODFL \n\n$NBIS has survived the reconstitution and will REMAIN in the Nasdaq-100, while CoreWeave is being removed.\nAll changes take effect before market open on December 21.",
+     "url": "https://x.com/FunOfInvesting/status/2131555113474859021",
+     "date": "2026-12-12T01:01:56Z"
+    }
+   ]
+  },
+  {
+   "id": "holdings",
+   "items": [
+    {
+     "type": "story",
+     "id": "nbis-ndx-stays",
+     "ticker": "NBIS",
+     "headline": "Nebius keeps its Nasdaq-100 seat; CoreWeave is removed",
+     "summary": "The Nasdaq-100's annual reconstitution was announced Friday evening. Nebius stays in the index, leaving it as the only neocloud in the Nasdaq-100; CoreWeave is among the five companies removed.",
+     "sources": [
+      {
+       "name": "@ren_stocks on X",
+       "url": "https://x.com/ren_stocks/status/2131568543590141990"
+      },
+      {
+       "name": "@FunOfInvesting on X",
+       "url": "https://x.com/FunOfInvesting/status/2131555113474859021"
+      }
+     ],
+     "image": {
+      "file": "images/nbis-ndx-stays.jpg",
+      "credit": "Photo: @ren_stocks",
+      "alt": "Photo from @ren_stocks’s post",
+      "w": 778,
+      "h": 358,
+      "kind": "photo",
+      "auto": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "items": [
+    {
+     "type": "post",
+     "id": "x-2131577539206230118",
+     "author": "SemiAnalysis",
+     "handle": "SemiAnalysis_",
+     "text": "🚨 DIRTY LOOPER ALERT🚨: Anthropic's internal model shows a sudden jump in no-CoT capabilities.\n\nThis is a telltale sign of a looped transformer. https://t.co/u6Zrv8bYX9",
+     "url": "https://x.com/SemiAnalysis_/status/2131577539206230118",
+     "date": "2026-12-12T02:31:02Z",
+     "image": {
+      "file": "images/x-2131577539206230118.jpg",
+      "credit": "Photo: @SemiAnalysis_",
+      "alt": "Photo from @SemiAnalysis_’s post",
+      "w": 960,
+      "h": 532,
+      "kind": "photo",
+      "auto": true
+     }
+    },
+    {
+     "type": "post",
+     "id": "x-2131563459997319417",
+     "author": "Nic Cruz Patane",
+     "handle": "niccruzpatane",
+     "text": "Tesla FSD is now officially available in 24 Countries. Tesla has just announced the rollout is coming soon to Chile, Colombia, Uruguay and Argentina!\n\n• U.S. 🇺🇸\n• Canada 🇨🇦\n• Mexico 🇲🇽\n• Puerto Rico 🇵🇷\n• The Netherlands 🇳🇱\n• Australia 🇦🇺\n• New Zealand 🇳🇿\n• South Korea 🇰🇷 (Partial Rollout)\n• China 🇨🇳 (Partial Rollout)\n• Lithuania 🇱🇹\n• Estonia 🇪🇪\n• Denmark 🇩🇰\n• Belgium 🇧🇪\n• Slovenia 🇸🇮\n• Czechia 🇨🇿\n• Croatia 🇭🇷\n• Slovakia 🇸🇰\n• Latvia 🇱🇻\n• Finland 🇫🇮\n• Italy 🇮🇹\n• Chile 🇨🇱 (New)\n• Colombia 🇨🇴 (New)\n• Uruguay 🇺🇾 (New)\n• Argentina 🇦🇷 (New)\n\nWe are at an inflection point in Tesla's Self-Driving history. The world has woken up.\n\n*Tesla FSD is called Tesla Assisted Driving in Europe, China, and other regions*",
+     "url": "https://x.com/niccruzpatane/status/2131563459997319417",
+     "date": "2026-12-12T01:35:06Z"
+    },
+    {
+     "type": "post",
+     "id": "x-2131580155449807057",
+     "author": "Fireside Alpha",
+     "handle": "firesidealpha",
+     "text": "David Sacks says open models are the antidote to concentration of power in AI, and he puts the odds of an Orwellian AI future at around 90%: \"I call it P(Orwell).\"\n\n\"Chamath is right that open source models offer better costs, more control, more customization, but that's not the reason why I support them. I support open source because open source is software freedom. You can run your own models on your own hardware, you can retain all of your data, and you're not subject to the whims and the control of a big tech company.\"\n\n\"And I think that this is the antidote. Open models are the antidote to what I think is the biggest risk of AI, which is concentration of power. Concentration of power in the hands of a very small number of big tech companies, concentration of power in the hands of a government that works hand in glove with those companies.\"\n\n\"They use this technology to constantly surveil us, to censor us, to control us, to introduce bias into the information we consume, potentially to brainwash our kids, and more generally to create an Orwellian society where, again, we're under the control of this central authority that's wrapped us in some sort of panopticon. I call it P(Orwell).\"\n\nJASON: \"Yes, instead of P(doom).\"\n\nSACKS: \"Yeah, people in tech are always debating P(doom), what's the odds of AI cause. I would say P(Orwell) is like 90%.\"",
+     "url": "https://x.com/firesidealpha/status/2131580155449807057",
+     "date": "2026-12-12T02:41:26Z"
+    }
+   ]
+  },
+  {
+   "id": "evergreen",
+   "items": [
+    {
+     "type": "evergreen",
+     "id": "ev-davidgeorge-venture-barbell",
+     "kind": "X Article",
+     "title": "The Venture Barbell is a Founder Preference",
+     "author": "David George",
+     "handle": "DavidGeorge83",
+     "date": "2026-12-08",
+     "url": "https://x.com/DavidGeorge83/status/2130353374969332203",
+     "summary": "a16z's David George argues that venture's split into megafunds and small funds is not a passive side effect of more money arriving. It is founders, venture's customers, choosing firms that do more than write checks: hiring, media, networks and board help. Capital is a commodity, he says, so everything around it has to adapt."
+    },
+    {
+     "type": "evergreen",
+     "id": "ev-serenity-supply-chain-color",
+     "kind": "Post",
+     "title": "Just to add random color",
+     "author": "Serenity",
+     "handle": "aleabitoreddit",
+     "date": "2026-12-07",
+     "url": "https://x.com/aleabitoreddit/status/2130085192387940411",
+     "summary": "A tour of the AI supply chain one component at a time: DRAM contract prices, hard-drive deals reaching into 2031, sharp MLCC price hikes, ABF substrate capacity, NAND and server CPUs. The point that lasts is that pricing and demand cycles are out of step with each other, even while the market trades the whole chain as one basket."
+    }
+   ]
+  },
+  {
+   "id": "passage",
+   "items": [
+    {
+     "type": "passage",
+     "id": "bank-016",
+     "text": "Courage is the most important of all the virtues because without courage, you can't practice any other virtue consistently.",
+     "author": "Maya Angelou",
+     "kind": "quote",
+     "label": "From your old quote bank"
+    }
+   ]
+  },
+  {
+   "id": "games",
+   "items": [
+    {
+     "type": "mathq",
+     "id": "mathq-2026-12-12",
+     "title": "Mental Math",
+     "problems": [
+      {
+       "q": "27 × 4",
+       "a": "108",
+       "how": "27 × 4 = 20 × 4 + 7 × 4 = 108"
+      },
+      {
+       "q": "45% of 380",
+       "a": "171",
+       "how": "10% is 38, so 45% = 4 × 38 + half of 38 = 171"
+      },
+      {
+       "q": "Fermi: a sheet of printer paper is about 0.1 mm thick. How tall is a stack of 40 reams of 500 sheets?",
+       "a": "about 2 m",
+       "how": "40 × 500 = 20,000 sheets × 0.1 mm = 2,000 mm = 2 m"
+      }
+     ]
+    },
+    {
+     "type": "wason",
+     "id": "wason-2026-12-12",
+     "title": "Four Cards",
+     "rule": "If a person is drinking beer, they must be over 21.",
+     "cards": [
+      "Drinking water",
+      "Age 17",
+      "Drinking beer",
+      "Age 25"
+     ],
+     "answer": "Drinking beer and Age 17",
+     "explanation": "Drinking beer could hide something that breaks the rule; Age 17 breaks it if the other side turns out to be Drinking beer. Age 25 can't break it (the rule never says only those cards have it), and Drinking water isn't covered by the rule at all. Most people pick the card that matches the rule's second half instead of the one that could falsify it. Most people get this version right and the letters-and-numbers version wrong, though the logic is identical."
+    },
+    {
+     "type": "crossword",
+     "id": "crossword-2026-12-12",
+     "title": "Mini Crossword",
+     "size": 5,
+     "cells": [
+      [
+       {
+        "b": true
+       },
+       {
+        "n": 1
+       },
+       {
+        "n": 2
+       },
+       {
+        "n": 3
+       },
+       {
+        "b": true
+       }
+      ],
+      [
+       {
+        "n": 4
+       },
+       {
+        "n": null
+       },
+       {
+        "n": null
+       },
+       {
+        "n": null
+       },
+       {
+        "n": 5
+       }
+      ],
+      [
+       {
+        "n": 6
+       },
+       {
+        "n": null
+       },
+       {
+        "n": null
+       },
+       {
+        "n": null
+       },
+       {
+        "n": null
+       }
+      ],
+      [
+       {
+        "n": 7
+       },
+       {
+        "n": null
+       },
+       {
+        "n": null
+       },
+       {
+        "n": null
+       },
+       {
+        "n": null
+       }
+      ],
+      [
+       {
+        "b": true
+       },
+       {
+        "n": 8
+       },
+       {
+        "n": null
+       },
+       {
+        "n": null
+       },
+       {
+        "b": true
+       }
+      ]
+     ],
+     "clues": {
+      "across": [
+       {
+        "n": 1,
+        "clue": "A teasing remark",
+        "len": 3,
+        "answer": "RIB"
+       },
+       {
+        "n": 4,
+        "clue": "The contestant you hope to defeat",
+        "len": 5,
+        "answer": "RIVAL"
+       },
+       {
+        "n": 6,
+        "clue": "Love intensely",
+        "len": 5,
+        "answer": "ADORE"
+       },
+       {
+        "n": 7,
+        "clue": "Become one",
+        "len": 5,
+        "answer": "MERGE"
+       },
+       {
+        "n": 8,
+        "clue": "The seed of the cereal grass",
+        "len": 3,
+        "answer": "RYE"
+       }
+      ],
+      "down": [
+       {
+        "n": 1,
+        "clue": "A clause that is appended to a legislative bill",
+        "len": 5,
+        "answer": "RIDER"
+       },
+       {
+        "n": 2,
+        "clue": "A shade of white the color of bleached bones",
+        "len": 5,
+        "answer": "IVORY"
+       },
+       {
+        "n": 3,
+        "clue": "A flatbottom boat for carrying heavy loads",
+        "len": 5,
+        "answer": "BARGE"
+       },
+       {
+        "n": 4,
+        "clue": "A tool for driving or forcing something by impact",
+        "len": 3,
+        "answer": "RAM"
+       },
+       {
+        "n": 5,
+        "clue": "The side of something that is sheltered from the wind",
+        "len": 3,
+        "answer": "LEE"
+       }
+      ]
+     },
+     "solution": [
+      "#RIB#",
+      "RIVAL",
+      "ADORE",
+      "MERGE",
+      "#RYE#"
+     ]
+    },
+    {
+     "type": "riddle",
+     "id": "riddle-2026-12-12",
+     "title": "Riddle",
+     "q": "What has a neck but no head?",
+     "a": "A bottle."
+    }
+   ]
+  }
+ ],
+ "funny_candidates": [
+  {
+   "type": "post",
+   "id": "funny-2131628105466871948",
+   "author": "Seattle.HODL",
+   "handle": "AnimalGlasswrks",
+   "text": "RT @elonmusk: Sew one button, doesn't make u a tailor; cook one meal, doesn't make u a chef; but f* one horse and u r a horsef*er for all o…",
+   "url": "https://x.com/AnimalGlasswrks/status/2131628105466871948",
+   "date": "2026-12-12T05:51:58Z",
+   "score": 11.18
+  },
+  {
+   "type": "post",
+   "id": "funny-2131556213309497780",
+   "author": "Joseph Norman",
+   "handle": "normonics",
+   "text": "No it isn't. You have no sense of the complexity of real, living biology if you think this. This is psychosis. https://t.co/JNEijDJjve",
+   "url": "https://x.com/normonics/status/2131556213309497780",
+   "date": "2026-12-12T01:06:18Z",
+   "score": 10.21
+  },
+  {
+   "type": "post",
+   "id": "funny-2131633808369967309",
+   "author": "Zephyr",
+   "handle": "zephyr_z9",
+   "text": "OpenAI's biggest marketing opportunity https://t.co/vnxOIHfA09",
+   "url": "https://x.com/zephyr_z9/status/2131633808369967309",
+   "date": "2026-12-12T06:14:38Z",
+   "score": 10.16
+  },
+  {
+   "type": "post",
+   "id": "funny-2131541771733844118",
+   "author": "Calley Means",
+   "handle": "calleymeans",
+   "text": "The mask is off. It’s a uniparty.",
+   "url": "https://x.com/calleymeans/status/2131541771733844118",
+   "date": "2026-12-12T00:08:55Z",
+   "score": 9.97
+  },
+  {
+   "type": "post",
+   "id": "funny-2131549661987250379",
+   "author": "İtz ₿ermuda 👑",
+   "handle": "ItzBermuda",
+   "text": "RT @elonmusk: @totristaokkj If SpaceX only achieved 80% growth, that would be a disappointment",
+   "url": "https://x.com/ItzBermuda/status/2131549661987250379",
+   "date": "2026-12-12T00:40:16Z",
+   "score": 9.49
+  },
+  {
+   "type": "post",
+   "id": "funny-2131537746040864817",
+   "author": "Irrational Analysis",
+   "handle": "insane_analyst",
+   "text": "I am quite bearish and this is so much worse than I thought lol. https://t.co/pq7Sn9DjQ7",
+   "url": "https://x.com/insane_analyst/status/2131537746040864817",
+   "date": "2026-12-11T23:52:55Z",
+   "score": 9.3
+  },
+  {
+   "type": "post",
+   "id": "funny-2131616741126193171",
+   "author": "Alexandr Wang",
+   "handle": "alexandr_wang",
+   "text": "fuck around find out https://t.co/tlC85rLuO5",
+   "url": "https://x.com/alexandr_wang/status/2131616741126193171",
+   "date": "2026-12-12T05:06:49Z",
+   "score": 9.17
+  },
+  {
+   "type": "post",
+   "id": "funny-2131514706691244142",
+   "author": "1howyoudoin🐭",
+   "handle": "1howudoin",
+   "text": "RT @RadioGenoa: This is how Hungary does it. No NGO. No welcome center. No hotel. Caught at the fence, sitting on the ground, waiting to be…",
+   "url": "https://x.com/1howudoin/status/2131514706691244142",
+   "date": "2026-12-11T22:21:22Z",
+   "score": 9.01
+  },
+  {
+   "type": "post",
+   "id": "funny-2131621162174042216",
+   "author": "@ratlimit",
+   "handle": "ratlimit",
+   "text": "Imagine showing this to someone in 2018 and telling them the company would even go on existing https://t.co/Fum1FzIcdV",
+   "url": "https://x.com/ratlimit/status/2131621162174042216",
+   "date": "2026-12-12T05:24:23Z",
+   "image_url": "https://pbs.twimg.com/media/HZUEzmcW4AAYAUc.jpg",
+   "image_alt": "",
+   "score": 8.8
+  },
+  {
+   "type": "post",
+   "id": "funny-2131556377160286360",
+   "author": "bubble boi",
+   "handle": "bubbleboi",
+   "text": "I quit engineering. https://t.co/jSvQ6ocAgy",
+   "url": "https://x.com/bubbleboi/status/2131556377160286360",
+   "date": "2026-12-12T01:06:57Z",
+   "score": 8.75
+  },
+  {
+   "type": "post",
+   "id": "funny-2131517340554502222",
+   "author": "Shan",
+   "handle": "13nerdyunicorns",
+   "text": "RT @its_The_Dr: Some companies are not who they pretend to be! https://t.co/eOtQMIrjfp",
+   "url": "https://x.com/13nerdyunicorns/status/2131517340554502222",
+   "date": "2026-12-11T22:31:50Z",
+   "score": 8.56
+  },
+  {
+   "type": "post",
+   "id": "funny-2131568980670239007",
+   "author": "Ren",
+   "handle": "ren_stocks",
+   "text": "$NBIS IS THE ONLY NEOCLOUD LEFT IN THE NASDAQ-100. https://t.co/x0u2makcJB",
+   "url": "https://x.com/ren_stocks/status/2131568980670239007",
+   "date": "2026-12-12T01:57:02Z",
+   "score": 8.53
+  },
+  {
+   "type": "post",
+   "id": "funny-2131570338811027962",
+   "author": "DVB",
+   "handle": "DeepValueBagger",
+   "text": "The project lasted for 5 hours 44 minutes. https://t.co/4pjVXH4Ebm https://t.co/y2Kd3Bt4Q2",
+   "url": "https://x.com/DeepValueBagger/status/2131570338811027962",
+   "date": "2026-12-12T02:02:26Z",
+   "image_url": "https://pbs.twimg.com/media/HZTb6gcWkAAQgQr.jpg",
+   "image_alt": "",
+   "score": 8.43
+  },
+  {
+   "type": "post",
+   "id": "funny-2131543409496367485",
+   "author": "ӾØ🖤",
+   "handle": "X0TICxo",
+   "text": "RT @_ayandamay: When I'm ordering pizza and one of my broke ass kids yells \"get wings\". https://t.co/pfgy6Jg6ww",
+   "url": "https://x.com/X0TICxo/status/2131543409496367485",
+   "date": "2026-12-12T00:15:25Z",
+   "image_url": "https://pbs.twimg.com/media/HZR9vMyXwAA-9o6.jpg",
+   "image_alt": "",
+   "score": 8.42
+  },
+  {
+   "type": "post",
+   "id": "funny-2131503699700613603",
+   "author": "Muse",
+   "handle": "Muse",
+   "text": "In case you blinked, here's what Muse got up to this week 🧵 https://t.co/967XDWXREG",
+   "url": "https://x.com/Muse/status/2131503699700613603",
+   "date": "2026-12-11T21:37:38Z",
+   "score": 8.31
+  },
+  {
+   "type": "post",
+   "id": "funny-2131542936534085699",
+   "author": "Kathi McMichael❤️🍊🇺🇸🐘",
+   "handle": "Daenae22",
+   "text": "RT @haveaconcern: Consider this: They stopped making pennies because it cost more to make them than they were worth: So why are we paying m…",
+   "url": "https://x.com/Daenae22/status/2131542936534085699",
+   "date": "2026-12-12T00:13:32Z",
+   "score": 8.07
+  },
+  {
+   "type": "post",
+   "id": "funny-2131582648468598970",
+   "author": "MDH man",
+   "handle": "mholman12",
+   "text": "RT @DiedSuddenly_: If someone ever gives you flack for not trusting vaccines, sow them this… https://t.co/xJhjpvPLUr",
+   "url": "https://x.com/mholman12/status/2131582648468598970",
+   "date": "2026-12-12T02:51:20Z",
+   "score": 8.01
+  },
+  {
+   "type": "post",
+   "id": "funny-2131565298830446720",
+   "author": "Kip Herriage",
+   "handle": "KHerriage",
+   "text": "RT @C_3C_3: Bill Gates’s last 4 sit down interviews…\n\nSquawk Box with Andrew Sorkin\nFUNDING: $4.4 million\n\nThe Economist with Zanny Beddoes…",
+   "url": "https://x.com/KHerriage/status/2131565298830446720",
+   "date": "2026-12-12T01:42:24Z",
+   "score": 7.77
+  },
+  {
+   "type": "post",
+   "id": "funny-2131665653337882896",
+   "author": "Holly Kesler",
+   "handle": "HollyKesler",
+   "text": "RT @DougAMacgregor: BREAKING:  White House orders all federal civilian agencies to locate and lock down all systems connected to the intern…",
+   "url": "https://x.com/HollyKesler/status/2131665653337882896",
+   "date": "2026-12-12T08:21:10Z",
+   "score": 7.52
+  },
+  {
+   "type": "post",
+   "id": "funny-2131558018202443899",
+   "author": "SandemanStocks",
+   "handle": "Sandeman52",
+   "text": "Some good perspective for all of us. https://t.co/4w48ZReOON",
+   "url": "https://x.com/Sandeman52/status/2131558018202443899",
+   "date": "2026-12-12T01:13:28Z",
+   "score": 7.41
+  },
+  {
+   "type": "post",
+   "id": "funny-2131718236643143837",
+   "author": "GREG ISENBERG",
+   "handle": "gregisenberg",
+   "text": "GPT 6.3 is probably the most creative model to ever exist\n\nMy first impressions: https://t.co/sdH8s899uA",
+   "url": "https://x.com/gregisenberg/status/2131718236643143837",
+   "date": "2026-12-12T11:50:07Z",
+   "score": 7.41
+  },
+  {
+   "type": "post",
+   "id": "funny-2131501817972580595",
+   "author": "Nous Research",
+   "handle": "NousResearch",
+   "text": "The redesigned Hermes Desktop app is packed with new features, customization enhancements, and performance upgrades to accelerate your agent work\n\nIt's intuitive to use, and more powerful than ever! https://t.co/wjwV4QY59X",
+   "url": "https://x.com/NousResearch/status/2131501817972580595",
+   "date": "2026-12-11T21:30:09Z",
+   "score": 7.4
+  },
+  {
+   "type": "post",
+   "id": "funny-2131518106489208994",
+   "author": "Peace_of_₿itcoin",
+   "handle": "BrianForsythica",
+   "text": "RT @BitcoinArchive: Hacked: U.S. Cyber Command, CIA, FBI, FinCEN, U.S. Air Force, U.S. State Dept., DHS, U.K. Dept. for Work and Pensions,…",
+   "url": "https://x.com/BrianForsythica/status/2131518106489208994",
+   "date": "2026-12-11T22:34:52Z",
+   "score": 7.12
+  },
+  {
+   "type": "post",
+   "id": "funny-2131569224502173881",
+   "author": "J.B.",
+   "handle": "VibeMarketer_",
+   "text": "people pay irrational money for work nobody else can copy\n\nmaster taste and you'll have zero competition\n\neverything you need is right here: https://t.co/lygGoJaW71",
+   "url": "https://x.com/VibeMarketer_/status/2131569224502173881",
+   "date": "2026-12-12T01:58:00Z",
+   "score": 6.84
+  },
+  {
+   "type": "post",
+   "id": "funny-2131569901655429287",
+   "author": "Sam Altman",
+   "handle": "sama",
+   "text": "GPT-5.2 launched a year ago today\n\n🫡",
+   "url": "https://x.com/sama/status/2131569901655429287",
+   "date": "2026-12-12T02:00:41Z",
+   "score": 6.77
+  },
+  {
+   "type": "post",
+   "id": "funny-2131531856948466014",
+   "author": "Nat Eliason",
+   "handle": "nateliason",
+   "text": "Have kids early and often.\n\nBaby girl #4 due June 2027! https://t.co/tDe6kMM4Lm",
+   "url": "https://x.com/nateliason/status/2131531856948466014",
+   "date": "2026-12-11T23:29:31Z",
+   "image_url": "https://pbs.twimg.com/media/HZS47UDXQAAyzmO.jpg",
+   "image_alt": "",
+   "score": 6.75
+  },
+  {
+   "type": "post",
+   "id": "funny-2131583709770072076",
+   "author": "Campbell",
+   "handle": "abcampbell",
+   "text": "what do people use to orchestrate agents across multiple local machines these days?",
+   "url": "https://x.com/abcampbell/status/2131583709770072076",
+   "date": "2026-12-12T02:55:33Z",
+   "score": 6.64
+  },
+  {
+   "type": "post",
+   "id": "funny-2131503356590100938",
+   "author": "Guy Swann",
+   "handle": "TheGuySwann",
+   "text": "RT @RandPaul: The U.S. Government brings in $5 trillion.\n\nWe spend $7 trillion.\n\nAnd we can’t even say we’re $2 trillion over budget - beca…",
+   "url": "https://x.com/TheGuySwann/status/2131503356590100938",
+   "date": "2026-12-11T21:36:16Z",
+   "score": 6.57
+  },
+  {
+   "type": "post",
+   "id": "funny-2131547918515757116",
+   "author": "Betirement",
+   "handle": "betirement",
+   "text": "RT @notthreadguy: so literally everything, in the world, is actively hacked except bitcoin am I understanding this correctly?",
+   "url": "https://x.com/betirement/status/2131547918515757116",
+   "date": "2026-12-12T00:33:20Z",
+   "score": 6.56
+  },
+  {
+   "type": "post",
+   "id": "funny-2131568138244493535",
+   "author": "Tesla Super Intelligence",
+   "handle": "TeslaSI",
+   "text": "FSD rolling out in Chile, Colombia, Uruguay &amp;  Argentina soon https://t.co/OgRUh4VzIO",
+   "url": "https://x.com/TeslaSI/status/2131568138244493535",
+   "date": "2026-12-12T01:53:41Z",
+   "score": 6.4
+  },
+  {
+   "type": "post",
+   "id": "funny-2131601345056739620",
+   "author": "Deirdre Bosa",
+   "handle": "dee_bosa",
+   "text": "Instinct CEO @noahrshinn says their serving costs are dropping 10x every 3 months: \"In 12 to 18 months from now, the cost to serve a personal assistant is going to be nearly negligible.\" https://t.co/LtIPgIxqhR",
+   "url": "https://x.com/dee_bosa/status/2131601345056739620",
+   "date": "2026-12-12T04:05:38Z",
+   "score": 6.33
+  },
+  {
+   "type": "post",
+   "id": "funny-2131508457530634636",
+   "author": "Jim Liu",
+   "handle": "jiahanjimliu",
+   "text": "Ben doesn't make these statements lightly. I believe OpenAI will be back in business! https://t.co/GBlIST8ySx",
+   "url": "https://x.com/jiahanjimliu/status/2131508457530634636",
+   "date": "2026-12-11T21:56:32Z",
+   "score": 6.26
+  },
+  {
+   "type": "post",
+   "id": "funny-2131571233640571270",
+   "author": "Matt James",
+   "handle": "MattJamesSC",
+   "text": "RT @TotalWine: The shelves are empty, but the conversation isn't over.\n\nAs our stores closed last night, our teams removed all THC beverage…",
+   "url": "https://x.com/MattJamesSC/status/2131571233640571270",
+   "date": "2026-12-12T02:05:59Z",
+   "score": 6.26
+  },
+  {
+   "type": "post",
+   "id": "funny-2131533104162775418",
+   "author": "Jason Luongo",
+   "handle": "JasonL_Capital",
+   "text": "Holy f*cking sh*t https://t.co/b7tur42mtc",
+   "url": "https://x.com/JasonL_Capital/status/2131533104162775418",
+   "date": "2026-12-11T23:34:28Z",
+   "score": 6.21
+  },
+  {
+   "type": "post",
+   "id": "funny-2131584839405240814",
+   "author": "Dumb Money",
+   "handle": "DumbMoneyTV",
+   "text": "The Game You Can't Lose 📈\n@DecodedGenius https://t.co/1Euwd3b1vi",
+   "url": "https://x.com/DumbMoneyTV/status/2131584839405240814",
+   "date": "2026-12-12T03:00:03Z",
+   "score": 6.07
+  },
+  {
+   "type": "post",
+   "id": "funny-2131524880655130678",
+   "author": "Noah",
+   "handle": "antibearthesis",
+   "text": "AI STOCKS ARE ABSOLUTELY FLYING!📈 https://t.co/oWuhdvQM7o",
+   "url": "https://x.com/antibearthesis/status/2131524880655130678",
+   "date": "2026-12-11T23:01:48Z",
+   "image_url": "https://pbs.twimg.com/media/HZSykv1WAAAp2Op.jpg",
+   "image_alt": "",
+   "score": 6.0
+  },
+  {
+   "type": "post",
+   "id": "funny-2131570969299063174",
+   "author": "Paul Millerd",
+   "handle": "p_millerd",
+   "text": "I suspect insurers will stop insuring humans at some point https://t.co/3NmZeKjZrA",
+   "url": "https://x.com/p_millerd/status/2131570969299063174",
+   "date": "2026-12-12T02:04:56Z",
+   "score": 5.99
+  },
+  {
+   "type": "post",
+   "id": "funny-2131588653818184030",
+   "author": "Nic Cruz Patane",
+   "handle": "niccruzpatane",
+   "text": "Tesla Robotaxis have taken over Austin, TX\n\nCybercabs look beautiful on the road.  https://t.co/iRO8hQyaG7",
+   "url": "https://x.com/niccruzpatane/status/2131588653818184030",
+   "date": "2026-12-12T03:15:12Z",
+   "score": 5.95
+  },
+  {
+   "type": "post",
+   "id": "funny-2131520402916626855",
+   "author": "middleclassparty",
+   "handle": "middle_class_us",
+   "text": "A starter home shouldn't require a CEO's salary.\n\nWe've completely lost our minds.",
+   "url": "https://x.com/middle_class_us/status/2131520402916626855",
+   "date": "2026-12-11T22:44:00Z",
+   "score": 5.94
+  },
+  {
+   "type": "post",
+   "id": "funny-2131516788546699732",
+   "author": "Bennett's Phylactery",
+   "handle": "extradeadjcb",
+   "text": "Used to be a labor talking point\n\nWalmart's workforce economics only make sense bc the taxpayer pays their workers' rent\n\nSome argue that this is good if it gives low-productivity workers \"the dignity of a job\", but that argument collapses with illegals \n\nPure globocorp vampirism https://t.co/S6jjAEnJVS",
+   "url": "https://x.com/extradeadjcb/status/2131516788546699732",
+   "date": "2026-12-11T22:29:38Z",
+   "score": 5.47
+  }
+ ],
+ "seconds": {
+  "items": [
+   {
+    "type": "post",
+    "id": "more-2131599590604628013",
+    "author": "Deirdre Bosa",
+    "handle": "dee_bosa",
+    "text": "\"The concentration of power and closed-sourceness is not [what we imagined]. The Attention Is All You Need paper itself and the code was open source. Imagine if Google didn't—even Google might not be using it right now.\"\n- Transformer co-author @ilblackdragon on today's closed-lab dominance",
+    "url": "https://x.com/dee_bosa/status/2131599590604628013",
+    "date": "2026-12-12T03:58:40Z"
+   },
+   {
+    "type": "post",
+    "id": "more-2131534810145280457",
+    "author": "Charlie D. Becker",
+    "handle": "charliedbecker",
+    "text": "When I went viral in July, one point I was trying to make was that if people are concerned rare or obscure books are being “disappeared” into AI training pipelines, there is already a massive largely opaque ecosystem where obscure books are being destroyed without a record. On the @JacobShap podcast.",
+    "url": "https://x.com/charliedbecker/status/2131534810145280457",
+    "date": "2026-12-11T23:41:15Z"
+   },
+   {
+    "type": "post",
+    "id": "more-2131630719642619975",
+    "author": "Tevis",
+    "handle": "FunOfInvesting",
+    "text": "AAA Gaming industry is toast. \n\nThis is the bear case for $TTWO or EA or any other studio. \n\nAI-powered solo dev indie games will put up numbers very shortly. https://t.co/cvStgiMIPI",
+    "url": "https://x.com/FunOfInvesting/status/2131630719642619975",
+    "date": "2026-12-12T06:02:22Z"
+   },
+   {
+    "type": "post",
+    "id": "more-2131550623799943258",
+    "author": "Nic Cruz Patane",
+    "handle": "niccruzpatane",
+    "text": "WOW. Tesla just added another 337 Cybercabs to the Texas DMV!\n\nTesla now has 2,295 Robotaxis registered in Texas:\n• 1,561 Cybercabs (68%)\n• 734 Model Ys (32%)\n\nThat's 49.5% more than Waymo, which has 1,535 vehicles. https://t.co/QuQ5TNxms3",
+    "url": "https://x.com/niccruzpatane/status/2131550623799943258",
+    "date": "2026-12-12T00:44:05Z",
+    "image_url": "https://pbs.twimg.com/media/HZTJ8ffXoAA96hU.jpg",
+    "image_alt": ""
+   },
+   {
+    "type": "post",
+    "id": "more-2131671150346568024",
+    "author": "Milk Road AI",
+    "handle": "MilkRoadAI",
+    "text": "This is the other side of the memory supercycle.\n\nGlobal smartphone chipset shipments fell 22% year over year in Q3, according to Counterpoint. IDC says smartphone shipments fell 21.2% to 258.1 million units.\n\nAnd it's spreading because according to DigiTimes, notebook panel orders could fall 25% in Q4 as memory costs hit the supply chain.\n\nHigher memory prices are someone else's costs. Phone and PC makers have to raise prices, cut specs or build fewer devices. …",
+    "url": "https://x.com/MilkRoadAI/status/2131671150346568024",
+    "date": "2026-12-12T08:43:01Z",
+    "image_url": "https://pbs.twimg.com/media/HZU3nXNbAAEYFob.jpg",
+    "image_alt": ""
+   },
+   {
+    "type": "post",
+    "id": "more-2131578089239097407",
+    "author": "Paul Millerd",
+    "handle": "p_millerd",
+    "text": "I do think this is the way\n\nWe’ve been taught we need to prepare and prep for everything. But our inner wisdom and inner ambition can guide us. https://t.co/hwCL9tMKNl",
+    "url": "https://x.com/p_millerd/status/2131578089239097407",
+    "date": "2026-12-12T02:33:13Z"
+   },
+   {
+    "type": "post",
+    "id": "more-2131648560823414805",
+    "author": "Daniel Romero",
+    "handle": "HyperTechInvest",
+    "text": "Competition will arise in any profitable market\n\nYou could call so many things unproductive using this reasoning\n\n“How many car brands do we need?”\n\n“How many network providers do we need?”\n\nIf you think AI is inefficient now, imagine how it would be without competition https://t.co/hSNyDqCSKg",
+    "url": "https://x.com/HyperTechInvest/status/2131648560823414805",
+    "date": "2026-12-12T07:13:15Z"
+   },
+   {
+    "type": "post",
+    "id": "more-2131558119755133403",
+    "author": "Animesh Garg",
+    "handle": "animesh_garg",
+    "text": "RT @bercankilic: Astra 6.3 is a solid leap in robotics.\n\nIn testing with our AtlasCode harness, Astra 6.3 succeeded zero-shot on many tasks…",
+    "url": "https://x.com/animesh_garg/status/2131558119755133403",
+    "date": "2026-12-12T01:13:52Z"
+   }
+  ]
+ }
+}

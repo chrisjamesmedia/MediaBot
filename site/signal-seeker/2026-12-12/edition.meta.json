@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-12",
+ "date_long": "Saturday, December 12, 2026",
+ "lead": "OpenAI's GPT-6.3 Astra lands, and the feed is impressed",
+ "pages": {
+  "print": 8,
+  "digital": 48
+ },
+ "pdfs": {
+  "print": "signal-seeker-2026-12-12-print.pdf",
+  "digital": "signal-seeker-2026-12-12-digital.pdf"
+ },
+ "sections": [
+  "Front Page",
+  "Top of your feed",
+  "From Your X",
+  "The GOATs",
+  "Investments",
+  "Your Holdings",
+  "Tech & AI",
+  "Evergreen",
+  "The Passage",
+  "Games"
+ ],
+ "recipe": null,
+ "words": 2775,
+ "read_min": 12,
+ "built_at": "2026-12-12T07:20:46-05:00"
+}
